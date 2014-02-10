@@ -4,7 +4,7 @@ Welcome to the Grid12 Wiki!
 
 1. [Getting started with the game and moving around](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-1:-Getting-Started)
 2. [Fighting fortresses](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-2:-Fighting-Fortresses)
-3. [Building stuff and upgrading your tank](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-3:-Building-Stuff-and-Upgrading-Your-Tank)
+3. [Upgrading your tank](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-3:-Building-Stuff-and-Upgrading-Your-Tank)
 4. [Convoys and Bosses](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-4:-Convoys-and-Bosses)
 5. [Buying and selling stuff on the market](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-5:-Buying-and-Selling-on-the-Market)
 6. [How to be a helpful tester](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-6:-Being-a-Helpful-Tester)
