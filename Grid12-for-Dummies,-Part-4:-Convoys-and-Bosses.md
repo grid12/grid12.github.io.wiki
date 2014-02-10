@@ -66,10 +66,16 @@ Here are a few things you shouldn't do.
 - Paralyzing a boss near a high-DPS fortress, especially a grid control tower (the purple windmill-like things). You'll eat a lot of damage attacking the boss, the people who died will curse you, and the people who didn't will laugh at your stupidity.
 - Attacking minions in favor of bosses when the convoy is about to escape. Sure, attacking minions makes boss fights easier, but if a boss is about to escape into the wilderness, you won't have any boss fight left. If people are telling you to go for the boss and you see a clear path to it, abandon any minions you may be attacking and focus on the boss.
 
-###Addendum: Zeta bosses
+###Addendum: Region bosses
 
-Zeta bosses appear when regions are closed. They're stationary and drop even better loot than convoys, but are more dangerous to match - they throw bombs that make GCT and ion convoy ones look like toys.
+Region bosses appear when regions are closed. They're stationary and drop even better loot than convoys, but are more dangerous to match. There are two types of region bosses: The Zeta Complex and the Omicron Complex.
 
-There are a few known strategies that can possibly kill a zeta; one is to park a large number of hornets out of their range and activate rangeboost on all of them, and the other is to perform rapid hit-and-run attacks using corsair shears and hercules bombs. You'll need a large (~10 player) group to do this successfully, so make sure to announce a zeta to everyone you can (on the IRC as well as the game) when one pops up.
+####Zeta Complex 
+These massive structures throw bombs that make GCT and ion convoy ones look like toys. There are a few known strategies that can possibly kill a zeta; one is to park a large number of hornets out of their range and activate rangeboost on all of them, and the other is to perform rapid hit-and-run attacks using corsair shears and hercules bombs.
 
 The only real tip I can give about them is to not drag bombs on your teammates by traveling towards them when heading out of range of the zeta, and to loot in waves to avoid being killed by bombs.
+
+####Omicron Complex
+Rather than spamming bombs everywhere, this region boss spawns minions out from the tower in the center, that move from anywhere away from players toward the center before disappearing. They do massive damage, so getting out of their path is a must if it spawns behind you. Every other tower fires lasers that barely damage groups. Because of this, the most common strategy with a large group is to destroy the center with a cloaked tank (the Wildfire is most efficient in this case) and then get rid of as many other towers as possible before the complex warps away.
+
+You'll need a large (~10 player) group to destroy either region boss successfully, so make sure to announce a zeta to everyone you can (on the IRC as well as the game) when one pops up.
