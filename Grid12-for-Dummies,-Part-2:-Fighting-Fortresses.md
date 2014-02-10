@@ -14,7 +14,7 @@ Once your enemy is dead, you should see some diamond-shaped things flashing on t
 
 <img src=http://i.imgur.com/wTpKKSE.png>
 
-There are several kinds of loot you'll be getting: gridshards (indicated by a golden number rising above your tank), prisms (square objects with stars and bars inside them; they'll fly to the right), and modules. We'll discuss loot in the next section.
+There are several kinds of loot you'll be getting: experience (indicated by a light teal number rising above your tank), prisms (square objects with stars and bars inside them; they'll fly to the right), and modules. We'll discuss loot in the next section.
 
 Essentially, all encounters in the game boil down to one of three simple tactics:
 
@@ -24,7 +24,9 @@ Essentially, all encounters in the game boil down to one of three simple tactics
 
 - Sit on it: If you have a tank with a cloak, are up against a really easy target, or are in a group large enough to split enemy fire down to manageable levels, sometimes simply sitting on an enemy will do the trick.
 
-Sometimes, you'll die. When that happens, you'll get a message saying you disconnected then reconnected to the game (there's no separate death message yet), you'll lose all the gridshards on you, twelve hours will be taken off the time-to-expiry of your items in short-term storage, your prisms will drop a level, and you'll be rather embarrassed. (If you had no idea what I just said, don't worry - I'll explain everything in the next section.) Make sure to learn from your deaths!
+- Turn into it: When facing enemies that fire homing missiles, outrunning them isn't an option. By slowing down and turning your tank into the missile, you'll easily save yourself from losing your shields or dying.
+
+Sometimes, you'll die. When that happens, you'll get a message saying you disconnected then reconnected to the game (there's no separate death message yet), twelve hours will be taken off the time-to-expiry of your items in short-term storage, your prisms will drop a level, and you'll be rather embarrassed. (If you had no idea what I just said, don't worry - I'll explain everything in the next section.) Make sure to learn from your deaths!
 
 As you get more tanks and encounter more enemies, your battle skill will improve. With enough practice you should have no trouble soloing any stationary enemy in the game.
 
