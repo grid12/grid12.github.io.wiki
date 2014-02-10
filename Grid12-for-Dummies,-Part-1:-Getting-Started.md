@@ -48,7 +48,7 @@ If you want a track-up orientation rather than north-up ("nausea mode"), hit K.
 
 ###Teleporting
 
-Moving long distances manually is rather tedious. That's where teleportation comes into play. You can teleport to any other player or any constructed city instantaneously; teleportation has no cooldown as well.
+Moving long distances manually is rather tedious. That's where teleportation comes into play. You can teleport to any other player or any constructed city instantaneously. There is no cooldown when teleporting to cities, so you can travel easily around the map in seconds. However, if you teleport away from an area where only other players are, there is a cooldown preventing you from returning immediately.
 
 Zoom out (hit E, or scroll down with the mouse). You should see something like this:
 
