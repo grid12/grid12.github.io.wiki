@@ -8,10 +8,6 @@ Woah! Lots of shiny buttons, numbers, arrows, and symbols! Let's see what they a
 
 <img src=http://i.imgur.com/4EiMUA0.png> This pane shows performance stats. You can see the FPS, the memory usage, the number of draw operations being performed, and a few others that I have no clue about. None of these are really useful when playing, but if some bug happens, or you run into a lot of lag, take note of the values and see if any of them are unusual when you report the bug/lag issue.
 
-<img src=http://i.imgur.com/deegscm.png> This is your gridshard count. You get gridshards by killing enemies and use them to build stuff - more on that in Part 3.
-
-<img src=http://i.imgur.com/UFVy8kz.png> This indicator is no longer present in the current build. The only reason it's in the screenshot is because I'm too lazy to update it.
-
 <img src=http://i.imgur.com/Y8sMHAo.png> This counts how many regions have been completely cleared of enemy fortresses. You can safely ignore it.
 
 <img src=http://i.imgur.com/lbfmNW8.png> Seems like 17 convoys have been killed since the start of the game. Convoys are huge bosses; the goal of the game is to kill 500 of them. When 500 have been killed, the game starts over.
@@ -33,6 +29,8 @@ Woah! Lots of shiny buttons, numbers, arrows, and symbols! Let's see what they a
 <img src=http://i.imgur.com/QwwvEvk.png> View the current status of your augments here. I'll explain what that means in Part 3.
 
 <img src=http://i.imgur.com/jg5zHWQ.png> These are "triggers" - user-enabled abilities. Click on them to activate, or for faster use, press 1, 2, 3, or 4 to activate the corresponding trigger. Each tank has different triggers, so roll your mouse over them after you change tanks to learn what they do.
+
+<img src=http://i.imgur.com/vpea33X.png> This is the amount of experience the tank you're currently using has. The only function this has is gaining access to modules.
 
 <img src=http://i.imgur.com/fEkL2dP.png> This is how much money you have. The in-game unit of currency in grid12 is the coin, which is used to buy and sell stuff from the market. You can get coins as drops from convoys, which I'll talk about in Part 4.
 
