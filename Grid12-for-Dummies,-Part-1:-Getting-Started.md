@@ -2,7 +2,7 @@ The game can be found at [grid12.com](http://grid12.com). Go there, log in (or r
 
 After finishing the tutorial, you'll be taken to the game world. It should look something like this:
 
-<img src="http://i.imgur.com/OJve9Nv.png" width=700>
+<img src="http://i.imgur.com/mmbwKDq.png" width=700>
 
 Woah! Lots of shiny buttons, numbers, arrows, and symbols! Let's see what they all do. You can also hover your mouse over them for tooltips.
 
