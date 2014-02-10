@@ -52,11 +52,11 @@ Moving long distances manually is rather tedious. That's where teleportation com
 
 Zoom out (hit E, or scroll down with the mouse). You should see something like this:
 
-<img src=http://i.imgur.com/67cWWby.png width=700>
+<img src=http://i.imgur.com/TkRteeo.png width=700>
 
-Players are indicated by green tank icons - in this picture, HKTnoSiO is north of me. Constructed towns (those you can teleport to - more on this in section 4) are given by the blue circles with the pink or blue borders. To teleport to a player or a city, just click on their icon. Once you get to your destination, you can zoom in again by pressing `Q` or by scrolling up.
+Players are indicated by green tank icons - in this picture, susi is northwest of me. Constructed towns (those you can teleport to - more on this in section 4) are given by the blue circles with the blue borders. To teleport to a player or a city, just click on their icon. Once you get to your destination, you can zoom in again by pressing `Q` or by scrolling up.
 
-If you know the name of a player or city, you can type `/goto cityname` or `/teleport playername` into the chat. These commands substring-match, so you could, for instance, type `/goto ori` to go to Origin, provided that there are no other towns with "ori" as part of their names.
+If you know the name of a player or city, you can type `/goto playername` or `/teleport cityname` into the chat. These commands substring-match, so you could, for instance, type `/goto ori` to go to Origin, provided that there are no other towns with "ori" as part of their names.
 
 ###Controls
 
@@ -69,7 +69,5 @@ We've already seen the use of `WASD` and the arrow keys to control your tank, `K
 `M` toggles music, and `N` toggles shooting sounds.
 
 `J` toggles HP bars. I highly recommend you turn this on, since it allows you to see how much HP your allies and enemies have at all times.
-
-`B` toggles a starry overlay. It doesn't do anything but make your screen look dirty while giving you lag. If you see some strange white spots on the screen, hit `B` to make them go away.
 
 If at any time you need to view the list of commands, type `/help` into the chat.
