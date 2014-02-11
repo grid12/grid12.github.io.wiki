@@ -28,6 +28,10 @@ Woah! Lots of shiny buttons, numbers, arrows, and symbols! Let's see what they a
 
 <img src=http://i.imgur.com/QwwvEvk.png> View the current status of your augments here. I'll explain what that means in Part 3.
 
+<img src=http://i.imgur.com/VoceUPI.png> Browse the leaderboards of stats ranging from coins to tank-exp to fortresses destroyed.
+
+<img src=http://i.imgur.com/5nrgZSh.png> Click here to view who is online and click on a player's name to view their tanks and the exp, augments and modules on each of them. You're also able to search the names of players who aren't online if they exist.
+
 <img src=http://i.imgur.com/jg5zHWQ.png> These are "triggers" - user-enabled abilities. Click on them to activate, or for faster use, press 1, 2, 3, or 4 to activate the corresponding trigger. Each tank has different triggers, so roll your mouse over them after you change tanks to learn what they do.
 
 <img src=http://i.imgur.com/vpea33X.png> This is the amount of experience the tank you're currently using has. The only function this has is gaining access to modules.
@@ -69,5 +73,7 @@ We've already seen the use of `WASD` and the arrow keys to control your tank, `K
 `M` toggles music, and `N` toggles shooting sounds.
 
 `J` toggles HP bars. I highly recommend you turn this on, since it allows you to see how much HP your allies and enemies have at all times.
+
+`B` toggles smoke appearing on damaged tanks. Same deal with pane fade animation - it looks nice but may affect your FPS on an older machine.
 
 If at any time you need to view the list of commands, type `/help` into the chat.
