@@ -9,4 +9,8 @@ Welcome to the Grid12 Wiki!
 5. [Buying and selling stuff on the market](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-5:-Buying-and-Selling-on-the-Market)
 6. [How to be a helpful tester](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-6:-Being-a-Helpful-Tester)
 
+##Media
+
+* [Grid12 Videos](https://github.com/grid12/grid12.github.io/wiki/Grid12-Videos)
+
 More content coming soon!
