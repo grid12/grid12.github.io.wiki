@@ -31,7 +31,7 @@ There are currently four kinds of items:
 
 **Storage space** items give you more long-term storage space. When used, a storage space will increment the number of LTI slots by one. Storage slots can only be used if the current number of slots you have is less than or equal to the level of the storage item, so don't waste higher-level storage items when you don't have a lot of storage already!
 
-**Augments** will increment the augment level of the selected tank by 1, provided that that tank's current augment level is less than the level of the augment item. These items allow you to augment your tank far in excess of what you would be able to with VP alone.
+**Augments** will increment the augment level of the selected tank by 1, provided that that tank's current augment level is less than the level of the augment item. Combined with prisms, augments can make a seemingly weak tank much more powerful when you obtain enough of them.
 
 **Modules** upgrade various features on a tank that are different for each individually. They can make a tank's triggers more powerful, increase the functionality of a type of turret on a tank, and/or increase the strength of a tank's shield (similar to how augments do this). The difference between the way modules and augments work is that the affects of an augment always increase the level by one (if it is higher than your current level), whereas the higher the level of a module is, the better it will make your tank.
 
