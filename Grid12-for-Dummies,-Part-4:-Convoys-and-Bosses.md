@@ -34,7 +34,7 @@ The intercept is also where you get to see what type of convoy you're dealing wi
 
 - **Antimatter**, a.k.a. "Ladybug": two circular barges travelling side by side surrounded by minions. Generally considered the weakest convoy of the lot, with the worst loot. Attack it from the rear.
 - **Baryon**, a.k.a. "Barry" or "Dog" (etymology: "Baryon" -> "Barry" -> "Bernard" -> "St. Bernard" -> Dog): three elongated barges, each flanked by two minions. Like the ladybug, it's best attacked from the rear.
-- **Ion**, a.k.a. "Pizza" or "Dorito": a wedge-shaped convoy that travels in the same formation as the antimatter convoy. Its guns are paltry, but all of the vehicles drop heavy mines that do heavy damage to everything in range, even cloaked tanks. Attack this one from th front only, and make sure not to fall behind it.
+- **Ion**, a.k.a. "Pizza" or "Dorito": a wedge-shaped convoy that travels in the same formation as the antimatter convoy. Its guns are paltry, but all of the vehicles drop heavy mines that do heavy damage to everything in range, even cloaked tanks. Attack this one from the front only, and make sure not to fall behind it.
 - **Flux**, a.k.a. "pdb" or "purplish-pink blob of doom": Bright pink/purple (in contrast to the yellow/orange of the other convoys) convoy with three bosses in a delta formation. Widely regarded as the most difficult of the convoys, these monstrosities have immense firepower and drop terrific loot. Attack them from behind if you've got a decent team and a lot of space, but if you don't have the firepower or the space to kill one in time, you can attack it from the front and pick off one of the three bosses.
 
 Depending on the convoy, form up with your team in front of or behind the convoy and start cutting down the minions.
