@@ -33,7 +33,7 @@ There are currently four kinds of items:
 
 **Augments** will increment the augment level of the selected tank by 1, provided that that tank's current augment level is less than the level of the augment item. Combined with prisms, augments can make a seemingly weak tank much more powerful when you obtain enough of them.
 
-**Modules** upgrade various features on a tank that are different for each individually. They can make a tank's triggers more powerful, increase the functionality of a type of turret on a tank, and/or increase the strength of a tank's shield (similar to how augments do this). The difference between the way modules and augments work is that the affects of an augment always increase the level by one (if it is higher than your current level), whereas the higher the level of a module is, the better it will make your tank.
+**Modules** upgrade various features on a tank that are different for each individually. They can make a tank's triggers more powerful, increase the functionality of a type of turret on a tank, and/or increase the strength of a tank's shield (similar to how augments do this). The difference between the way modules and augments work is that the affects of an augment always increase the level by one (if it is higher than your current level), whereas the higher the level of a module is, the better it will make your tank. Also, module upgrades are 10x more effective than augments.
 
 ####Prisms
 
