@@ -16,7 +16,6 @@ Click on an item to bring up a menu of possible actions.
 
 Here are the options:
 
-- Delete: deletes the item. If it's in long-term inventory, it'll free up a slot.
 - Use: consume the item and reap the benefits. If you can't use the item, this will be greyed out.
 - Meld: allows you two combine two identical items (same type and level) into an item of the same type one level higher. One of the items being melded must be in your long term inventory, or you must have a free spot in your long term inventory. The two items will be deleted and put in your LTI.
 - Liquidate: sells your item for the highest current bid on the market. If there's no offer, this will be greyed out. There's really no reason to delete an item if there's an offer out for it. Trading and the market will be discussed more in section 5.
