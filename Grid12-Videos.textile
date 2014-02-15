@@ -2,5 +2,5 @@ This page contains a (necessarily incomplete) list of video channels containing 
 
 | *In-game name*  | *Channel name*  | *Link*  |
 | David         | David Grid12  | "YouTube":http://www.youtube.com/davidgrid12, "Vimeo [old]":http://vimeo.com/davidgrid12|
-| CptLeon       | RPDleon454    | "YouTube":http://www.youtube.com/user/RPDleon454 |
+| Leon       | RPDleon454    | "YouTube":http://www.youtube.com/user/RPDleon454 |
 | Geb           | CamdenOSX     | "YouTube":http://www.youtube.com/user/CamdenOSX |
