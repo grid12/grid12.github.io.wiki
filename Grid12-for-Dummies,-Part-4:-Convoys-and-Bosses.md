@@ -20,7 +20,7 @@ Paladin plays a similar role as a paralyzing and stunning tank, but sacrifices a
 
 The cutlass, due to its very high sustained DPS and cloak, is primarily a damage dealer and a wilderness pursuit vehicle. Just cloak, drive up, and park directly on top of the enemy to make sure all four of your guns hit; if one of your allies is stunning the enemy, you can stay there for a while and do massive damage. Don't overestimate the length of your cloak, though - it's a fatal mistake.
 
-Other tanks you might want to try out after these three are spectre and kraken, which are both capable of dealing quite a bit of damage against convoys in teams despite lacking specialized enemies that can really help with convoys.
+Other tanks you might want to try out after these four are spectre and kraken, which are both capable of dealing quite a bit of damage against convoys in teams despite lacking specialized enemies that can really help with convoys.
 
 ###How do I attack it?
 
