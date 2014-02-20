@@ -1,4 +1,5 @@
 Welcome to the Grid12 Wiki!
+<br>[Tank Classes](https://github.com/grid12/grid12.github.io/wiki/Tank-Classes)
 
 ## Grid12 for Dummies
 
