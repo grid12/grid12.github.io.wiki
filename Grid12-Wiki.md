@@ -1,5 +1,4 @@
 Welcome to the Grid12 Wiki!
-<br>[Tank Classes](https://github.com/grid12/grid12.github.io/wiki/Tank-Classes)
 
 ## Grid12 for Dummies
 
@@ -13,5 +12,5 @@ Welcome to the Grid12 Wiki!
 ##Media
 
 * [Grid12 Videos](https://github.com/grid12/grid12.github.io/wiki/Grid12-Videos)
-
-More content coming soon!
+* [Tank Classes](https://github.com/grid12/grid12.github.io/wiki/Tank-Classes)
+<br>More content coming soon!
