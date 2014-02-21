@@ -1,3 +1,7 @@
+Tanks are unlocked by drops from the Grid. Each tank has a level assigned to it, which coincides with its place on the tank screen, starting on top, from left to right. The Silver is the default tank, making Corsair level 1. Currently, there are 25 tanks in Grid12, maxing at level 20. 
+
+Just like other items, tank unlocks can be melded to get a higher level tank unlock. A newly unlocked tank starts out with its default stats and zero XP. Tank stats are increased by augments, but each tank also has four unique attributes which can be advanced via Tank Mods. 
+
 [<img src=http://i.imgur.com/eqG1FPt.gif title="Lvl 0 Silver">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/rDcCKur.gif title="Lvl 1 Corsair">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/s2GL64k.gif title="Lvl 2 Mustang">](http://www.reddit.com/r/grid12)
