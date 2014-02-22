@@ -13,7 +13,7 @@ The Silver's weaponry consists of one main gun, divided into two parts: the two 
 
 The Silver's shielding consists of 4 segments: two smaller, stronger ones at the front and back and two larger, weaker ones covering the flanks. Their regeneration time and delay are both average. A normal hull.
 
-[Specific base stats on the Silver can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-68)
+**[Specific base stats on the Silver can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-68)**
 
 ##Triggers
 * <b>Nuclear Blast</b>
