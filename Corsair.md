@@ -23,7 +23,7 @@ The Silver's shielding consists of 4 segments: two smaller, stronger ones at the
 <br>Fires a cone of highly charged muon particles. (Hotkey: 2)
 <br>○ Cooldown: 30 sec
 * <b>Gamma Blast</b>
-<br>Reverses matter polarity, shearing off 1/3 of remaining hull integrity. (Hotkey: 3)
+<br>Reverses matter polarity, shearing off [up to] 1/3 of remaining hull integrity [maxing at 1500]. (Hotkey: 3)
 <br>○ Cooldown: 35 sec
 * <b>Nanobot Burst</b>
 <br>Employs microscopic machines to repair the Corsair and all nearby allies. (Hotkey: 4)
