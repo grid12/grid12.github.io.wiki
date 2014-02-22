@@ -5,7 +5,7 @@ Tanks are unlocked by drops from the Grid. Each tank has a level assigned to it,
 Just like other items, tank unlocks can be melded, resulting in a higher level tank unlock. A newly unlocked tank starts out with its default stats and no XP. Tank stats are increased by augments, but each tank also has three unique attributes which can be advanced via Tank Mods. 
 ##Released Tanks
 [<img src=http://i.imgur.com/eqG1FPt.gif title="Lvl 0 Silver">](https://github.com/grid12/grid12.github.io/wiki/Silver)
-[<img src=http://i.imgur.com/rDcCKur.gif title="Lvl 1 Corsair">](http://www.reddit.com/r/grid12)
+[<img src=http://i.imgur.com/rDcCKur.gif title="Lvl 1 Corsair">](https://github.com/grid12/grid12.github.io/wiki/Corsair)
 [<img src=http://i.imgur.com/s2GL64k.gif title="Lvl 2 Mustang">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/x4u4DEU.gif title="Lvl 3 Trailblazer">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/cNqCuWm.gif title="Lvl 4 Avenger">](http://www.reddit.com/r/grid12)
