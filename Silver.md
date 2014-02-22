@@ -15,6 +15,14 @@ The Silver's shielding consists of 4 segments: two smaller, stronger ones at the
 
 **[Specific base stats on the Silver can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-68)**
 
+##Mods
+
+Module Name	|Bonus
+---|---
+Laser Damage	|+5%
+Nuclear Blast Range	|+2%
+Shield Strength	|+5%
+
 ##Triggers
 * <b>Nuclear Blast</b>
 <br>Fires a low tech but effective explosive blast. (Hotkey: 1)
