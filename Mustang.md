@@ -1,7 +1,7 @@
 <table> 
   <tr>
    <td><i>"The Mustang's three turrets provide all-around offensive capability and interlocking fields of fire. The forward mounted gun covers the frontal half-circle, while the aft quarter guns guard the flanks and rear. Multiple overlapping shields give excellent flank protection, granting the Mustang excellent broadside performance."</i></td>
-   <td height="200" width="200" align="center" valign="middle"><img src=http://static3.wikia.nocookie.net/__cb20130527024950/grid12/images/d/dd/Mustang2.png title="Lvl 0 Silver" width: 200px></td>
+   <td height="200" width="200" align="center" valign="middle"><img src=http://static3.wikia.nocookie.net/__cb20130527024950/grid12/images/d/dd/Mustang2.png title="Lvl 2 Mustang" width: 200px></td>
   </tr>
 </table>
 The Mustang is a level 2 tank, and although not better than many other tanks in its niche, it is the first class available to new players which can address multiple enemies at once. 
