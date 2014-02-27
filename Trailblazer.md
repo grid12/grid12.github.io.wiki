@@ -1,7 +1,7 @@
 <table> 
   <tr>
    <td><i>"The Trailblazer sacrifices offensive weaponry for a quadruple supercharged engine and high-efficiency, rapid-recharge shield emitters. Designed to operate deep in enemy territory, the Trailblazer excels at scouting."</i></td>
-   <td height="200" width="200" align="center" valign="middle"><img src=http://img1.wikia.nocookie.net/__cb20130527035159/grid12/images/8/81/Trailblazer2.png title="Lvl 0 Silver" width: 200px></td>
+   <td height="200" width="200" align="center" valign="middle"><img src=http://img1.wikia.nocookie.net/__cb20130527035159/grid12/images/8/81/Trailblazer2.png title="Lvl 3 Trailblazer" width: 200px></td>
   </tr>
 </table>
 The Trailblazer is the quintessential scouting tank of Grid12. Unmatched in speed, agility, and stealth, the Blazer is a must for any player's go-to arsenal. The only place is doesn't excel is raw dps.
