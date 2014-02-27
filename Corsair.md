@@ -1,7 +1,7 @@
 <table> 
   <tr>
    <td><i>"The Corsair mounts its main short-range cannon in a full-rotation turret. The turret also includes a pair of coaxial ranging guns, allowing the pilot the flexibility to trade-off damage output for additional safety. The shield systems bestow all-round protection with an extra boost in the front."</i></td>
-   <td height="200" width="200" align="center" valign="middle"><img src=http://img4.wikia.nocookie.net/__cb20130527030409/grid12/images/e/e8/Corsair2.png title="Lvl 0 Silver" width: 200px></td>
+   <td height="200" width="200" align="center" valign="middle"><img src=http://img4.wikia.nocookie.net/__cb20130527030409/grid12/images/e/e8/Corsair2.png title="Lvl 1 Corsair" width: 200px></td>
   </tr>
 </table>
 The Corsair is a level 1 tank, but don't let that fool you into thinking it's a not an excellent choice for all players. While not greatly powerful on its own, the Corsair is one the most important support tanks in the game.
