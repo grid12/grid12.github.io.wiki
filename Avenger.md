@@ -1,7 +1,7 @@
 <table> 
   <tr>
    <td><i>"The Avenger mounts three powerful but short-range laser cannons in its main turret. Six edgelinked shields allow the Avenger to absorb damage from multiple foes or face down a single target while rotating. A forward mounted auxiliary cannon provides some standoff firepower."</i></td>
-   <td height="200" width="200" align="center" valign="middle"><img src=http://img3.wikia.nocookie.net/__cb20130527030661/grid12/images/4/4b/Avenger2.png Avenger" width: 200px></td>
+   <td height="200" width="200" align="center" valign="middle"><img src=http://img3.wikia.nocookie.net/__cb20130527030661/grid12/images/4/4b/Avenger2.png Avenger" title = "Lvl 4 Avenger" width: 200px></td>
   </tr>
 </table>
 The Avenger is a great all-around tank, having advanced status effect triggers as well as excellent DPS. Gifted in both single and multi target combat, the Avenger is a fantastic support class which can really stand on its own.
