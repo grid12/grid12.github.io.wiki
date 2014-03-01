@@ -11,7 +11,7 @@ Just like other items, tank unlocks can be melded, resulting in a higher level t
 [<img src=http://i.imgur.com/cNqCuWm.gif title="Lvl 4 Avenger">](https://github.com/grid12/grid12.github.io/wiki/Avenger)
 <br>
 [<img src=http://i.imgur.com/dR8yksp.gif title="Lvl 5 Phantom">](https://github.com/grid12/grid12.github.io/wiki/Phantom)
-[<img src=http://i.imgur.com/gUHbTPG.gif title="Lvl 6 Predator">](http://www.reddit.com/r/grid12)
+[<img src=http://i.imgur.com/gUHbTPG.gif title="Lvl 6 Predator">](https://github.com/grid12/grid12.github.io/wiki/Predator)
 [<img src=http://i.imgur.com/FyB1KNs.gif title="Lvl 7 Valkyrie">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/5piFMRD.gif title="Lvl 8 Viking">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/uCC6tck.gif title="Lvl 9 Hurricane">](http://www.reddit.com/r/grid12)
