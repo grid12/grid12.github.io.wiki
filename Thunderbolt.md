@@ -33,4 +33,8 @@ Proximine Cooldown	|+5%
 * <b>Tactical Forcefield Replenish</b>
 <br>Reinforces shield buffers according to the current battlemode. (Hotkey: 4)
 <br>○ Cooldown: 22 sec
+
 ##Tactics
+
+<b>Sharpshooter Mode:</b>
+<b>Close Combat Mode:</b>
