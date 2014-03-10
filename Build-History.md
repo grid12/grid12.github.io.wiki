@@ -1,5 +1,212 @@
-###[Build 72](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=300)
+###[Build 89](http://grid12.proboards.com/thread/358)
+_Mar 6, 2013_<br>
+* Add new keyboard-remapping facility
+* Add new "war materiel" quests in maze regions
+* Increase required convoy boss kills to 250
+* Fix bug where some missiles were not flying
 
+Tim worked long and hard on the keyboard remapping stuff. Let's reward him by finding bugs in it! (We are already aware that unbinding a primary key will cause the secondary key to "move over" into the primary slot.)
+
+I added 3x5 quests to the maze regions. They will start to appear after a maze is 20% cleared, at a 5% chance per fortress kill. I'm hoping (after some refactoring to have supply caches and subcommanders use the same new code) to add some more map-based minigames to the maze region.
+
+###[Build 88](http://grid12.proboards.com/thread/354)
+_Feb 26, 2013_<br>
+* Eliminate item loot for mineral discovery
+* Show store sales in red in price plots
+* Fix paleobug #1: server-freezing socket descriptor leak
+* Fix paleobug #2: city won't level up
+* Nerf Exterminators
+* Make Excluders physically block movement
+* Reduce level of Isolator wall "big drops" from 12 to 11
+* Reduce "convoy waypoint" module drop rate to 1%
+
+Not much visible this week, due to illness and also the large amount of refactoring and prep work for new features. Tim spent almost the whole week building the underpinning for keyboard control remapping. I threw away a ton of old code relating to VPs and kill credits and gridshards. I also spent a lot of time hunting down ancient bugs.
+
+Price plots now show "store" sales in red, and "liquidates" in black. I'm hoping this will help people understand pricing a little better.
+
+I reduced some loot drops that were out of balance. I also made changes to maze regions to encourage people to fight their way to the middle, rather than cheese their way in. I am hoping to introduce some subcommander/supplycache style features in the maze region soon.
+
+###[Build 87](http://grid12.proboards.com/thread/351)
+_Feb 19, 2013_<br>
+* Add more zoom levels and remove the 100ms wait between zooms
+* Make X35 exploder more visible
+* Make Omicron Gunship faster and have it do AOE damage
+* Add whisper command
+* Give prizes when clearing forts near convoy routes, sometimes
+* Give items when discovering routes and towns
+* Add Oblivion-class Doom Fortress
+* Add options screen
+
+In the latest installment of the zoom saga, I re-added more zoom levels but removed the delay between zooms. The result of this is that you can zoom much faster and with more control using a mouse wheel on a Win 7 PC. But keyboard zoom, Mac zoom, and trackpad zoom are possibly made worse. Please post your opinions along with your setup.
+
+You can now do private tells with "/w Rob you are the best!". It should also work if you give a unique prefix of the recipient's name. We didn't implement /ignore yet. I'm hoping that since this is an invite-only private alpha, it won't be needed for a while.
+
+I wanted to explicitly reward the clearing of convoy routes, so there is now a reward you can get when you kill a fortress within one fort-space of a route. 10% of the time, you'll get an augment; 3% of the time you get a module.
+
+The new Doom Fortress fills the middle of the maze regions and occasionally takes up wall space. It has an X35-like AoE attack which I'm hoping will somewhat mitigate the advantages of large groups.
+
+Tim started on an options screen. Right now it replaces all the keyboard options. He's hoping to get key remapping in there soon. We can also potentially use it for zoom-control setup someday.
+
+I made a behind-the-scenes change to how the server handles cross-domain policy files. This topic is incredibly boring, so I won't go into it. But if you have any new trouble connecting to the server, please let me know.
+
+###[Build 86](http://grid12.proboards.com/thread/337)
+_Feb 12, 2013_<br>
+* Add 'L' key switch to disable a lot of lasers and effects
+* Add smoke bursts when buildings are destroyed
+* Fix bug where new players couldn't see other player icons until they moved
+
+I built a new zoom system too, but when we deployed it we realized that it didn't work. We were going to add back a bunch of zoom levels and let you skip a lot of them when shift-scrolling, but it turns out that Chrome was not letting shift-scroll events get to the Flash program. So we'll need to re-think this.
+
+###[Build 85](http://grid12.proboards.com/thread/333)
+_Feb 6, 2013_<br>
+* Tone down pane colors
+* Add lifeforms in cleared regions
+* Add smoke (use 'B' to toggle this)
+* Wink game objects in and out
+* Add new patrol: Brimstone-class Doomvessel
+
+This week Tim continued working on our content-building tool. He made an armada editor, which he then used to create the Brimstone-class Doomvessel. We also renamed the other patrol; it's now the Dreadfang-class Doomvessel.
+
+I darkened the background colors a bit because, hey, they're BACKGROUND colors. Let me know if you still think they are too bright.
+
+The little lifeforms are meant to indicate that a region has been restored to health. They don't have any gameplay value.
+
+Smoke is still a little experimental. I'm pretty sure it impacts performance for a number of people, and I'm not sure the little vector squares are what it should look like. Although Tim recommends letting people find items that change the smoke into tiny diamonds or hearts or skulls...
+
+The winking is something I've wanted to do for a while, to emphasize that the Grid is a weird place, where things don't really exist until you get next to them. Performance impact should be negligible except for those using the software renderer.
+
+###[Build 84](http://grid12.proboards.com/thread/328)
+_Jan 29, 2013_<br>
+* Replace all ground tiles with new "glowy vector" substitues.
+* Change a few enemy colors to improve visibility on new backgrounds
+* Kill off starfield background
+* Make Spectre a little smaller
+
+Tim continued working on our tools this week while I made a pass over the ground tiles. The goal was to draw more of the world in the vector style, as opposed to the whatever-it-was style we were using for the tiles before. We'll probably make a few more cosmetic changes like this next week.
+
+###[Build 83](http://grid12.proboards.com/thread/327)
+_Jan 22, 2013_<br>
+* Remove subcommanders and supply caches from maze regions
+* Remove escape flotillas from "normal" regions
+* Put 3 towns in each maze region, in the hallways
+* Add Exterminator-class Missile Station for the maze halls
+* Stop GCT minions from vanishing when GCT dies
+* Reduce Trailblazer gun to 70 dps
+* Add Desolation-class Security Post (medium square)
+
+This week we again spend most of our time on internal work. Tim continued sprucing up the Maker, which helped me to get a couple of new fortresses done this week. I made the changes in subcommanders, flotillas and towns largely because it was now possible to do so, due to some internal refactoring I worked on this week.
+
+I changed Blazer mainly because of the unexpected utility it had against convoys. If scouting becomes too hard, we can try to come up with a different buff that won't affect combat.
+
+###[Build 82](http://grid12.proboards.com/thread/325/build-82?page=1&scrollTo=4115)
+_Jan 15, 2013_<br>
+* Add new Excluder-class Barrier Unit to the Maze Region
+* Make homing missile red and orange
+* Increase size of Butcher's missile
+* Fix longstanding bug which temporarily disappeared crystals at game victory
+
+This week Tim worked a lot on the Maker, our internal content creation tool. This work, while not visible to users, should streamline or ability to create new enemies, tanks, etc. I spent a lot of time this week refactoring the internals of the game server. This work was also invisible to users, but still critical.
+
+The new Excluder sits in the "doorways" between the corridors of the maze region. Look for it!
+
+###[Build 81](http://grid12.proboards.com/thread/323/build-81?page=1&scrollTo=4098)
+_Jan 8, 2013_<br>
+* Add Aggressor-class Dronebase
+* Add Butcher-class Missile Station
+* Fix bug which disconnected users who used triggers exactly when they finished cooling down
+
+We are planning to spend the coming week improving our content editor, which should make it easier to provide more tanks, enemies, etc in the future.
+
+###[Build 80](http://grid12.proboards.com/thread/320/build-80)
+_Dec 19, 2013_<br>
+* /who now displays the number of users logged on.
+* Sped up and reduced lag caused by opening the leaderboards.
+* Juggernaut now shoots homing missiles.
+* Added a new Level 17 player tank, the Scorpion.
+* Added the Tormentor-class Missile Station, a new long-range fortress that spawns on the map.
+
+This week, we've redesigned and re-released the Scorpion. It has a variety of explosive missile triggers, and an invisibility trigger for defensive purposes. We also have made a new fortress, which can shoot long ranged projectiles at players even if they're a fortress away. We're hoping this makes for some interesting and exciting situations on the standard map.
+
+###[Build 79](http://grid12.proboards.com/thread/316/)
+_Dec 11, 2013_<br>
+* Make missile collision use the convex hull of both the player and the missile
+* Make patrol icons and compass indicators orange
+* Attempt to smooth out missile jitter
+* Draw player icons in black if they can't be teleported to
+* Add weapons, redoubts and loot for Electrocutor
+* Slightly buff DPS of Mustang, Wolverine, Wildfire, Viking, Fury
+* Slightly nerf DPS of Trailblazer
+* Replace Viking leap with a bomb
+
+We spent some time working on missiles this week: improving the collision detection, making them less jittery, and putting more of them into the game. The Electrocutor has a lot of them now, but it's still really easy to kill. We'll probably work on him more later.
+
+We added an indicator for the teleport restrictions. Let us know it it's making sense. The other option is a red circle on the map which shows where you can't go.
+
+
+###[Build 78](http://grid12.proboards.com/thread/313/build-78)
+_Dec 4, 2013_<br>
+* Fixed a visual bug when receiving coins as loot
+* Improved missile collision algorithm and visual effects
+* Changed how other players burst/shotgun triggers are shown to be more accurate
+* Increased healing of Isolator Class Barrier Unit
+* Added Missiles to Isolator Class Barrier Unit
+* Increased lifetime of missiles fired by Juggernaut, Punisher, and Despoiler Outpost
+* Prevent players from teleporting back to a location they recently teleported away from
+
+This build has some small changes that should improve general visual accuracy, but the biggest change is the new teleportation rules. Here's how they work: when you teleport, for 20 seconds, you cannot teleport back to any player within 5 squares of where you teleported from. These rules attempt to prevent the cheesy strategy of teleporting out of a fight, healing, and teleporting back in (sometimes repeatedly). We never want you to be unable to teleport out from a fight to safety, so teleporting to a town can never be prevented by these rules. Right now, there is no visual indicator of these rules, but we're considering ideas like placing a large circle on the map showing where you teleported from (and thus can't teleport to), and/or recoloring the player icons that are in the prevented area. We're definitely looking for feedback on these rules, both in terms of how it changes encounters by doing what it's intended to, and in terms of cases where it prevents you from playing with your friends when you want to.
+
+###[Build 77](http://grid12.proboards.com/post/3966)
+_Nov 21, 2013_<br>
+* Add level 16 tank: Dragon
+* Add level 18 tank: Guardian
+* Add new region map
+
+This week we pushed a preview version of a new region map. One in ten regions uses the new map, which has impenetrable walls made of Isolator-class Barrier Units, except for a few pathways which contain normal forts. Bashing in to the center gives you access to the Electrocutor-class Power Unit. Kill that, and the walls become mortal again, killable for loot. We didn't have time this week to make new forts for the pathways, but we decided to launch the new map anyway. We hope to build new forts for this purpose later. We are interested to know whether this concept is fun -- should we invest more work into the idea, or try something else?
+
+###[Build 76](http://grid12.proboards.com/thread/309)
+_Nov 13, 2013_<br>
+* Add Thunderbolt tank
+* Fix stuttering movement under fire on some machines
+* Add ability to see others' tank stats
+* Change Bore Auger Patrol graphics
+
+The Thunderbolt is a new level 20 tank. It has two modes: sharpshooter and brawler. We hope you'll enjoy it.
+
+The other big project for the week was the addition of a way to see other players' stats. Click the magnifying glass button bring up the dialog, where you can click on others' names, or use the search box to find people that are not logged on.
+
+We also fixed a very lame bug (sorry) that was causing performance problems for a lot of people. Please let us know if you see this again.
+
+###[Build 75](http://grid12.proboards.com/thread/308)
+_Nov 6, 2013_<br>
+* Add Escape Flotilla
+* Fix some bad module bonuses (thanks Zub)
+* Update on-join message and /help
+
+Each region has three escape flotilla warp zones, which players must discover. Each of these warp zones will spawn a flotilla sometime in the second half of the region's lifetime (50-95%). The flotillas try to fly away from Origin until they reach enemy territory. Kill them for loot.
+
+Tim's working on a new level 20 tank for next week, the Thunderbolt. Although it might change, we want to share the current design. The tank has two different modes: long range sniper (Hornet-like) and short range brawler (Phantom-like). The first trigger switches between the modes. The other triggers (weapon overdrive, shield recharge, mine toss) act differently depending on the mode.
+
+I continue to spend much of my time implementing user-invisible anti-cheat mechanisms in preparation for getting rid of invite codes. It's not fun but it has to be done.
+
+###[Build 74](http://grid12.proboards.com/thread/306)
+_Oct 30, 2013_<br>
+* Reduce X35 minion spawn rate
+* Increase ORB-13 minion spawn rate
+* Redo T.60
+
+###[Build 73](http://grid12.proboards.com/thread/303)
+_Oct 23, 2013_<br>
+* Add ORB-13 subcommander
+* Add T.60 subcommander
+* Reduce number of Dreadfang Fighters, but increase their strength
+* Increase Dreadfang Carrier's hitpoints
+* Have Dreadfang attack only when players are in combat
+* Make patrols do a quarter circle (not a whole circle) before disappearing
+* Buff Vindicator shieldburst and leapburst
+* Have X35 regenerate more minions, instead of not
+
+###[Build 72](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=300)
+_Oct 16, 2013_<br>
 * Add Dreadfang Carrier Patrol
 * Fix buggy concentric supply caches & subcommanders
 * Replace Trailblazer turret switch with blink
@@ -12,6 +219,7 @@
 The new "patrol" mechanic spawns armadas randomly about once every 20 minutes. They target midlevel and higher players that are near wilderness areas. The first patrol is the Dreadfang Carrier, which has no guns, but launches lots of Dreadfang Fighters. This feature is new and pretty rough around the edges, and we'd like feedback.
 
 ###[Build 71](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=299)
+_Oct 9, 2013_<br>
 * Increase convoy tank unlock drops by one level
 * Fix bug with swirly camera and supply cache icons
 * De-specialize Cutlass and Kraken a little
@@ -26,6 +234,7 @@ Supply caches are about 1/3rd of their previous size, and they spawn in threes. 
 In general, we're pleased with the new on-map minigames. We hope to add more over time. However, Tim is hoping to get a new "patrol" or "hunter-killer squad" feature working next.
 
 ###[Build 70](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=294)
+_Oct 2, 2013_<br>
 * Remove automeld from short term storage
 * Sort long term storage by type/level
 * Allow short term storage to sort by time left or type/level
@@ -42,6 +251,7 @@ The Vindicator is the first of the level 20 tanks. The plan is to add more of th
 We increased the minion wander distance in order to make it more difficult to build long skinny paths through enemy territory, and to make it less viable to make a safe spot by killing a single small fort.
 
 ###[Build 69](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=290)
+_Sep 25, 2013_<br>
 * Complete 3 module properties per tank class
 * Buff Quantum Carrier loot to Ion/Flux levels
 * Give XP instead of items for exploration
@@ -52,6 +262,7 @@ We increased the minion wander distance in order to make it more difficult to bu
 * Give tank unlocks for leveling towns
 
 ###[Build 68](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=289)
+_Sep 19, 2013_<br>
 * Implement some module bonuses
 * Add mineral deposits
 * Give rewards for leveling towns
@@ -66,6 +277,7 @@ Mineral deposits are little blue squares that scouts can discover. Connect them 
 Minerals are the first feature of a set of mechanics we are calling "map-based explicitly-rewarded minigames". The idea is to reduce the mindless lawnmowering of enemies in favor of map-based objectives. Other examples might be a square of 25 forts which you can clear out to summon a boss, or a fortress that a town wants you to kill for a reward, or a chain of forts (each leading to the next) which you kill in order to start some event. All of these objectives are marked on the map so that everyone can participate. The idea is that after they players have done enough of these objectives, the region can be easily finished off to bring on the zeta/omicron.
 
 ###[Build 67](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=281)
+_Sep 11, 2013_<br>
 * Enable installation of modules into tanks
 * Re-randomize module properties at buy/sell
 * Remove all but 6 of the 23 zoom levels
@@ -87,6 +299,7 @@ If you can clear a ring around a group of enemies, they take 50% hits to speed, 
 This week I also removed gridshards and buildings. You now level towns by clearing the surrounding area, and you debuff enemies by ringing them. There is not currently a prize for leveling a town, but we're thinking that perhaps we'll add one next week.
 
 ###[Build 66](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=277)
+_Sep 4, 2013_<br>
 * Fixed a display error with the minute display of short-term items
 * Added a new Region Boss: Omicron Complex
 * Spawn an additional region boss when region is 75% cleared
@@ -102,6 +315,7 @@ This week also adds a new region boss, the Omicron Complex. This boss spawns as 
 Next up for modules will be the ability to actually install them into your tank.
 
 ###[Build 65](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=271)
+_Aug 28, 2013_<br>
 * Buff Mustang side shields
 * Buff Silver small gun DPS
 * Buff Wolverine shield thickness and delay
@@ -130,6 +344,7 @@ I did a lot of buffing this week to improve some of the poor, sad, underplayed t
 Tim began work on module items. Module item drops should be about half as common as coin drops, and they'll always be level 1. You can meld and trade them as normal. He also added a display of unlocked item slots on the tank stats menu. Right now we have the slots unlocking at levels 5, 10, 15 and 20, but you should expect that to change and for xp to be wiped in the coming weeks. Eventually, each level N module item will have a random collection of N pluses(such as, +2 bomb cooldown, +1 healing for a level 3 Hercules module), and you'll be able to install them into the slots with the Use button. The random properties will reset when an item is bought or sold on the market.
 
 ###[Build 64](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=268)
+_Aug 21, 2013_<br>
 * Only show convoys on map when they are near a player or town
 * Have convoy routes go away after 50 boss kills on the route
 * Color convoy routes (yellow through orange to red) to show kill progress
@@ -157,6 +372,7 @@ In response to feedback, we rescaled the scouting rewards and added more, and we
 We are also experimenting with tank switching outside of town. We are considering adding the trigger cooldown penalty to in-town switches as well (feedback welcomed on this).
 
 ###[Build 63](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=258)
+_Aug 14, 2013_<br>
 * Added a new tank, the Kraken
 * Reworked the old Augments Menu to disallow purchasing of augments with VP.
 * Removed VP indicator from HUD
@@ -174,6 +390,7 @@ As Convoy routes were spawning Convoys too often, we've increased the delay betw
 Finally, this week we have removed the ability to purchase augments with Victory Points. Because of this, there is no longer any need to display your victory points on your screen, so the HUD has been updated accordingly. The new menu that replaces the augment menu is likely to be expanded to display more in-game tank stats later on.
 
 ###[Build 62](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=254)
+_Aug 7, 2013_<br>
 * Add Minotaur tank
 * Add new icon for invincibility triggers
 * Replace Trailblazer blink with gun activation trigger
@@ -191,6 +408,7 @@ The old Super Tank and Cross Building were a mess of special case code. I cleane
 I made some more Zeta changes. The idea is to reduce accusations of bomb-dragging by having the bombs tossed more frequently but with less accuracy and more delay. I also hope that these changes will also encourage tactics other than the "hornet's nest". Let me know if you think the encounter is improved or worsened.
 
 ###[Build 61](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=251)
+_Aug 2, 2013_<br>
 * Add convoy routes
 * Fix bug where liquidate tried and failed to sell to yourself
 * Increase lifetime of Zeta bombs from 1 to 1.5 seconds
@@ -204,6 +422,7 @@ A newly discovered route spawns a lot of convoys quickly, but over time routes d
 The idea behind this change is to encourage exploration (more convoys!), get convoys away from Origin, and give players a chance to prepare the ground for convoy hunting by clearing forts along the convoy routes. We are very interested in feedback on this feature.
 
 ###[Build 60](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=242)
+_Jul 25, 2013_<br>
 * Added Automeld for short-term and long-term storage
 * Added a confirmation dialog for purchasing items
 * Added a market plot when listing items for sale
@@ -219,6 +438,7 @@ Update 7/26: We've pushed a hotfix that fixes the ghost items bug and changes so
 This hotfix should also should stop some of the problems causing recent server downtime.
 
 ###[Build 59](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=238)
+_Jul 18, 2013_<br>
 * Added Leaderboards (button is next to augment menu button)
 * Items now attempt to liquidate automatically when they expire from the pocket.
 * Fixed Cutlass shield regen delay to be uniformly 5 seconds.
@@ -226,6 +446,7 @@ This hotfix should also should stop some of the problems causing recent server d
 There's only a couple of changes this week due to some company vacations. Leaderboards have been added as a fun and interesting way to see how you're doing compared to everyone else. We've added some leaderboards that we thought would be fun, but if you have ideas for new leaderboards, let us know!
 
 ###[Build 58](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=235)
+_Jul 9, 2013_<br>
 * Add Cutlass class
 * Make Predator's two AoE attacks more pronounced in the enemies they affect (6:1 ratio)
 * Simplify graphics for Hurricane, Silver, Phantom, Valkyrie, Mustang, Predator, Wildfire
@@ -247,6 +468,7 @@ I am hoping that the changes to the buy offer menu will help foster an efficient
 Let me reiterate that in the closed alpha, no botting or hacking of any kind is allowed. Thanks for helping us by respecting this rule.
 
 ###[Build 57](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=229)
+_Jul 3, 2013_<br>
 * Fix up tank menu visuals. These are still not awesome, but they are a little less bad
 * Add big encounter (Zeta Complex) when a region is cleared
 * Nerf Paladin healgun
@@ -259,6 +481,7 @@ Let me reiterate that in the closed alpha, no botting or hacking of any kind is 
 * Paladins in even small groups were very overpowered, hence the nerf. People were chasing convoys into the wilderness with impunity. :P
 
 ###[Build 56](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=226)
+_Jun 27, 2013_<br>
 * Added Paladin, a new support tank class
 * Added a new tank menu that supports an unlimited number of tanks.
 * Removed the ability to purchase tanks with VP
@@ -270,6 +493,7 @@ As you can see, there are less changes than usual this week due to vacations, bu
 One of the major changes is the removal of the ability to purchase tanks with VP. This means that to play the new tank, you'll need a Tank Unlock item of the appropriate level, 16. We're hoping that this will be how all future tanks get unlocked. Your feedback on this idea in practice is welcomed, especially for the newer players who don't already have every tank unlocked.
 
 ###[Build 55](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=224)
+_Jun 20, 2013_<br>
 * Your own buy offers no longer show up when you try to liquidate an item
 * Added basic sorting to Items For Sale menu
 * Correctly remove tooltips when opening buyoffer / selloffer menus
@@ -305,6 +529,7 @@ Rob and I are both taking some time off after this week, so while there will be 
 Other stuff we're looking at for the future are ways to provide more rewards to players for exploring and building in the early-mid game, and some extremely difficult, but rewarding challenges for the endgame.
 
 ###[Build 54](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=216)
+_Jun 12, 2013_<br>
 * Increase convoy spawn rate by 5% per cleared region
 * Added new victory condition: 250 convoy boss kills
 * Adjusted convoy loot tables to drop more items at lower levels and always have a guaranteed drop
@@ -322,6 +547,7 @@ Rob also added a new convoy this week, the Ion Freighter. This convoy protects i
 Finally, we made some changes to the chat and name system to help prevent people impersonating the server/game. Server messages are now displayed in a special name color, so if a message has that color, you can be assured it's from the game, and not somebody else. I'd also like to take this chance to remind you that Rob and I will never ask you for your password in game, and you should not divulge that information to anyone, regardless of who they claim to be.
 
 ###[Build 53](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=210)
+_Jun 5, 2013_<br>
 * Coin Indicator no longer updates until poof hits
 * Replaced buttons in various dialogues with new, shinier buttons.
 * Make Convoys travel town-to-town
@@ -337,6 +563,7 @@ Convoys now travel from town to town instead of in a straight line across the ma
 This week Rob also added a new Convoy, the Flux Barge, to test the new version of our tank creation tools. He also reduced drop rates of the normal convoys, and made this new, more difficult convoy drop at roughly the old rate. This is partly because Convoys should now be slightly easier to kill, as their town-to-town paths take them through more areas that are guaranteed to be cleared.
 
 ###[Build 52](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=209)
+_May 30, 2013_<br>
 * Add indication of current augment/storage level on the use button
 * Give new colors to protomod, storagespace and tankunlock items
 * Change victory region count to 10
@@ -354,6 +581,7 @@ All transactions are taxed 10%. This is the same rate that eBay charges. We'll e
 Future plans in this area include putting items up for sale at a given price, as opposed to just liquidating for the current best buy offer. Also we are considering an auto-melder, which melds up items as you buy them to prevent your inventory filling overnight with bought items.
 
 ###[Build 51](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=200)
+_May 22, 2013_<br>
 * Add coins
 * Reduce Spectre's Rotational Overcharge rate of fire bonus from 300% to 100%
 * Subtract 12 hours from short term storage time remaining at death
@@ -369,6 +597,7 @@ There's been plenty of discussion in other threads about the new death penalty a
 And don't forget the data dump at http://grid12.com/grid12statisticdata.sql . It's got all the drop rates and combat stats. 
 
 ###[Build 50](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=191)
+_May 15, 2013_<br>
 * Reskin the town teleport and tank menu buttons
 * Add storage space items
 * Add tank unlock items
@@ -383,6 +612,7 @@ You can also "meld" two identical level N items to make a level N+1 item of the 
 I'm considering implementing augment items next, but maybe I should skip those and go right to the item marketplace. I'll have to think about that.
 
 ###[Build 49](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=185)
+_Mar y, 2013_<br>
 * Buff Valkyrie, Spectre, Hurricane; nerf Fury, Wildfire, Avenger
 * Have convoys properly recover from immobilization
 * Support multimember convoys
@@ -409,6 +639,7 @@ We are making more progress on items. You can now "use" a protomod to make a lit
 I made a new enemy bomb tossing behavior and added it to the GCT. I also buffed the GCT minions. The GCT is still not a very interesting enemy and I will probably dump it at some point.
 
 ###[Build 48](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=179)
+_May 1, 2013_<br>
 * Save items (eg. protomodules) in the database for up to 24 hours
 * Add per-item popup menu with delete option
 * Make each level of protomodule twice as rare as the level below it
@@ -434,6 +665,7 @@ We continue to explore the new UI style. We'd appreciate feedback on the changes
 We are considering ditching the VP system for buying tanks in favor of having tank unlocks drop as loot. The idea is that you can either use the unlock items or trade them to other players. We can do a similar thing with augments. Does this sound fun?
 
 ###[Build 47](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=172)
+_Apr 24, 2013_<br>
 * Improve resource (texture, memory) reclamation, especially at death
 * Improve framerate by putting all lasers in a single nd2d cloud
 * Add first type of item: protomodules
@@ -450,6 +682,7 @@ We are also trying out a new user interface style. Not that we really had an old
 We gave out more invitations -- everyone who's played in the last 2 weeks should have at least 5 invites to give out. Please invite your friends to play!
 
 ###[Build 46](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=167)
+_Apr 17, 2013_<br>
 * Use batches to speed up vehicle drawing
 * Don't draw enemy icons of far-away regions
 * Use static per-region enemy icon textures when zoomed way out
@@ -467,6 +700,7 @@ You'll notice a pause when zooming out to the region level; this only happens on
 Tim has begun work on a new loot system for items. "Items" are things that you'll have limited storage for, unlike crystal splinters or gridshards. We are planning to roll this system in by stages. Hopefully we'll have some part of it to show off next week.
 
 ###[Build 45](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=159)
+_Apr 10, 2013_<br>
 * Fix some broken disarm visuals
 * Fix bug where some augments were not working when newly purchased
 * Add new stats widget that shows Stage3d draw calls and triangles
@@ -475,6 +709,7 @@ Tim has begun work on a new loot system for items. "Items" are things that you'l
 Most of our time went into figuring out how to pack textures into spritesheets so that we can avoid sending textures to the video card so often. We were successful for ground panes (3 textures now instead of 48), and we hope next week to do the same for vehicles. We are shooting for one texture per vehicle type, rather than one texture for each individual hull, turret and gun on the screen.
 
 ###[Build 44](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=150)
+_Apr 3, 2013_<br>
 * A new test client produced by the Flash Builder 4.7 compiler (details below)
 * Adjust Silver shields
 * Buff Mustang shields
@@ -490,6 +725,7 @@ Most of our time went into figuring out how to pack textures into spritesheets s
 We also started experimenting with a new Flash compiler. To use the test client built with this new compiler, go tohttp://grid12.com/test1/. We are interested in any differences you notice, in terms of performance or bugs. Also, we've noticed that the test client sometimes displays a different Stage3D driver.
 
 ###[Build 43](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=143)
+_Mar 21, 2013_<br>
 * Add VP tank unlock system
 * Remove Cobra, Scorpion, Pegasus & Peacekeeper
 * Reset everyone's victory points and augments
@@ -500,6 +736,7 @@ We also started experimenting with a new Flash compiler. To use the test client 
 * Make shotguns work even if center of target is not hit
 
 ###[Build 42](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=123)
+_Mar 13, 2013_<br>
 * Add health bars (enable/disable them with 'J')
 * Add Fury triggers: Micronova, Differential Grav Mine, Chronoton Hyperboost, Mass-Energy Transform
 * Add Wildfire triggers: Mass Projection, Positive Target Lock, Dimensional Shift, Plasma Injection
