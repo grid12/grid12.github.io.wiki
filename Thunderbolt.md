@@ -21,4 +21,16 @@ Lightning Damage	|+9%
 Proximine Cooldown	|+5%
 
 ##Triggers
+* <b>Battlemode Toggle</b>
+<br>Switches between sharpshooter and close combat configurations. (Hotkey: 1)
+<br>○ Cooldown: 5 sec
+* <b>Weapon Overcharge</b>
+<br>Redirects exhaust energy to temporarily amplify weapon performance. (Hotkey: 2)
+<br>○ Cooldown: 25 sec
+* <b>Proximine Deployment</b>
+<br>Discharges an array of high-explosive proximity mines. (Hotkey: 3)
+<br>○ Cooldown: 18 sec
+* <b>Tactical Forcefield Replenish</b>
+<br>Reinforces shield buffers according to the current battlemode. (Hotkey: 4)
+<br>○ Cooldown: 22 sec
 ##Tactics
