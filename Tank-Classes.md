@@ -32,4 +32,4 @@ Just like other items, tank unlocks can be melded, resulting in a higher level t
 [<img src=http://i.imgur.com/jwcP4nT.gif title="Lvl 18 Guardian">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/iTe4GtE.gif title="Lvl 19 Kraken">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/G64gPvy.gif title="Lvl 20 Vindicator">](http://www.reddit.com/r/grid12)
-[<img src=http://i.imgur.com/PnZZoUx.gif title="Lvl 20 Thunderbolt">](http://www.reddit.com/r/grid12)
+[<img src=http://i.imgur.com/PnZZoUx.gif title="Lvl 20 Thunderbolt">](https://github.com/grid12/grid12.github.io/wiki/Thunderbolt)
