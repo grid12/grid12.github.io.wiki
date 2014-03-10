@@ -7,11 +7,18 @@
 The Thunderbolt is a great all-around tank that can control crowds but also can deal heavy long-range damage. The Thunderbolt has good shield strength and is very durable. With two different combat modes, Sniper and Close combat, the Thunderbolt can take out minions in Close Combat mode, while also being able to deal heavy damage to a designated target in Sniper mode.
 [Back to Tank Classes](https://github.com/grid12/grid12.github.io/wiki/Tank-Classes)
 ##Weapons and Shields
-(Will add more later)
+The Thunderbolt has a long range gun when in Sniper combat mode that deals good laser damage from long range. The gun does 75 base damage per shot, and with multipliers and modules, that number can increase exponentially. In CQB, Thunderbolt has a lighting gun that can shoot up to three targets at once for 40 base damage. CQB is great for the disposal of minions and clearing of wall barriers. 
+
+The Thunderbolt has five shields, four of which surround the entire tank in a symmetric fashion. The fifth shield guards the front of the tank where the Thunderbolt's main gun is in Sniper mode. It is very useful for tanking shots to the front of the tank when dealing damage in Sniper mode (Thunderbolt can only shoot while facing target in Sniper mode)
+
+**[Specific base stats on the Thunderbolt can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-192)**
 ##Mods
 
 Module Name	|Bonus
 ---|---
 Laser Damage	|+9%
-Lightning Damage	|+5%
+Lightning Damage	|+9%
 Proximine Cooldown	|+5%
+
+##Triggers
+##Tactics
