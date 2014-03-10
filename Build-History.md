@@ -612,7 +612,7 @@ You can also "meld" two identical level N items to make a level N+1 item of the 
 I'm considering implementing augment items next, but maybe I should skip those and go right to the item marketplace. I'll have to think about that.
 
 ###[Build 49](http://grid12.proboards.com/index.cgi?board=general&action=display&thread=185)
-_Mar y, 2013_<br>
+_May 8, 2013_<br>
 * Buff Valkyrie, Spectre, Hurricane; nerf Fury, Wildfire, Avenger
 * Have convoys properly recover from immobilization
 * Support multimember convoys
