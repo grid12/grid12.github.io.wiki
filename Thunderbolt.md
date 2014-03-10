@@ -37,4 +37,5 @@ Proximine Cooldown	|+5%
 ##Tactics
 
 <b>Sharpshooter Mode:</b>
+
 <b>Close Combat Mode:</b>
