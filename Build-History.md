@@ -1,3 +1,1141 @@
+###Build 72
+Hello all Brave Testers! We present...build 72:
+
+Add Dreadfang Carrier Patrol
+Fix buggy concentric supply caches & subcommanders
+Replace Trailblazer turret switch with blink
+Turn on Trailblazer gun all the time
+Reduce Phantom total dps from 90 to 80
+Increase Viking shield regen rate
+Nerf Minotaur's general purpose laser
+Buff Kraken's antivehicle gun
+The new "patrol" mechanic spawns armadas randomly about once every 20 minutes. They target midlevel and higher players that are near wilderness areas. The first patrol is the Dreadfang Carrier, which has no guns, but launches lots of Dreadfang Fighters. This feature is new and pretty rough around the edges, and we'd like feedback.
+
+As always, thank you so much for your help with the game. We appreciate it!
+
+###Build 71
+Greetings to all Brave Testers, and welcome to build 71! Changes:
+
+Increase convoy tank unlock drops by one level
+Fix bug with swirly camera and supply cache icons
+De-specialize Cutlass and Kraken a little
+Add new miniboss: X35 Subcommander
+Spawn supply caches 3 at a time, randomly, as 3x3 boxes
+Cutlass and Kraken got their specialized anti-air and anti-minion guns nerfed, and their general-purpose guns buffed. Cutlass should be less useful against convoys now, but I'm hoping both tanks will be more useful in general situations.
+
+The new miniboss spawns when a region is 75, 80, 85, 90, and 95% clear. It's a 5x5 box which you must clear to fight the boss. You get a tank unlock prize for clearing the box, and he drops loot like a convoy boss. The 75% regionboss was eliminated.
+
+Supply caches are about 1/3rd of their previous size, and they spawn in threes. Once a region is half cleared, each fortress kill has a 2% chance of spawning a group of supply caches -- so expect 9 spawns per region. Our hope is that they'll overlap sometimes (even with subcommanders) to provide interesting combos.
+
+In general, we're pleased with the new on-map minigames. We hope to add more over time. However, Tim is hoping to get a new "patrol" or "hunter-killer squad" feature working next.
+
+Please give feedback in this thread. Thanks for playing!
+
+###Build 70
+Hi all,
+
+Welcome to build 70! Changes this week:
+
+Remove automeld from short term storage
+Sort long term storage by type/level
+Allow short term storage to sort by time left or type/level
+Add supply caches
+Add Vindicator class
+Increase Phantom outer shield delays by 1 second
+Let minions wander approximately twice as far from their home forts
+A supply cache appears when a region reaches 50% cleared. Another shows up at 55%, 60%, etc up to 95%. We'll probably play with these percentages over time. Clearing all the forts in the box yields a tank unlock item. We are hoping to add a version of this next week which spawns a boss when the box is cleared. (The box spins incorrectly in swirly-camera mode. We'll try to address this next week.)
+
+The Vindicator is the first of the level 20 tanks. The plan is to add more of these over time. He's designed to be harder to use but with a bigger upside for those who can master him.
+
+We increased the minion wander distance in order to make it more difficult to build long skinny paths through enemy territory, and to make it less viable to make a safe spot by killing a single small fort.
+
+We appreciate your help in testing the game. Thanks for playing!
+
+###Build 69
+Salutations Brave Testers!
+
+We just released build 69. User-visible changes include:
+
+Complete 3 module properties per tank class
+Buff Quantum Carrier loot to Ion/Flux levels
+Give XP instead of items for exploration
+Give convoy final loot as a prize instead of a loot bag
+Stop showing personal stats in region tooltips
+Give minerals a game object
+Add a zoom level
+Give tank unlocks for leveling towns
+Please let us know of bugs you find or suggestions you have.
+
+###Build 68
+Hello Brave Testers!
+
+We just pushed build 68. Changes include:
+
+Implement some module bonuses
+Add mineral deposits
+Give rewards for leveling towns
+Fix bug where some towns wouldn't level up
+We did a larger than average amount of work under the hood this week. We expect that this will continue as we start implementing anti-cheat code and otherwise robustifying things in preparation for a wider release.
+
+Tim implemented many but not all of the module bonuses. Any module that doesn't say "property A" or "property B" is working. Bonuses are typically 5% per +, with a cap of 10 pluses per property. So if you have +5 shield strength and +6 shield strength modules installed, you'll only get 10 pluses worth of benefit. We expect to have 2 properties defined per tank class by build 69. We plan to add 3rd, 4th, etc properties, but we are not sure if we'll do it in 69, 70, or much later.
+
+Mineral deposits are little blue squares that scouts can discover. Connect them to civilization (like you would with a town) to get a reward. Currently they only show up as map icons, but we plan to add game objects for them soon.
+
+Minerals are the first feature of a set of mechanics we are calling "map-based explicitly-rewarded minigames". The idea is to reduce the mindless lawnmowering of enemies in favor of map-based objectives. Other examples might be a square of 25 forts which you can clear out to summon a boss, or a fortress that a town wants you to kill for a reward, or a chain of forts (each leading to the next) which you kill in order to start some event. All of these objectives are marked on the map so that everyone can participate. The idea is that after they players have done enough of these objectives, the region can be easily finished off to bring on the zeta/omicron.
+
+As always we thank you profusely for your help in testing Grid12. You guys are great!
+
+###Build 67
+Hello Brave Testers, it's time for build 67!
+
+Enable installation of modules into tanks
+Re-randomize module properties at buy/sell
+Remove all but 6 of the 23 zoom levels
+Debuff groups of fortresses that are cut off from the main mass of enemies
+Eliminate gridshards
+Eliminate buildings & their sockets
+Eliminate town wealth display in tooltip
+Automatically level up cities to fit cleared radius
+Set max city level to 12
+Give maxed-out cities a new icon
+Color all cities blue except unconnected level 0 stubs
+This week Tim pushed forward with the module project, building the UI and database components that allow you to install modules into your tanks. They still don't do anything, but he's hoping to get that part going in the next build.
+
+I removed most of the zoom levels. I really like this change, but I'm wondering if people miss any of the levels or wish we had fewer still. Please let us know!
+
+If you can clear a ring around a group of enemies, they take 50% hits to speed, turn rate, turret turn rate, minion creation rate, and max minions. Is this fun? Is it exploitable?
+
+This week I also removed gridshards and buildings. You now level towns by clearing the surrounding area, and you debuff enemies by ringing them. There is not currently a prize for leveling a town, but we're thinking that perhaps we'll add one next week.
+
+Thanks for helping us test out the game! Please post feedback below.
+
+###Build 66
+Hello all. Welcome to Build 66! Here are the changes for this week:
+
+Fixed a display error with the minute display of short-term items
+Added a new Region Boss: Omicron Complex
+Spawn an additional region boss when region is 75% cleared
+Fixed some broken vehicle radii
+Changed Module Slot unlock levels to 15, 25, 40, 60
+Modules now generate with randomized properties
+Module properties display in the popup menu for an item in the inventory
+This week, we have more changes to introduce module items. Modules now generate and display properties, and these can be viewed in the inventory menu, although right now, we just have placeholders in for each tank. We also rescaled the levels at which module slots unlock. This may mean that some previously unlocked slots are now locked.
+
+This week also adds a new region boss, the Omicron Complex. This boss spawns as an alternative to the Zeta, and we hope you enjoy the challenge of figuring out how best to take down this enemy. Furthermore, we are now spawning a second region boss when regions are just 75% cleared, so this should give you more chances to get a crack at these bosses.
+
+Next up for modules will be the ability to actually install them into your tank.
+
+Please report any bugs in this thread, as well as any other reactions or thoughts. Thanks again for helping to test the game.
+
+###Build 65
+Hello Brave Testers! It's time for build 65! Changes include:
+
+Buff Mustang side shields
+Buff Silver small gun DPS
+Buff Wolverine shield thickness and delay
+Buff Wolverine main gun a little
+Reduce Viking shield delay
+Allow reload to occur even if clip is not empty
+Give Viking a Hurricane-like shield refill
+Buff Hurricane DPS
+Add healgun to Hurricane
+Replace Hurricane immobilize with explosion
+Buff cooldown on Hurricane target limit trigger
+Change Phantom invincibility to cloak
+Change Phantom immobilize to gun overdrive
+Make Phantom shield refill do only outer shields
+Buff Phantom inner shield delay
+Buff Phantom shield thickness
+Buff Phantom hp
+Don't paint enemy region icon sprites for faraway regions
+Add module items
+Add leaderboards for most total xp and most tank xp
+Show module item slots on tank stats menu
+Add Quantum Carrier convoy
+I did a lot of buffing this week to improve some of the poor, sad, underplayed tanks. I think it will be interesting to see whether they get played more now. [Silver and Mustang are still not up to the level of the others, but that's on purpose.]
+
+Tim began work on module items. Module item drops should be about half as common as coin drops, and they'll always be level 1. You can meld and trade them as normal. He also added a display of unlocked item slots on the tank stats menu. Right now we have the slots unlocking at levels 5, 10, 15 and 20, but you should expect that to change and for xp to be wiped in the coming weeks. Eventually, each level N module item will have a random collection of N pluses(such as, +2 bomb cooldown, +1 healing for a level 3 Hercules module), and you'll be able to install them into the slots with the Use button. The random properties will reset when an item is bought or sold on the market.
+
+Please post in this thread with comments, suggestions, gripes. Thanks so much for your help!
+
+###Build 64
+Greetings Brave Testers!
+
+Tim and I just pushed build 64. Changes include:
+
+Only show convoys on map when they are near a player or town
+Have convoy routes go away after 50 boss kills on the route
+Color convoy routes (yellow through orange to red) to show kill progress
+Put convoy route radius multiplier back to where it was in 62 (.5 of a region)
+Add a per-tank-class XP-like mechanism
+Add a small item drop chance to convoy minions and fortress redoubts
+Reduce item awards for discovering towns and routes to level 7+
+Added item awards for discovering a region, clearing a region and connecting a town
+Made all item awards "social" for everyone near the awardee
+Remove VP award notification at region clear
+Require a "skirt" of cleared land outside a town before it can level
+Make pizzas immune to immobilize
+Make GCT, drill station, delta and the 2 largest zeta buildings immune to disarm
+Add another .5 second to zeta bomb delay
+Allow rural tank switch, at cost of putting all triggers on cooldown
+The big experiment this week is only showing convoys when they are near players or towns. The detection radius is about 3 fortress widths, measured from the player or edge of the town to the center of the convoy. I'm hoping that this will both reduce the convoy icon spam and increase the importance of leveling certain towns, while encouraging the playerbase to select strategic sections of the convoy route to turn into chasing lanes.
+
+We are hoping that having the routes dry up and disappear will give a sense of completion, as well as eliminating the visual clutter associated with the mostly-useless inner routes in the late game. We are also hoping that the new route colors will help players identify which routes will most benefit from additional lane-building.
+
+We've also started working on an XP-like system (or maybe it's like frequent-flyer miles?) where you get points on a per-tank-class basis. Currently you get 1% of any gridshard pickup in XP. We are thinking that the XP will someday unlock slots in the tanks into which you can socket items. We are also planning to do an XP reset in a few weeks, after we evaluate how the pickup and leveling formulas are working.
+
+In response to feedback, we rescaled the scouting rewards and added more, and we made them go to everyone nearby in the same way loot does (one fortress width).
+
+We are also experimenting with tank switching outside of town. We are considering adding the trigger cooldown penalty to in-town switches as well (feedback welcomed on this).
+
+Thanks to everyone for helping us test. You guys are great!
+
+###Build 63
+Hi everyone, welcome to build 63! Here are the changes for this build:
+
+Added a new tank, the Kraken
+Reworked the old Augments Menu to disallow purchasing of augments with VP.
+Removed VP indicator from HUD
+Made convoy routes spawn convoys less often, but made them more common.
+Buffed Trailblazer gun
+Display Convoy Routes on the map
+Added an item reward and shoutout for discovering Convoy Routes and Towns
+This week, we have another new tank, the Kraken. This tank specializes in killing smallish vehicles. Please let us know if you think it's too strong or too weak.
+
+Based on your feedback, we've redone the Trailblazer gun to hopefully be more effective. Give it a try again and let us know.
+
+As Convoy routes were spawning Convoys too often, we've increased the delay between spawns, but we have made more of them appear on the map in order to compensate. Because of this change, we've also had to declare victory on the current map, so this build will start a fresh map. This gives you a chance to try one of the other new features, item rewards for discovering convoy routes and towns. These are given to the first person to discover a route or town, and are pretty nice, so we hope they incentivize players to search these things out. Convoy routes also are displayed on the client now as red lines, to help you plan your clearing activities and see where a convoy will go.
+
+Finally, this week we have removed the ability to purchase augments with Victory Points. Because of this, there is no longer any need to display your victory points on your screen, so the HUD has been updated accordingly. The new menu that replaces the augment menu is likely to be expanded to display more in-game tank stats later on.
+
+Please report any bugs in this thread. Thanks again for your time testing the game.
+
+###Build 62
+Hello all, and welcome to build 62! Changes include:
+
+Add Minotaur tank
+Add new icon for invincibility triggers
+Replace Trailblazer blink with gun activation trigger
+Change cross building and super tank in to the Nova fortress
+Increase triggering range (but not throw distance) for Zeta bombs; reduce bomb damage; increase bomb delay
+Show market plot even if you can't afford to buy an item
+Fix bug where automeld long-term wasn't melding with newly picked up items
+The Minotaur is meant to be strong at clearing forts, but weak to flyers. Its effectiveness vs the Zeta is not really known. Please let us know if you think it's too strong or too weak.
+
+The Trailblazer now has a gun! But it only affects minions, not buildings, and you can use it for 15 seconds with a one-minute cooldown. Best employed to keep pesky flyers away when trying to heal at a Watchtower. We'd appreciate feedback on this.
+
+The old Super Tank and Cross Building were a mess of special case code. I cleaned all that out and reimplemented them using the fortress code we use for almost everything else (except Drill and GCT). It doesn't act completely the same, particularly the drones, but I hope it'll still be fun. The new "Nova Cannon Emplacements" are now buildings (not minions), so their numbers will not be reduced by facilities. The drones don't disappear when you take down the cannon. The Nova Power Unit now has 5x the hit points and a lot more healing power too.
+
+I made some more Zeta changes. The idea is to reduce accusations of bomb-dragging by having the bombs tossed more frequently but with less accuracy and more delay. I also hope that these changes will also encourage tactics other than the "hornet's nest". Let me know if you think the encounter is improved or worsened.
+
+As always, thank you so much for helping us with the game!
+
+###Build 61
+Hi all,
+
+Due to vacation, illness and subborn bugs, we present build 61, better late than never.
+
+Add convoy routes
+Fix bug where liquidate tried and failed to sell to yourself
+Increase lifetime of Zeta bombs from 1 to 1.5 seconds
+Fix bugs with teleport to people whose names are substrings of other players
+Convoys now spawn on fixed routes. Each route spawns a convoy every 5 minutes, plus one minute per convoy boss killed on that route. Clearing regions increases spawn rates as normal.
+
+Routes are randomly generated for each map, and must be discovered by players. Routes do not spawn convoys until players have discovered them. The closest route to Origin is half a region away; the next closest route is one region away, etc. Routes are not shown on your map, but by watching where the convoys go, you should get a good idea of where they lie.
+
+A newly discovered route spawns a lot of convoys quickly, but over time routes dry up.
+
+The idea behind this change is to encourage exploration (more convoys!), get convoys away from Origin, and give players a chance to prepare the ground for convoy hunting by clearing forts along the convoy routes. We are very interested in feedback on this feature.
+
+Thanks for playing!
+
+###Build 60
+Hi all, welcome to Build 60!
+
+Added Automeld for short-term and long-term storage
+Added a confirmation dialog for purchasing items
+Added a market plot when listing items for sale
+Again, vacation means there are less changes than usual, but what changes there are are pretty neat if I do say so myself. With this build, we've added automeld capabilities to both item storage areas. You can turn automeld on or off for each storage area using toggles in your inventory menu. While automeld is on, whenever you get a new item, the game will attempt to automatically meld that item if possible (and the same for any resulting item, and so on).
+
+We hope this not only makes inventory management easier and less time-consuming, but also makes purchasing small items to meld up easier. You can purchase small items and not have to log back in to meld them up and make your buyoffer valid as well. We hope this will also help people who want to sell small items, as this should increase the demand for those items, and thus increase their value.
+
+The other changes this week add market plots for users when they list an item for sale, and in the new purchase item confirmation dialog. These let you see what a reasonable price for this item might be, based on previous sales. The confirmation dialog also means that you can't accidentally buy something through a misclick. It should also make it clearer when you can't purchase an item due to lack of coins or storage space.
+
+Please post feedback or bug reports in this thread. As always, we thank you for your time and help in testing Grid12.
+
+Tim
+
+Update 7/26: We've pushed a hotfix that fixes the ghost items bug and changes some of the automeld logic. Now, here is the way the toggles work: If you have automeld longterm on only, you can automeld in combinations of long+long, long+short, short+long. If you have automeld shortterm on only, you can automeld in combinations of short+short If you have both on, you can automeld in combinations of long+long, long+short, short+long, short+short.
+
+This hotfix should also should stop some of the problems causing recent server downtime.
+
+If you continue to see the ghost items bug, please report it in this thread.
+
+###Build 59
+Hi all, welcome to Build 59!
+
+Added Leaderboards (button is next to augment menu button)
+Items now attempt to liquidate automatically when they expire from the pocket.
+Fixed Cutlass shield regen delay to be uniformly 5 seconds.
+There's only a couple of changes this week due to some company vacations. Leaderboards have been added as a fun and interesting way to see how you're doing compared to everyone else. We've added some leaderboards that we thought would be fun, but if you have ideas for new leaderboards, let us know!
+
+There should be another build next week, likely with more changes than this week.
+
+Please report any bugs and other issues in this thread. Thanks again for your help and time in testing Grid12.
+
+###Build 58
+Hi folks! Welcome to build 58!
+
+Add Cutlass class
+Make Predator's two AoE attacks more pronounced in the enemies they affect (6:1 ratio)
+Simplify graphics for Hurricane, Silver, Phantom, Valkyrie, Mustang, Predator, Wildfire
+Replace many "overdrive" trigger icons with better ones
+Add new medium square fortress: Security Tower
+Improve rubberbanding on GCT/Zeta bombs
+Add random jitter to bomb cooldowns to reduce stacking
+Fix "player icon left behind" bug
+Draw tank menu in color again
+Sort buy offers by type and level
+Add graph of recent sale prices to buy offer menu
+Consolidate item delete and liquidate buttons
+Cutlass is the new level 17 class. It's an anti-air tank, meant for dealing with clouds of flying minions. Let me know if it's OP vs convoys, as that is not its intended role.
+
+The Security Tower is not meant to be super dangerous, but it is meant to take up a lot of space. This is to make it harder to chase convoys through the wilderness. It should also make scouting tougher, as it occupies half the locations formerly taken by scout-friendly watchtowers.
+
+I am hoping that the changes to the buy offer menu will help foster an efficient economy. I'm also starting to lean toward an auto-melder, which you can turn on to auto meld eligible items in your short or long term inventories (or both).
+
+Let me reiterate that in the closed alpha, no botting or hacking of any kind is allowed. Thanks for helping us by respecting this rule.
+
+I am heading off for a vacation, so new builds may not happen as frequently. We'll try to let you know once we've decided the schedule.
+
+As always, please report bugs and other issues in this thread. Thanks very much for your help in testing Grid12!
+
+###Build 57
+Hi all,
+
+We just posted build 57. User-visible changes include:
+
+Fix up tank menu visuals. These are still not awesome, but they are a little less bad
+Add big encounter (Zeta Complex) when a region is cleared
+Nerf Paladin healgun
+Add visual for Paladin disarm
+Attempt to execute a player's buy offers when he/she gains coins or storage space
+Double chat line length to 160 characters
+Let melding or other inventory actions prevent idle kick
+Show a poof (indicator) when unlocking a new tank class
+Make tossed GCT bombs more visible
+Paladins in even small groups were very overpowered, hence the nerf. People were chasing convoys into the wilderness with impunity. :P
+
+Please post your comments, ideas, etc here. Thanks for playing!
+
+###Build 56
+Welcome to Build 56. Sorry about the delay again! This time it was out of our hands. Here are this weeks changes:
+
+Added Paladin, a new support tank class
+Added a new tank menu that supports an unlimited number of tanks.
+Removed the ability to purchase tanks with VP
+Buffed Predator main gun damage
+Buff Hornet gun damage
+As you can see, there are less changes than usual this week due to vacations, but these changes are quite exciting! There is a brand new tank to play with, the Paladin, so let us know what you think of it. We've also made adjustments to a couple of the tanks that we felt were weaker than the rest, so give them a try and let us know how they feel now.
+
+One of the major changes is the removal of the ability to purchase tanks with VP. This means that to play the new tank, you'll need a Tank Unlock item of the appropriate level, 16. We're hoping that this will be how all future tanks get unlocked. Your feedback on this idea in practice is welcomed, especially for the newer players who don't already have every tank unlocked.
+
+Thank you once again for your continued help in testing Grid12. As always, we appreciate your feedback and time spent playing the game. Please report bugs and other issues in this thread.
+
+###Build 55
+Welcome to build 55. Thanks for being patient with the delay. Here are this week's changes:
+
+Your own buy offers no longer show up when you try to liquidate an item
+Added basic sorting to Items For Sale menu
+Correctly remove tooltips when opening buyoffer / selloffer menus
+Tightened error conditions on numbers when editing buy offers
+Your own sell offers can no longer be seen in the Items For Sale menu
+Only tell players about the lowest priced item for sale for a given item type/level
+When making a buyoffer, autobuy items for sale if they would meet the conditions of the offer
+When listing an item for sale, autosell your item to an existing buyoffer if it would meet the conditions of the offer
+Notify seller of proceeds when selloffer triggers
+Removed "/10" from region conquer display
+Victory boss kills to 500 from 250
+Add loot drop for finishing convoy, fix "one armada member left" bug
+Have GCT drop no prosms, storage, or unlocks, but more augments & fewer splinters
+Have Drill station drop more storage and bigger unlocks
+Added new dialog for using augments on a different tank than your current one
+Added new dialog to confirm deletion of an item from storage
+Redesign Hercules Turret & Gun
+Hercules immobilize into disarm
+Add imobilization effect to Hercules and Fury proximity mines
+Drop proximity mine at Hercules location, not ahead
+Boost Hercules timebomb damage from 75 to 300
+This week brought a lot of changes, some big, some small. We have pushed a number of improvements to the market system this week, and they should make buying and selling items quicker, easier, and cleaner. Items now autobuy and autosell when placing offers if there is one that could match your offer somewhere. When this happens, whoever placed the second offer gets the best deal. For example, if I list an item for sale at 2 coins, and a buy offer exists at 3 coins, I sell the item for 3 coins. If I put a buy offer in for 3 coins, and the item exists for sale at 2 coins, I buy the item at 2 coins.
+
+In response to player feedback, we decided to increase the number of convoy kills required to end the game from 250 to 500. We also have done some rebalancing of loot to make killing drill stations more worthwhile.
+
+A new dialog has been added to help make using augment items easier. This new dialog shows you a list of tanks you could use that augment on, and their current augment level of that items type. A dialog has also been added to confirm item deletion, just so no one deletes an item by accident.
+
+Hercules has recieved some reworks and buffs, and he now can pack quite a punch while bringing along some strong disables. We'll probably continue to adjust him over the next couple of weeks, but give him a try this week and let us know what you think.
+
+Rob and I are both taking some time off after this week, so while there will be a push next week, it will likely not be very large. One of the things we're going to be working on is a new tank menu, and the removal of purchasing tanks with victory points. Along with this will be a new tank, so start collecting those unlock items now, as this tank will need a level 16 item to unlock. We plan to start pushing new tanks more often after this next one.
+
+Other stuff we're looking at for the future are ways to provide more rewards to players for exploring and building in the early-mid game, and some extremely difficult, but rewarding challenges for the endgame.
+
+Thanks again for your continued help in testing Grid12. We appreciate your feedback and time spent playing the game. Please report bugs and other issues in this thread.
+
+###Build 54
+Welcome to build 54. Here's the changes for this week:
+
+Increase convoy spawn rate by 5% per cleared region
+Added new victory condition: 250 convoy boss kills
+Adjusted convoy loot tables to drop more items at lower levels and always have a guaranteed drop
+Added Ion Freighter convoy
+Added the ability to list items from the inventory for sale and purchase items that have been listed for sale
+Added a different, special name color for server notifications
+Prohibited certain names from being chosen (names that impersonate the game)
+This week, we added the ability to make and browse sell offers. You can put any item in short-term or long-term storage up for sale, though short-term items will still disappear eventually. Items for sale can be browsed in a new menu. By clicking items in this menu, you can purchase them into your long-term storage, if you have enough space.
+
+We also made some more changes to convoys. Convoy kills are now the victory condition, instead of region clearing. Clearing regions now increases the rate at which convoys spawn. Also, based on your feedback, we've made it so convoys are guaranteed to drop at least some item.
+
+Rob also added a new convoy this week, the Ion Freighter. This convoy protects its rear by leaving a steady stream of mines behind it.
+
+Finally, we made some changes to the chat and name system to help prevent people impersonating the server/game. Server messages are now displayed in a special name color, so if a message has that color, you can be assured it's from the game, and not somebody else. I'd also like to take this chance to remind you that Rob and I will never ask you for your password in game, and you should not divulge that information to anyone, regardless of who they claim to be.
+
+Again, thank you for your continued help in testing Grid12. We appreciate your feedback, comments, and playtime. Please report bugs and other issues in this thread.
+
+###Build 53
+Welcome to build 53. Here are the changes:
+
+Coin Indicator no longer updates until poof hits
+Replaced buttons in various dialogues with new, shinier buttons.
+Make Convoys travel town-to-town
+Added a new Convoy: Flux Barge.
+Adjusted speeds of older convoys
+Adjusted Convoy drop tables.
+Moved Crystals to be behind Long-Term Storage when it is open.
+This week we spent some time polishing up our UI tools, to clean up some of the slapped-together UI that was made last week to get buy offers out, and to prepare for new UI projects such as making and browsing Sell Offers.
+
+Convoys now travel from town to town instead of in a straight line across the map. They still travel across the map, but they "visit" towns along the way, ostensibly to collect fuel from the sockets.
+
+This week Rob also added a new Convoy, the Flux Barge, to test the new version of our tank creation tools. He also reduced drop rates of the normal convoys, and made this new, more difficult convoy drop at roughly the old rate. This is partly because Convoys should now be slightly easier to kill, as their town-to-town paths take them through more areas that are guaranteed to be cleared.
+
+Thanks again so much for helping us to test the game, it's great to have active players giving us feedback. Please report bugs and other issues in this thread.
+
+###Build 52
+Sorry for the one-day delay, but we are happy now to present build 52! Changes include:
+
+Add indication of current augment/storage level on the use button
+Give new colors to protomod, storagespace and tankunlock items
+Change victory region count to 10
+Add liquidate button to inventory menu
+Add buy offers
+The big change this week is buy offers and liquidation. These allow players to buy and sell items to/from each other. There is no merchant or store run by Jetbolt. All transactions are player to player.
+
+If you want to buy an item, put in a buy offer for it. You specify type, level, quantity and price. If you don't have enough coins to afford the item, it's ok; the offer will hang around (but ignored) until you have enough cash. Likewise you need a free long-term slot to hold the item you'll buy, but if your storage fills the offer will be ignored until you free up a slot.
+
+You can sell (liquidate) an item for the current market price -- that is, the highest current buy offer. Remember that some offers will be ignored -- those where the buyer doesn't have enough cash or space. You can't liquidate items if there are no offers for it. You can currently sell to yourself; this may not be a good thing. :|
+
+All transactions are taxed 10%. This is the same rate that eBay charges. We'll experiment later with Apple-like levels (30%) and EVE-like levels (1%).
+
+Future plans in this area include putting items up for sale at a given price, as opposed to just liquidating for the current best buy offer. Also we are considering an auto-melder, which melds up items as you buy them to prevent your inventory filling overnight with bought items.
+
+As always, we thank you for your help testing Grid12. Please reports bugs and other issues in this thread.
+
+###Build 51
+Greetings testers! We just pushed build 51! Changes include:
+
+Add coins
+Reduce Spectre's Rotational Overcharge rate of fire bonus from 300% to 100%
+Subtract 12 hours from short term storage time remaining at death
+Show max prsim level and count on folded up display
+Add six new augment item types
+Eliminate protomod drops
+Add new triggers for Valkyrie: Quasonic Fire, Petacharge Reservoir, Ionic Flame Ejection, Stasis Web
+Coins will be used as currency to buy and sell items in the marketplace. There is no marketplace yet, but you can start collecting coins from convoy bosses. 1 in 5 of them will drop a coin. Once the marketplace is built, you'll be able to price things in fractional coins. Also, eventually (months from now) coins will no longer drop; you'll buy them for dollars from Jetbolt, or else you'll aquire them by selling items in the marketplace.
+
+There's been plenty of discussion in other threads about the new death penalty and the new augment items. The new augment items will be about twice as common as tank unlockers.
+
+And don't forget the data dump at http://grid12.com/grid12statisticdata.sql . It's got all the drop rates and combat stats. 
+
+We really appreciate your help testing Grid12. Thanks!
+
+###Build 50
+Greetings Brave Testers! Today we hit the half-century mark!
+
+Tim's on vacation this week, so I pushed build 50 to production all by myself. Changes include:
+
+Reskin the town teleport and tank menu buttons
+Add storage space items
+Add tank unlock items
+Add item melding
+OK! That was a short list. But there is much that needs more explanation.
+
+Storage space items drop infrequently in the world. When you use one of these, it increases your number of long-term storage spaces by one. But, you can't use a storage space item unless its level is larger than the number of storage spaces you already have. Also, be careful not to use a level 7 storage item when you have only 2 spaces.
+
+Tank unlock items also drop infrequently, but they are about twice as common as storage. Each one has a level which corresponds to one of the unlockable tank classes. Use these items to unlock classes. If you've already unlocked the class in question (with VP, maybe), you can't use the unlock item. But you may want to save it, to sell to another player (once we implement item selling, that is).
+
+You can also "meld" two identical level N items to make a level N+1 item of the same type. One of the melded items must be in long-term storage, or else there must be a long-term storage slot free, because the resulting level N+1 item will land in long-term storage. If any of these conditions aren't met, the meld button will be greyed out.
+
+I'm considering implementing augment items next, but maybe I should skip those and go right to the item marketplace. I'll have to think about that.
+
+In the meantime, please post bugs & comments here. Thank you very much for your help! Also, I topped up all the two-week active accounts to 5 invite codes.
+
+###Build 49
+Hello all!
+
+We just published build 49. Changes include:
+
+Buff Valkyrie, Spectre, Hurricane; nerf Fury, Wildfire, Avenger
+Have convoys properly recover from immobilization
+Support multimember convoys
+Add flanker and more tankers to antimatter convoy
+Add baryon transport convoy
+Start and end convoys a little bit off the map
+Don't start a convoy immediately on game start
+Fix a bug where the presence of multiple players could lead to multiple loot drops
+Improve server performance a little
+Cap Corsair gamma blast to 1500 hp of damage
+Fix "can't log in bug" which happened on 1 in 16 accounts
+Elliminate the pause to paint enemy icons on zoom out
+Implement long-term storage of items (2 slots per account)
+Allow protomods to be "used" to creat a fireworks display
+Make z and ESC teleport you to Origin, not the closest town
+Have GCTs toss a bomb every 3 seconds at the closest player
+Upgrade GCT minion bomb
+Make enemy AoE expolsions match the actual explosion radius (GCT, Watchtower)
+The buffs and nerfs are detailed here
+
+Convoys are big and strong and deadly now. They don't drop much, but once we have better loot you can be sure they'll drop it.
+
+We are making more progress on items. You can now "use" a protomod to make a little explosion, size depending on level. Long-term storage is now working; everyone gets 2 slots. Our first actual item will be a storage slot item -- use it to expand your long-term storage. Hopefully we'll have that by next week.
+
+I made a new enemy bomb tossing behavior and added it to the GCT. I also buffed the GCT minions. The GCT is still not a very interesting enemy and I will probably dump it at some point.
+
+Please post in this thread with bug reports and other comments. We really value your feedback. We topped up a 2-week active accounts up to 5 invite codes. Use "/codes" to see them, and give them to your friends. Thanks for playing!
+
+###Build 48
+Salutations to all Brave Testers!
+
+We have just released build 48. Visible changes include:
+
+Save items (eg. protomodules) in the database for up to 24 hours
+Add per-item popup menu with delete option
+Make each level of protomodule twice as rare as the level below it
+Reduce small fort protomod drop rate to 25%
+Add enemy convoy: antimatter tanker
+Revamp prism indicator
+Try some different colors for trigger buttons
+Lengthen chat fadeout time to 12.5 seconds
+Fix bug where new enemy icons were not displayed until after a zoom
+Fix bug where clicking an affordable but unpurchased tank outside of a town seemed to buy the tank
+Fix typos in Phantom and Hornet trigger tooltips
+Fix tank rendering in the tank menu
+Spawn up to four supertanks at each cross building
+Tim is rapidly producing more parts of the item system. He is currently implementing long-term storage of items.
+
+Small forts now have a 25% chance to drop a min level 1 protomodule. Half of these will be level 1; one quarter will be level 2; an eighth will be level 3, etc. The max is 10 levels above the base. Sometime soon we plan to implement combining items to level them up.
+
+We relaunched armadas as convoys. Currently the only type of convoy is a single antimatter tanker. These cross the map every 20 minutes. Kill them if you dare -- they drop a nice prism and level 5 and higher protomods. We hope to have many types of multi-member convoys eventually. Also note that immobilize currently doesn't work correctly on convoys -- they snap to where they would have been once the immobilize wears off.
+
+We continue to explore the new UI style. We'd appreciate feedback on the changes so far (item menu, prisms, chat, triggers).
+
+We are considering ditching the VP system for buying tanks in favor of having tank unlocks drop as loot. The idea is that you can either use the unlock items or trade them to other players. We can do a similar thing with augments. Does this sound fun?
+
+Thanks so much for your help with Grid12. Recently-played accounts have been topped up to 5 invite codes. Please post in this thread with bug reports or other feedback.
+
+###Build 47
+Hello Brave Testers!
+
+We have just pushed build 47 live. Changes include:
+
+Improve resource (texture, memory) reclamation, especially at death
+Improve framerate by putting all lasers in a single nd2d cloud
+Add first type of item: protomodules
+Start on short-term item storage (no actual saving, just display)
+Add glassy background to chatbox & text input box
+Fade out chatbox after a period of idleness (pgdn to show it again)
+Make tank stop on menu open (we may undo this eventually)
+Revamp trigger UI to match item/protomodule UI style
+As I've mentioned in other posts, protomodules don't and won't have any in-game effect; we are using them to implement collection, storage, trading and crafting. We'll be fleshing out these systems as fast as we can.
+
+We are also trying out a new user interface style. Not that we really had an old one! It was just a hodgepodge of whatever we could get working quickly. The new style was suggested by Amit, and it's based on frameless translucent colored rectangles. Amit was inspired by the clean, see-through design of the player shield display that Craig Schwartz built last summer. We'll be slowly rolling out this new style to the rest of the UI elements over the coming weeks.
+
+We gave out more invitations -- everyone who's played in the last 2 weeks should have at least 5 invites to give out. Please invite your friends to play!
+
+As always, thank you so much for playing Grid 12. We really appreciate your feedback.
+
+###Build 46
+Hi all,
+
+This week was mainly client performance work, with a few balance changes:
+
+Use batches to speed up vehicle drawing
+Don't draw enemy icons of far-away regions
+Use static per-region enemy icon textures when zoomed way out
+Don't draw the world when zoomed way out
+Have Drill Station drop only one big prism
+Buff Predator's main gun damage and shields
+Nerf Avenger main turret overdrive (rotation rate and cooldown)
+Buff Phantom damage and shields
+Remove "external poofs" when others pick up prisms
+Framerate is much improved for our machines in the office due to the work we did this week. We'd be very interested to hear the client runs on other computers. When reporting this, let us know the driver info that's printed when you first join.
+
+You'll notice a pause when zooming out to the region level; this only happens once per session when the region-level enemy icon textures are painted. We'll look into ways to hide this pause in the future.
+
+Tim has begun work on a new loot system for items. "Items" are things that you'll have limited storage for, unlike crystal splinters or gridshards. We are planning to roll this system in by stages. Hopefully we'll have some part of it to show off next week.
+
+Please report bugs here. Thanks for playing!
+
+###Build 45
+Hi all,
+
+We've spent this week working on client framerate, and as such there are few user-visible changes. But here's what's new this week:
+
+Fix some broken disarm visuals
+Fix bug where some augments were not working when newly purchased
+Add new stats widget that shows Stage3d draw calls and triangles
+Batch ground panes into shared textures
+Most of our time went into figuring out how to pack textures into spritesheets so that we can avoid sending textures to the video card so often. We were successful for ground panes (3 textures now instead of 48), and we hope next week to do the same for vehicles. We are shooting for one texture per vehicle type, rather than one texture for each individual hull, turret and gun on the screen.
+
+Please post bug reports and other comments below. Thanks for helping!
+
+###Build 44
+Hi all,
+
+After a break induced by GDC we present build 44! Changes include:
+
+A new test client produced by the Flash Builder 4.7 compiler (details below)
+Adjust Silver shields
+Buff Mustang shields
+Buff Corsair damage
+Reduce Wildfire lightning range while buffed; reduce rate of fire
+Increase Wolverine shield regen trigger cooldown; decrease DoT damage
+Attempt to improve server performance by ticking offscreen objects less frequently
+Adjust width and height of healthbars based on amount of health and minion vs building
+Remove lenses
+Recolor some loot bags
+Log Stage3D driver info to chat at startup
+We made many balance changes based on previous feedback. We welcome more feedback on this subject.
+
+We also started experimenting with a new Flash compiler. To use the test client built with this new compiler, go tohttp://grid12.com/test1/. We are interested in any differences you notice, in terms of performance or bugs. Also, we've noticed that the test client sometimes displays a different Stage3D driver.
+
+We hope to release more invites later in the week to test the server performance changes.
+
+Please post your thoughts below. Thanks for playing!
+
+###Build 43
+Hello all,
+
+I had a heck of a week, sick in bed for most of it. However, Tim was quite productive. Here's what we got done for build 43:
+
+Add VP tank unlock system
+Remove Cobra, Scorpion, Pegasus & Peacekeeper
+Reset everyone's victory points and augments
+Remove XP indicator
+Rearrange HUD just a bit
+Reduce Hurricane's "infinite" target limit to 8
+Take target radius into account when deciding what target is closest
+Make shotguns work even if center of target is not hit
+Due to illness I did not get a chance to investigate the performance problems we experienced last week when we had 6-10 people online at a time. Because of this, I am not planning to release many more invite codes this week.
+
+Next week I'm going to be at GDC, so there will not be a build. Tim is going to work on revamping the loot system in preparation for some new loot mechanics we're talking about.
+
+As always, please post your thoughts here. Thank you for your help.
+
+###Build 42
+Greetings Brave Testers,
+
+Not a whole lot of big changes this week, but if all goes well we plan to start issuing invite codes today.
+
+Add health bars (enable/disable them with 'J')
+Add Fury triggers: Micronova, Differential Grav Mine, Chronoton Hyperboost, Mass-Energy Transform
+Add Wildfire triggers: Mass Projection, Positive Target Lock, Dimensional Shift, Plasma Injection
+Fix bug giving Wildfire infinite lightning targets
+Add more info to region tooltips including personal stats
+Fix bug that was causing hangs in login/register screen
+Preserve HP & cooldowns, and deplete shields, on tank change
+Restrict /leave and /tutorial to tutorial and overworld respectively
+Fix turret spin bug, I hope
+Require that all /choosename names be alphanumeric
+Add cooldown on /choosename
+Add /help command
+Update title screen to reflect closed alpha status
+We are getting close to done with the trigger work. We've decided to shelve Cobra, Scorpion, Pegasus and Peacekeeper until they can have a thorough redesign. Only Viking and Valkyrie remain.
+
+Health bars may have performance problems. We'd appreciate it if you could report whether you have different frame rates with health bars on and off.
+
+Next week we plan to revamp how tank classes are unlocked -- they'll be bought with VPs instead of unlocked with gridshard deposits.
+
+I also started giving out invite codes. Bug Tarbomb and/or Linkshot if you want one.
+
+Please post bug reports and other issues with 42 in this thread. Thanks for helping!
+
+###Build 41
+Hi all,
+
+This is a big build, because if things work properly, it marks the end of the pre-alpha testing -- we'll be in closed alpha. Changes include:
+
+Add invite codes, which are required to make an account; accounts are required to play
+Require 5 region conquers to win the map
+Record fortress kills and gridshard deposits by player and region
+Divide up 2000 VPs at region conquer, based on who killed fortresses and deposited gridshards there
+Award 100k gridshards to all the killers of the last fortress in a region
+Increase town connection bonus to 50k gridshards
+Remove blue dots and the 1k bonus for "conquering a gridpoint"
+Make regions differ more: some are all circle fortresses, others more square than circle, others with larger enemies
+Rewrite all trigger tooltips
+Add Avenger triggers: Positronic Overcharge, Tripolar Induction, Transfrictional Burst & Sigma Pulse
+Fix multi-loot-drop bug with Wolverine DoT
+Double cooldown on Wolverine shield refill
+Please give us a few days to verify that the invite code system is working. Once it's confirmed, you'll be free to post any info, screenshots, movies, anything you like, about Grid 12. We'll then give you all some invite codes so you can invite friends.
+
+We'll also put an announcement on the jetbolt.com blog introducing Grid 12. We're not looking for a huge amount of publicity; we just want to end the secrecy. I'm hoping that people who want to alpha test with us will post in these forums asking for invitations, and that the pre-alpha testers will help them out.
+
+We continued shifting toward a more region-centric strategic game. The goal is now to conquer 5 regions, and conquering a region rewards those that did the work. "Killing a fortress" means being nearby when it dies -- if you are eligible for the loot, you get the kill credit. Right now there is no way to see your kills and deposits so far in a region, but we'll have that in build 42 most likely.
+
+As ever, please post issues and opinions here. Thanks for your help!
+
+###Build 40
+Hi everyone,
+
+Tim and I just pushed build 40. Changes include:
+
+Define 5 facility trees, each with its own color
+Randomly choose 4 facility trees per town (duplicates allowed)
+Cap facility bonuses at max of 10x and min of .1x
+Fix building deposit rate bug
+Add ability to change account password
+Support flyer vs nonflyer and vehicle vs structure as facility effect categories
+Add triangular ("trilateral") enemy category and icon
+Add new large trilateral fortress: Delta Refinery
+Add triggers for Corsair: shield omnicharge (front shield invincible), (long, skinny) shotgun, gamma blast (removes 1/3rd of hp), repair burst (self and allies)
+Tim spent a lot of time on the password stuff, which wasn't fun but was needed before we open up the game to more people. We are hoping to get an invite code system in place soon so that we'll all be able to invite others to play freely without worrying about undesirables hacking the game in its current fragile state. At that point we'll all be free to talk openly about the game as well.
+
+There are currently 5 facility trees but only the orange one (top and bottom in Origin) has had much effort put into its design. The others are mostly cut/paste of the previous tree. I hope to work on the other trees a bit soon. I'd eventually like each tree to have a "personality"; currently the orange tree mostly affects small, square things, but this info isn't available to players anywhere.
+
+Much work remains to tune the facility system so that bonuses don't run away and take the challenge of the game with them. Also, I'd like some facilities to affect others ("build this facility to get 10% off the price of other facilities in this town"). And we still need client-affecting facility effects such as hit points, damage and rate of fire.
+
+As always, please report bugs and issues here. Thanks for playing!
+
+###Build 39
+Hi everyone!
+
+We just pushed build 39 live. Changes this week include:
+
+Add Hercules triggers: bomb drop, immobilizing burst, self heal over time, mine toss
+Add Predator triggers: front shield refill, shotgun blast (2x building damage), artillery blast (2x vehicle damage), leap back & begin shield refill
+Add Wolverine triggers: explosing blast, main gun overdrive, refill least charged shield, give corner guns a DoT effect
+Make various disarm triggers visible to other players even if there are no enemies around
+Remove Hercules "poop bomb"
+Support new region-wide facility effects: max minions, minion creation rate, speed, turn rate, turret turn rate, gridshard drop rate
+Add tree of facilities out to level 6 (copied 4x per town)
+Add new Triangulum fortress & minions
+This week Tim worked on a bunch of new triggers that include bombs and explosions. We wanted to put Herc's bomb on a trigger, and give him a tossed mine as well. The tossing animation didn't make it in this week; we'll figure out what to do with that later. We also added triggers that do more damage to certain enemy types, and new heal over time and damage over time effects. Please let us know what you think about these.
+
+The other big change this week is the facility tech trees. As we add more region-wide facility effects, we'll flesh out the tech trees even more, and then move to having 4 different tech trees, and then to randomly-chosen sets of 4 trees in each town. As of now, the prices and performance of the facilities are almost certainly not well-chosen; I'd appreciate your feedback on that subject.
+
+We now have a second triangular fortress. Soon I hope to add a third and then create a triangular enemy icon and a set of facilities that affect triangular enemies.
+
+The next set of facility effects should include damage inflicted, damage received, rate of fire, hitpoints and perhaps range. These are slightly tougher because the client must be informed about them. We can also further stratify things by having facilities only affect small, medium or large fortresses (and their minions). We could also do vehicles vs buildings, or flyers vs drivers.
+
+As always, I appreciate your helping test these new ideas. Your feedback is very valuable!
+
+###Build 38
+Hi everyone! It's time for build 38!
+
+Add triggers for Spectre: blink back, standard shotgun, refill left shield, gun buff
+Add triggers for Hurricane: remove target limit, 360 disarm, 360 immobilize, refill weakest shield
+Add triggers for Silver: 360 explosion, refill all shields, heal up, cloak
+Mustang disarm changed to narrow cone with no target limit
+Remove Hurricane reload
+Nerf Trailblazer HP, speed, shields
+Display Phantom triggers on other players' screens
+Create shockwave blast and use it for some graphical effects
+Fix lootbag alpha bug
+Fix Bore Auger's loot drop
+Introduce facilities, arranged in four trees per town; purely decorative for now
+Facilities are embedded into the grid matrix, and thus can be driven on and can't be destroyed by enemies. They are incomplete in this build; they don't do anything except suck down 1000 of your gridshards. You need to build them in order from the center of the city outward. They will eventually be like a tech tree, with more valuable and expensive facilities at the edges of the cities. Also I'm hoping we'll have a lot of tech trees, with each city getting four random ones. The strategic gameplay will involve finding and building facility combos that maximize effectiveness given the foes in the region.
+
+We continue to build out the triggers. Some of the abilities don't show up on other people's screens, but we'll get to that.
+
+Please let us know what you think.
+
+###Build 37
+It's been two weeks since the last build. Due to illness we don't really have two weeks of work to present, but this is what we got done:
+
+Add Mustang triggers: double shotgun, disarm, main turret boost, instant flank shield refill & repair
+Add Trailblazer triggers: cloak, long blink, speed boost, shield regen start
+Add Phantom triggers: graviton implosion, immobilization blast, invincibility, instant shield refill
+Bring Predator's speed and rotation into line with other tanks
+Halve Corsair front shield delay
+Remove speed boost from default overdrive trigger
+Add new fortress: Bore Auger, and flying patrol minions
+Make enemy icon shapes match difficulty level
+Divide enemies into "circle" and "square" types; make icons match
+Generate per-region enemy fortress maps
+Show enemy icons on frontier fortresses
+Fix what appeared to be damage when receiving a hit point bonus
+Turn on pixel hinting for more precise small curves
+We are continuing to build out the trigger sets, and we expect that this work will continue for a while. We'd appreciate feedback on these triggers and ideas for future sets.
+
+I'm moving the strategic game toward a more region-based approach. The idea is to require that a certain number of regions be fully conquered before victory is awarded. Each region will have a different mix of enemy fortresses in it. Some regions may be harder than others. You'll be able to build facilities in the towns that will help you conquer regions, but you'll want to choose facilities based on what types of enemies are present.
+
+I'm imagining something like this: scouts enter a new region and find a town. A path is cleared to the town. From there, scouts search for other towns in the region and reveal some of the enemy makeup in the region. The region looks promising (several towns, enemies not too difficult), so more scouting occurs, and some of the other towns are connected. Before large scale clearing begins, facilities go up -- those that will be most effective on the most common enemy types in the region. Soon the region is fully scouted, but a problem is discovered -- a Class X Titanic enemy fortress that will be impossible to destroy. However, a couple of the region's cities have a decent facility combo available, and with enough investment, the fortress can be debuffed and this region can be conquered. As conquest nears, no new facilities are built in the region; instead, gridshards acquired from the region are used to jumpstart the next region's infrastructure.
+
+This build represents a first step down this road, with new enemy icons and a region-wide enemy generator. I'm hoping to get facility construction working next.
+
+As always, thanks so much for playing our game. We really value your opinions.
+
+###Build 36
+We just pushed build 36. Changes include:
+
+Add region-based bonus: 50% to a single stat
+Add "lone wolf" bonus of 25% to all stats when only one person is logged in
+Fix disappearing icon bugs
+Don't kill off drill station outbuildings when drill dies
+Auto-teleport back to town when farther than one region width from civilization (that is, a level 1 town or Origin)
+Make ESC work when chatbox is up
+Add "/origin" command to teleport to origin
+Make panic button work when there are no level 1 towns
+Make a new map for each new game
+Add new enemy fortress: Despoiler
+Add new trigger set for Hornet
+The region bonus is probably too high, but I wanted to experiment with ways to make regions be different from each other. In the future we'll probably pare down or eliminate this bonus as we add other region-based features. One thing we are currently kind of excited about is bringing back buildable structures in towns, which would provide bonuses throughout the region. We're also hoping to customize the enemy mix in each region, so that you'll build different structures in different regions to better confront the unique threats faced in each. Also, we're considering providing a bonus or reward of some sort for destroying all 900 enemy fortresses in a region.
+
+Tim worked this week on refactoring the trigger system so that we could provide per-tank triggers. The first class to receive unique triggers is the Hornet. We wanted the triggers to make the Hornet more "Hornet-like", that is, a better pinpoint sniper. We gave it a temporary range & damage boost for taking down big targets. We gave it a hitpoint heal, due to Hornet's propensity to take damage even while its shields are at full strength, and a "blink backwards" trigger for getting away from the source of the damage. We also gave it a short-range rear lightning gun, for disposing of those annoying attackers that get in behind. Going forward, our plan for triggers is to trick out another class each week for a couple of weeks, then re-evaluate the whole trigger idea to see how things stand.
+
+The new lone wolf bonus is meant to counter the "nobody else is on, I guess I'll check back later" problem while our tester count is low.
+
+The new map generation code means I had to declare victory on the previous game. Everyone was awarded their earned VPs.
+
+Please post comments, bug reports, etc below! Thanks!
+
+###Build 35
+Welcome to the first build of 2013!
+
+Eliminate pane cracks
+Zooming via keyboard no longer erases click-to-move target
+Add triggers for shotgun, blink, overdrive and shield regen to all tanks
+Add regions to map (no gameplay effect yet)
+Add ESC as synonym for Z
+The big change is the addition of triggers. Although they are currently all the same for each tank, we eventually want each tank to have different triggers, sort of like LoL and DotA heroes have different abilities. Currently they are all on cooldown. We haven't decided whether we want a mana system. We understand that the addition of triggers has upset balance; we figured you'd rather play them as is than wait longer.
+
+The regions (zoom way way out to see them) don't do anything yet, but hopefully they'll give some bonuses within a week or two. We've already noticed some bugs with the region icons. We'd be interested if others spot them too.
+
+Please let us know what you think of the triggers. Your feedback helps determine whether we double down on the idea or drop it.
+
+###Build 34
+Jetbolt will be taking it easy for the next 10 days or so; this build will be the last until 2013. Changes include:
+
+Add WASD controls as synonyms for arrow keys
+Add QE for zoom control
+Move power crystals to X, C, V; make K be key for changing 'kontrol' scheme
+Take prisms into account when capping max keyboard move speed
+Buff Trailblazer's shields, speed, hitpoints (this may be too much)
+Award 50k gridshards for discovering a town (this may be too much)
+Award 1K gridshards for clearing a blue dot
+Award 5K gridshards for connecting a town
+Make Alpha Proc aux gun more visible
+The game should now be mostly playable with left hand on keyboard only. You'll still need the mouse to teleport or switch tanks, unless you like to type "/tele" a lot.
+
+I want to encourage exploration. Perhaps there should be an award for putting red dots on the map?
+
+Thanks very much for playing. Your help is invaluable.
+
+###Build 33
+_Dec 19, 2012_<br>
+http://grid12.proboards.com/thread/75
+I just pushed build 33 live to production. Changes include:
+
+Add arrow key controls
+Add blue dots to show conquered territory
+Add red dots to show explored territory
+Don't deallocate objects as soon as players wander away
+Add Fury class
+Make Viking main lasers more visible
+Allow inner shields to heal even if outer shields are taking a beating
+Fix "inappropriate timing augments menu" bug
+Add extraction facility and minions
+Give loot drops to supply station
+Start watchtowers and control towers at a random facing
+This week I added arrow key controls as an experiment. I'm very interested in whether they are better than mouse control. How can they be improved? They should work in both fixed- and swirly-camera click-to-move control modes (hit 'C' to switch controls).
+
+The conquered territory dots go on any fortress location where the closest living fortress is 3 or more grid positions away. Currently there is no reward for them, but I'd very much like for there to be one. Maybe a bonus at the end of the map? Maybe some gridshard prizes just appear there every now and again?
+
+The red dots are meant to help explorers know what has been scouted and what hasn't. Due to supply stations, exploring is very tough right now, even in the Trailblazer. I'd be interested in hearing any ideas about how to make Trailblazer a better explorer without making it useful in other situations (say, as a super damage soaking tank tank).
+
+We are not deallocating game objects nearly as aggressively, so you can walk away from half-dead drills without fear of them regenerating for a while. This also means that super tanks won't just disappear if you walk away after you've killed the cross building. They will heal eventually, just not immediately.
+
+Farther into the future, I'm considering adding invitation codes. This way, you can invite friends to play, but we can keep out any server-crushing mobs and also ban troublemakers. We are also thinking about adding new power crystals, such as shield regen, and other triggerable abilities as we move toward adding cooldown/mana-based per-tank-class abilities.
+
+Thanks so much for your help in testing. We really appreciate it!
+
+###Build 32
+_Dec 12, 2012_<br>
+http://grid12.proboards.com/thread/72
+We have just pushed build 32! Changes this week:
+
+Add Augments
+Lose one level of each prism at death
+Decrease time before HP starts to regen
+Decrease HP regen rate
+Remove HP meter when full
+Add "ammo clips" to Hurricane (3 rounds, 1.5sec reload) and Beta Processor (4 rounds, 5 sec reload)
+Make Watchtower eye asymmetrical
+Increase idle timeout to 10 minutes
+Add Viking class
+Add Supply Station and Supply Wardens
+Clean up Wildfire graphics
+Tone down bright green pane color
+Add A, S, & D as hotkeys for power crystals
+Reduce city-levelup award to 5% of earned but not awarded VPs (from 10%)
+Augments are a big change this week. They are permanent, per-tank-class boosts that you buy with victory points. There are six types: speed, damage, range, hitpoints, shield and cooldown. Each augment level boosts the corresponding stat by half a percent. The first augment level (in a given stat, in a given tank) costs 1 VP; the next is 2 VP, the next is 4, then 8, etc. With this pricing scheme, it's really cheap to get a few augments on every stat in every class, but it costs an amazingly large amount to get a big boost.
+
+The half-percent number is very likely to change; we also intend for each stat to have its own multiplier. For example, range has the ability to really break the game, so we may decide to nerf its multiplier. We can also view the stats to determine if one augment type is not getting bought, and we can boost its multiplier. We are also imagining that each tank would have different multipliers someday. For example, the Trailblazer might have 0% range, damage and cooldown mutipliers, but much higher multipliers for speed and shields.
+
+We also made changes this week to hitpoint regen. We wanted the healing classes and the power crystals to be more relevant. Plus we wanted it to be more of a big deal to drop a shield. We may need to revise less-shielded classes like Cobra and Hornet in response.
+
+Although I really want the game to be playable with mouse only, the power crystals are just too hard to click in a panic situation; hence the hotkeys.
+
+
+Features we are considering for the future:
+
+Having fortress minions range much farther from their home bases, meaning you can't just fight one fortress, then heal up, then fight the next. You get incoming aggro from all the neighbors too.
+Triggerable abilities, such as AOE blasts, heals, buffs, debuffs. These won't be aimed, except maybe based on what direction your tank is facing. Or maybe at the nearest enemy. Perhaps these would be defined by tank, perhaps they are equipment..not sure.
+Map-based stuff like territory conquer requirements for ending the game; debuffing enemies that are cut off from their supply lines; showing all explored territory on the map
+
+As always, we thank you so much for your help in testing the game. Please post below with bug reports or other thoughts.
+
+###Build 31
+_Dec 4, 2012_<br>
+http://grid12.proboards.com/thread/70
+Welcome to build 31! Changes include:
+
+Add Account registry/login/logout
+Add panic button and hotkey to teleport to nearest town
+Don't let towns accept gridshards if there are nearby fortresses
+Stop shard deposit at exact town level boundaries
+Improve performance of frontier dots
+Don't show frontier points in tutorial
+Fix control circle being drawn on top of tank menu
+Add Wildfire class
+Double Trailblazer's shield recharge delays
+Reduce Hornet rate of fire
+Change scorpion color scheme
+Edit a few tank descriptions to reflect recent changes
+Add Alpha Processor fortress
+Rename Enemy Building to Beta Processor
+Juggle minions between the Processors
+Give enemy buildings a random facing
+Please give the account registration stuff a workout. It's complicated and we'd like to make sure it's all working. We appreciate it!
+
+This week Tim is working on "augments", which are somewhat like per-tank prisms. You'll buy them with victory points. We are hoping to get these out in 32, but of course I can't promise that!
+
+If you have comments, suggestions or bug reports, please post them below. Thank you so much for playing!
+
+###Build 30
+_Nov 27, 2012_<br>
+http://grid12.proboards.com/thread/69
+Although last week we said we wouldn't, we pushed a new build anyway. We present build 30!
+
+Changes include:
+
+Buff Predator's rear turret rotation rate
+Add frontier to zoomed out map
+Require that towns be connected to Origin before they can be leveled
+Draw unconnected town icons with a magenta outline
+Have new towns be overrun with fortresses
+Add "/leave" as a synonym for "/leavetutorial"
+Add Trailblazer class
+Fix bug where VPs were not awarded at victory (but also we didn't go back and award them)
+Change victory conditions to 150 town levels
+The big change this week is the frontier outline and the requirement that towns be connected to Origin before they can be leveled. We are experimenting with more strategic info in the zoomed-out map. Our hope is that it will help players find interesting things to do.
+
+We are hoping to continue in this direction by requiring that the area around towns be cleared out before the town can be leveled. I think it would also be interesting if enemies on the frontier occasionally spawned a new enemy inside the adjacent conquered territory. This will incentive a more "round" conquest area and make the "finger" style of conquering a little less attractive. Also we need to add some objectives to the map for explorers to find and for people to want to go grab (or kill). Coming in the next few builds I hope.
+
+Next build is tentatively set for Dec 5, and we hope it will have logins.
+
+As always, thanks so much for playing. Please leave comments, suggestions, gripes, bug reports etc below.
+
+###Build 29
+_Nov 20, 2012_<br>
+We've just pushed Build 29 of grid12. Here are the changes:
+
+Fixed turret pointing bug.
+Increase range of Drill Stockade and Annex
+Fixed drift away bug (hopefully, feedback is appreciated)
+Removed Enemy Wilderness Buff
+Removed Enemy Fortress Respawning
+Removed Player Buildings
+Removed now unused HUD elements
+Change Enemy Building laser color
+Removed Resource Strength Indicators from Ground
+Fixed Lenses going to wrong place on pickup
+On Town Levelup, every player on server is awarded 10% of their current earned (but not awarded) Victory Points.
+Reduce player levelup requirements by a factor of 10 (Temporary for testing)
+Added the Hornet, a new class.
+Buffed loot drops from Watchtower, Grid Control Tower, and Super Tank
+This is the first build taking steps in a new direction for Grid12, so there may be some seemingly drastic changes. One of the most noticeable is that we've wiped the state from our database, so it's a fresh start, even for your accounts. We understand that you've put work into these, but to test this new direction, we want to start over from scratch to get the most useful feedback. Over the next few weeks we'll be further working on the overall flow of gameplay, and adding back in some more complex features. Also, we will not be releasing a new build next week, due to the Thanksgiving holidays, but we will have something new the week after that, likely containing Login. Please feel free to post feedback on this build and on these changes.
+
+###Build 28
+_Nov 14, 2012_<br>
+We just pushed build 28 of Grid 12. Changes include:
+
+Add long-range cannon to Enemy ###Building.
+Increase range of Watchtower, Grid Control Tower and Super Tank. There should be no safe place to stand.
+Fix turret following bug which allowed near infinite circle strafing
+Scorpion missile range reduced; added gun; simplified graphics
+Make Silver's shields more interesting and useful
+Nerf Hurricane's gun dps 20%
+Make buildings level up in a single gridshard deposit
+[edit] Add Peacekeeper class
+One theme of this week's changes is to have enemies outrange players. We wanted to eliminate the ability to fight enemies in complete safety. The idea is to create a more difficult, interesting gameplay based on moving in and out of range, shield & hitpoint management, kiting, etc, as opposed to sitting there waiting for the enemies to die. We also wanted to make it harder work to penetrate into enemy-held lands. We are planning to move Grid 12 away from its current emphasis on "spatial buffs" (buffs that that change as you move around) to a flatter playing field. We are not sure where this will lead, but we really appreciate your willingness to come along for the ride.
+
+###Build 27
+_Nov 7, 2012_<br>
+Build 27 is now live. Changes include:
+
+Don't play the same sound effect more than once per frame
+Add Pegasus class, with healing gun
+Fix bug where AoE attacks affected the wrong shields
+Add 'f' key to toggle pane fade in/out
+Add craftable power crystals
+Disallow certain problematic characters in chats
+Some people have been reporting freezes on teleporting. We can't reproduce this, but we're wondering if it's related to pane fade in/out. If you are noticing the problem, see if turning off fade fixes it, and let us know.
+
+As always, thanks for playing!
+
+###Build 26
+_Oct 31, 2012_<br>
+We had a short week due to a hurricane! But build 26 is out. Changes include:
+
+Add Predator class
+Add some new minion tanks
+Extend pane highlighting behind player tanks
+New teleport animation
+Change victory condition to 100 total city levels
+Remove decay from buildings and towns
+Make enemy fortress respawn time depend on the number of times it's been killed (10 mins + 2 mins * killcount)
+Remove range resonator sockets from new cities
+Remove resonator range buff from display
+Shotgun damage falls off to 0 at max range
+Fix poof half-sliding bug
+Double avenger turret turn rate
+Trade one set of player-position-interpolation bugs for another (sorry bout that)
+Boot players that don't talk or move for 5 minutes
+Our hope with the rule changes in this build is that people will discover and build up many towns, not just Origin. We are thinking that the area around Origin will eventually get "mined out" and people will move on to farm other towns.
+
+Thanks for playing! We really appreciate all the work you put in to testing the game. Please comment about this build below.
+
+###Build 25
+_Oct 24, 2012_<br>
+Build 25 is live! Changes include:
+
+Color/width changes on Wolverine lasers
+Edit several player tank descriptions
+Ground Fortress revamped and renamed to Watchtower
+Hurricane lightning gun limited to 3 closest targets; damage buffed
+Tooltips added to buildings
+Pane fade in/out
+Nerf minion drops; buff fortress drops
+Add Valkyrie class
+Remove range buff from projectile blasts
+Add control scheme, sound, music, starfield to cookie prefs
+Increase nospawn zone around towns a bit
+We hear the complaints about accounts (and now names) being lost to cookie deletion. We are in the planning stages for a login scheme, but we want to take our time due to the complexity of this project and the extreme consequences of getting it wrong. Hopefully we can get this done within a build or two. We'll probably wipe the accounts at that point.
+
+We were mostly pleased with the transition to local resonator buffs. In fact we'd like to have enemy debuffs made local as well (local debuff buildings would replace labs & extractors). One unintended consequence of the switch to local is that it incents the players to build up a single supertown and farm the area around it with high efficiency, which gets boring fast and is also lame. One idea we're kicking around is to have the respawn rate of enemies decay over time based on the killcount. For example, each enemy fortress might respawn in 10 minutes multiplied by the number of times it's been killed. The idea is that the area around a built-up town eventually gets "mined out" of enemies to farm, slowly shifting the fighting to the expanding perimeter.
+
+We are considering craftable consumables, somewhat along the lines of randomg's suggestion. But not in the next build.
+
+Player tank range buffs are kind of breaking the game. We are considering eliminating them. Maybe cooldown buffs too. Maybe speed as well. Also building/town decay is not adding much, so we are thinking of getting rid of that as well.
+
+We are also getting fed up with the "deposit" mechanism for leveling buildings. We are considering a menu -- click the building to get a list of the levels you are rich enough to bring the building to.
+
+As always, thank you very much for helping us by playing the game. You folks are awesome! Please post comments, gripes, reactions, bug reports, etc, below.
+
+###Build 24
+_Oct 17, 2012_<br>
+Sorry for the longish wait for this build. I was at GDC Online in Austin. Here are the changes:
+
+* New enemy fortress: Grid Control Tower
+* New enemy fortress: Drill Station
+* New class: Phantom
+* Disallow same-account multiboxing
+* Change color and nerf range of Wolverine corner lasers
+* Add experimental driveover pane highlighting
+* Have fortresses spawn with full minion hordes
+* N key mutes pewpew sounds
+* Cap building level at 10; cap town level at 20
+* Introduce local resonator buffs (see formula below)
+* Nerf global resonator buffs
+* Change enemy minion wander AI
+* Make town pane pattern circular
+* Add chat notice when changing control schemes with C
+* Turn off small town names when zoomed way out
+* Remove edit button on splash screen
+* Nerf tutorial drone range
+* Make tutorial tanks handle like regular tanks
+* Increase Juggernaut range
+* Increase sight range on enemy tanks
+* Set respawn cooldown of enemy fortresses to 10 minutes
+* New lens award formula (see below)
+* Many minor bug fixes
+
+Local resonator buffs: each resonator gives a 10% buff in an area around its town. The radius of this buff depends on the level of the resonator. The radius is about 5 panes per resonator level beyond town boundaries. Local buffs from resonators are all added up. There is still a global resonator buff: the total of all resonator levels times .1%.
+
+New lens formula: each shape or color pair gives one point; multiply by the square root of the average brightness (this is between 1 and 2); multiply by 1000 gridshards. Max award is for 5 matching shapes and 5 matching colors of brightness level 4: (10 + 10) * 2 * 1000 = 40000. Minimum award is 2 color matches at minimum brightness: 2 * 1 * 1000 = 2000.
+
+About local buffs: We added this because the global buff made it so that people didn't want to end the game. The incentive was to buff everyone up so they could collect gridshards with maximum efficiency. Also it made it so that people were more effective on older servers. We wanted to eliminate this effect. We also wanted to make resonators feel more powerful, at least in the vicinity where you've built them. As with many things in Grid 12, this is an experiment that may work well or go horribly wrong.
+
+Please let us know what you think of this build. Your feedback is very important; without it, Grid 12 would not be able to grow better over time.
+
+###Build 23
+_Oct 3, 2012_<br>
+We have just pushed build 23. Changes include:
+
+Make town arrow disappear at the right time
+Make player icon names display properly
+Fix ground fortress box at (0, 0); this fixes server crash too
+Fix bug where super tanks could crash the server on spawning
+Add new lens combo award formula
+Require a one second pause before looting a lens
+Make tank rotate in place if the desired turn is sufficiently sharp
+Increase positional and rotational acceleration for all player tanks
+Add Wolverine class
+Actually award gridshards for useless prisms
+Remove all enemy AOEs and replace with lasers (they were very broken)
+New town icons
+Click towns/players to tele/goto
+Add flavortext tooltips to tank menu
+Escape key dismisses tank menu
+Tooltips now resize to fit the text
+Better position tanks in tank menu
+Rejigger shields on Corsair, Mustang and Hurricane
+Make Corsair small gun lasers grey
+Eliminate empty lootbag tooltips
+Fix bug that corrupted town level in a server crash
+Announce people leaving
+Fix negative healthbar display
+Fix bug where it appeared other players were firing wildly at invisible ghosts
+Announce discovery of new towns
+As always, please post reactions good and bad. We really appreciate your feedback -- it is absolutely necessary to the success of this project. Thanks for playing!
+
+###Build 22
+_Sep 27, 2012_<br>
+Hi everyone! We really appreciate all the help you've been giving by testing the game. We just pushed build 22. Here are the changes:
+
+Add icons for players that have left your immediate area (names are broken, unfortunately)
+Add town name to closest town arrow
+Resize closest town arrow with distance
+Add 'b' key to toggle starfield background
+More closely tie pane cracks to badlands buff
+Double loot bag duration to 30 seconds
+Maybe fix scroll wheel in chatbox
+Fix spurious building levelup bursts
+Level up buildings at 1K, 2.5K, 4.5K, 7K, 10K, 13.5K, 17.5K etc
+Add Avenger class
+Hopefully fix some weird mouse wheel bugs on certain browsers on Mac (not Safari, still broken)
+Add range bonus for badlands
+I think I was able to save all the player and game state. First time!
+
 ###Build 21
 _Sep 24, 2012_<br>
 I just pushed build 21. Here are the changes:
