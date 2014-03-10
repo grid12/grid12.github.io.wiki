@@ -13,7 +13,7 @@ The Mustang has a large frontal mounted laser and two smaller side mounted laser
 
 This tank actually has three shield layers, the outermost being broken into two segments: left and right. The most protected portions of the Mustang are thus the sides, followed by the front. A normal hull.
 
-**[Specific base stats on the Corsair can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-1)**
+**[Specific base stats on the Mustang can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-1)**
 
 ##Triggers
 * <b>Symmetric Neutrino Blast</b>
