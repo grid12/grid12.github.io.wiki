@@ -13,4 +13,6 @@ Welcome to the Grid12 Wiki!
 
 * [Grid12 Videos](https://github.com/grid12/grid12.github.io/wiki/Grid12-Videos)
 * [Tank Classes](https://github.com/grid12/grid12.github.io/wiki/Tank-Classes)
+* [Build History](https://github.com/grid12/grid12.github.io/wiki/Build-History)
+* [Game Data](http://grid12.com/grid12staticdata.sql)
 <br>More content coming soon!
