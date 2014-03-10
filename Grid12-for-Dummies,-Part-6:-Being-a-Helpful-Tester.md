@@ -11,3 +11,5 @@ If you've made it this far in the guide (and haven't just skipped to the end - t
 Last, but not least, this is a game, so:
 
 **Have fun!**
+
+##[<img src=http://i.imgur.com/JNPblOm.png title="Back">](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-5:-Buying-and-Selling-on-the-Market) [ Part 5](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-5:-Buying-and-Selling-on-the-Market)
