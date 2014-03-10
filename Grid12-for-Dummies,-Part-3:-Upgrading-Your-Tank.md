@@ -49,3 +49,5 @@ There are six different kinds of crystal splinters (lightning-bolt shaped loot),
 <img src=http://i.imgur.com/juam1Tj.png>
 
 Click on the crystal you want to craft, and it'll go in that slot. HP crystals can be used by clicking on them, or with the X, Y, and Z keys.
+
+##[<img src=http://i.imgur.com/JNPblOm.png title="Back">](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-2:-Fighting-Fortresses) [ Part 2 ](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-2:-Fighting-Fortresses)... ...[ Part 4 ](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-4:-Convoys-and-Bosses)[<img src=http://i.imgur.com/e5ENn4P.png title="Forward">](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-4:-Convoys-and-Bosses)
