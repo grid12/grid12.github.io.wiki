@@ -39,7 +39,7 @@ Shield Strength	|+5%
 
 
 ##Tactics
-It's important to keep in mind that the strength of the Phantom is its durability. It wins its battles by outlasting enemies and only outshines other classes when it is able to stay within damage range longer, long enough to make up for its low DPS. So, the Phantom is most valuable in battles where enemy DPS or damage distribution it too hostile for other classes. 
+It's important to keep in mind that the strength of the Phantom is its durability. It wins its battles by outlasting enemies and only outshines other classes when it is able to stay within damage range longer, long enough to make up for its low DPS. So, the Phantom is most valuable in battles where enemy DPS or damage distribution is too hostile for other classes. 
 
 Against convoys, the Phantom is good at recovering loot, but in most cases would be a poor choice, relative to other tank classes. The Phantom is most effective against Quantum Carriers and somewhat effective against Flux Barges via "surfing". Using a Phantom against other convoy types is simply a waste of time. 
 
