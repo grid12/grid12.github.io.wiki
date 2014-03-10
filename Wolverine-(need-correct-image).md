@@ -1,7 +1,7 @@
 <table> 
   <tr>
    <td><i>"The Wolverine sports a medium-range main cannon, while four corner-mounted point-defense guns provide all-around supporting fire. The protection system consists of 4 edgelinked shields, diagonally set"</i></td>
-   <td height="200" width="200" align="center" valign="middle"><img src=http://img3.wikia.nocookie.net/__cb20130527030661/grid12/images/4/4b/Avenger2.png Avenger" title = "Lvl 12 Wolverine" width: 200px></td>
+   <td height="200" width="200" align="center" valign="middle"><img src="http://img3.wikia.nocookie.net/__cb20130527031551/grid12/images/a/ad/Wolverine2.png" title = "Lvl 12 Wolverine" width: 200px></td>
   </tr>
 </table>
 The Wolverine is an offensive tank that gains great staying power when piloted well.
