@@ -5,7 +5,9 @@
 </tr>
 </table>
 The Thunderbolt is a great all-around tank that can control crowds but also can deal heavy long-range damage. The Thunderbolt has good shield strength and is very durable. With two different combat modes, Sniper and Close combat, the Thunderbolt can take out minions in Close Combat mode, while also being able to deal heavy damage to a designated target in Sniper mode.
+
 [Back to Tank Classes](https://github.com/grid12/grid12.github.io/wiki/Tank-Classes)
+
 ##Weapons and Shields
 The Thunderbolt has a long range gun when in Sniper combat mode that deals good laser damage from long range. The gun does 75 base damage per shot, and with multipliers and modules, that number can increase exponentially. In CQB, Thunderbolt has a lighting gun that can shoot up to three targets at once for 40 base damage. CQB is great for the disposal of minions and clearing of wall barriers. 
 
