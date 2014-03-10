@@ -31,3 +31,5 @@ Sometimes, you'll die. When that happens, you'll get a message saying you discon
 As you get more tanks and encounter more enemies, your battle skill will improve. With enough practice you should have no trouble soloing any stationary enemy in the game.
 
 Be sure to take a look at the [enemy articles on the wiki](http://grid12.wikia.com/wiki/Enemies)!
+
+##[<img src=http://i.imgur.com/JNPblOm.png title="Back">](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-1:-Getting-Started) [ Part 1 ](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-1:-Getting-Started)... ...[ Part 3 ](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-3:-Upgrading-Your-Tank)[<img src=http://i.imgur.com/e5ENn4P.png title="Forward">](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-3:-Upgrading-Your-Tank)
