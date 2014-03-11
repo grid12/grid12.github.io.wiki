@@ -18,7 +18,7 @@ Just like other items, tank unlocks can be melded, resulting in a higher level t
 <br>
 [<img src=http://i.imgur.com/xtH7IpJ.gif title="Lvl 10 Hornet">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/aWG34EL.gif title="Lvl 11 Hercules">](http://www.reddit.com/r/grid12)
-[<img src=http://i.imgur.com/jcuCtGE.gif title="Lvl 12 Wolverine">](http://www.reddit.com/r/grid12)
+[<img src=http://i.imgur.com/jcuCtGE.gif title="Lvl 12 Wolverine">](https://github.com/grid12/grid12.github.io/wiki/Wolverine)
 [<img src=http://i.imgur.com/566ZpPy.gif title="Lvl 13 Fury">](http://www.reddit.com/r/grid12)
 [<img src=http://i.imgur.com/zTVDAdh.gif title="Lvl 14 Spectre">](http://www.reddit.com/r/grid12)
 <br>
