@@ -1,7 +1,7 @@
 <table> 
   <tr>
    <td><i>"The Viking employs twin high-caliber cannon in its main turret, using eight-round magazines to achieve high burst damage. A secondary turret covers the front arc, while a left-right shield pair rounds out the package."</i></td>
-   <td height="200" width="200" align="center" valign="middle"><img src=http://static1.wikia.nocookie.net/__cb20130527030322/grid12/images/9/91/Silver2.png title="Lvl 8 Viking" width: 200px></td>
+   <td height="200" width="200" align="center" valign="middle"><img src=http://img3.wikia.nocookie.net/__cb20130527040004/grid12/images/f/f4/Viking2.png title="Lvl 8 Viking" width: 200px></td>
   </tr>
 </table>
 The Viking is an offensive tank tuned for quick bursts of damage and hit-and-run attacks.
