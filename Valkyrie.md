@@ -13,7 +13,7 @@ This tank wields a different weapon combo from most other classes. The two forwa
 
 The Valk has one shield layer, broken up into three segments: two heavy forward shields and a weaker shield covering the back of the tank. A normal hull.
 
-**[Specific base stats on the Corsair can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-90)**
+**[Specific base stats on the Valkyrie can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-90)**
 
 ##Triggers
 * <b>Quasonic Fire</b>
