@@ -13,7 +13,7 @@ The Avenger's main turret has three lasers in parallel that deal heavy damage to
 
 Having only one shield layer, broken up into six segments, it's important that damage be distributed across all portions. Individually, they are weaker shields with a slower regen, so it's best if an Avenger's attack doesn't expose the same shield segments as the retreat. A normal hull.
 
-**[Specific base stats on the Corsair can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-86)**
+**[Specific base stats on the Avenger can be found here.](http://www.redblobgames.com/x/jetbolt/viewer/#tankdef-86)**
 
 ##Triggers
 * <b>Positronic Overcharge</b>
