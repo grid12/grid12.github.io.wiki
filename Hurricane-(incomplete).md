@@ -24,16 +24,16 @@ Adaptive Shield Recharge Cooldown	|-5%
 ##Triggers
 * <b>Quantum Targeting Algorithm:</b>
 <br>Activates polymetric quantum algorithms in the Hurricane’s main gun to track a larger number of targets.
-<br>○ Cooldown: 15 sec
+<br>○ Cooldown: 20 sec
 * <b>Radial Blast</b>
 <br>:Fires a burst of elemental particles that damages nearby enemies.
-<br>○ Cooldown: 30 sec
+<br>○ Cooldown: 20 sec
 * <b>Core Worm</b>
 <br>Transmits a microcode-enabled, cache-resident virus which temporarily disables enemy weapon systems.
-<br>○ Cooldown: 20 sec
+<br>○ Cooldown: 30 sec
 * <b>Adaptive Shield Recharge</b>
 <br>Uses predictive regeneration devices to refill the Hurricane’s weakest shield.
-<br>○ Cooldown: 20 sec
+<br>○ Cooldown: 15 sec
 
 ##Tactics
 Shields slow. Despite lightning, avoid being surrounded unless trigger 3. Help out with healgun blah.
