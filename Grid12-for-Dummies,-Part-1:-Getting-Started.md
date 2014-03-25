@@ -11,6 +11,7 @@ Woah! Lots of shiny buttons, numbers, arrows, and symbols! Let's see what they a
 <img src=http://i.imgur.com/Y8sMHAo.png> This counts how many regions have been completely cleared of enemy fortresses. You can safely ignore it.
 
 <img src=http://i.imgur.com/lbfmNW8.png> Seems like 17 convoys have been killed since the start of the game. Convoys are huge bosses; the goal of the game is to kill 500 of them. When 500 have been killed, the game starts over.
+NOTE: When the game starts over, you use your Shards and the map resets - you DO NOT lose anything except for your shards so don't worry about that scary sounding reset. 
 
 <img src=http://i.imgur.com/3SdHOlU.png> Here's how you access the market. Red lets you see what's for sale, green lets you post a buy offer. More on this in Part 5.
 
@@ -54,7 +55,7 @@ If you want a track-up orientation rather than north-up ("nausea mode"), hit K.
 
 Moving long distances manually is rather tedious. That's where teleportation comes into play. You can teleport to any other player or any constructed city instantaneously. There is no cooldown when teleporting to cities, so you can travel easily around the map in seconds. However, if you teleport away from an area where only other players are, there is a cooldown preventing you from returning immediately.
 
-Zoom out (hit E, or scroll down with the mouse). You should see something like this:
+Zoom out (hit E, or scroll down with the mouse)(E zooms out, Q zooms in). You should see something like this:
 
 <img src=http://i.imgur.com/TkRteeo.png width=700>
 
