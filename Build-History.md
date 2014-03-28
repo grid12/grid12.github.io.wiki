@@ -1,5 +1,43 @@
+###[Build 91] (http://grid12.proboards.com/thread/363/build-91)
+_Mar 26, 2014_ <br>
+Tim and I got back from GDC a couple of days ago. We had a great time there and came back with lots of ideas for Grid12. But even though we didn't work on the game last week, we've still got a few changes to show you in build 91:
+
+* Add unmeld
+* Make Juggernaut shoot missiles in 4-shot salvos
+* Add flares in towns
+* Add rudimentary support for window resizing
+* Add unlock level to tank menu tooltips
+* Recolor Kraken's aux laser
+* Show chat menu on pagedown even if already at bottom
+
+Unmeld has no cost and just requires that you have enough long-term space to hold the results. We decided to disallow it for modules, so that players wouldn't feel obligated to unmeld and remeld endlessly until the right stats came up. We've decided to (someday) implement module stat choosing at install time, and when we do that, we'll turn on unmeld for modules.
+
+We can now resize the game in Flash Player and it works pretty well. One thing that doesn't work is enemy tooltips. This is still experimental so we don't expect it to work in all cases and we definitely expect there to be weird bugs. Also we didn't enable resizing on the grid12.com website, so you'll need to use your own projector or whatever to make resizing happen for now. We'd appreciate feedback on this.
+
+[Using Chrome, you can zoom with Ctrl-mousewheel before clicking "Play" and hopefully get decent zooming.]
+
+"Flares" are little lifeforms that show up in towns. They have no game consequence and are just meant to be decorations.
+
+###[Build 90] (http://grid12.proboards.com/thread/359/build-90)
+_Mar 12, 2014_ <br>
+* Buff Valkyrie's two front lasers
+* Buff Fury's shields and mine damage
+* Buff Kraken's general purpose laser
+* Nerf Thunderbolt's sniper laser
+* Nerf Guardian's laser
+* Nerf Scorpion's salvo and homing missile damage
+* Totally reimplement chatbox
+* Reimplement supply caches and subcommanders
+
+DC prep occupied a lot of my time this week, but I made a few balance tweaks. Fury got significant changes that should make it more Phantom-like: tough with subpar laser DPS but with some decent damage triggers. Valkyrie doubles its laser DPS but it may still be underpowered after the tweak. Kraken is in a good place now I hope. Thunderbolt lost 6.6% laser DPS in sniper mode; Guardian lost 10%. Scorp homing missiles lost 20% damage and salvo missiles lost 16.6%. As always, the goal of these adjustments is to increase the number of viable tanks by buffing the UP ones and nerfing the OP ones. We'd appreciate feedback on the changes. (Also for those who saw "buff Spectre" on the roadmap, I always get Spectre's and Valkyrie's names mixed up in my mind for some reason. I don't plan to tweak Spectre soon.)
+
+I refactored supply caches and subcommanders to use the rectangular target area code I built last week. The only changes you should notice are that caches and subcommanders should always be fully inside their region, and that the "center" fort need not be alive.
+
+Tim spent much of his time this week redoing the chatbox. It now fades out chat-by-chat and should be much less intrusive when new chats appear. He also implemented Home and End.
+<i>Around the time of this update, the developers took a trip to GDC, which is why build 91 was postponed for a week.</i>
+
 ###[Build 89](http://grid12.proboards.com/thread/358)
-_Mar 6, 2013_<br>
+_Mar 6, 2014_<br>
 * Add new keyboard-remapping facility
 * Add new "war materiel" quests in maze regions
 * Increase required convoy boss kills to 250
