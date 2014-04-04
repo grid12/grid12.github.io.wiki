@@ -78,5 +78,12 @@ We've already seen the use of `WASD` and the arrow keys to control your tank, `K
 `B` toggles smoke appearing on damaged tanks. Same deal with pane fade animation - it looks nice but may affect your FPS on an older machine.
 
 If at any time you need to view the list of commands, type `/help` into the chat.
+But if you want to know the commands now, here they are.
+'/drive <tank>' chooses your tank.
+'/tele <town name>' teleports you to the town name entered.
+'/goto <name>' teleports you to the person whom you entered.
+'/codes' displays your invite codes. You get new ones every update. 
+'/choosename <name> changes your name to the name entered. You can do this as many times as you want.
+
 
 ##[Part 2 ](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-2:-Fighting-Fortresses)[<img src=http://i.imgur.com/e5ENn4P.png title="Forward">](https://github.com/grid12/grid12.github.io/wiki/Grid12-for-Dummies,-Part-2:-Fighting-Fortresses)
