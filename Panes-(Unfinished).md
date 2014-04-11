@@ -6,7 +6,7 @@ Panes determine what the main common and uncommon material is in the region you'
 
 ![](http://i.imgur.com/3AcwfNA.png)
 
-![](http://i.imgur.com/k6net4a.png)
+![](http://i.imgur.com/k6net4a.png)Protogen, Metacrux (?)
 
 ![](http://i.imgur.com/0e6sTqZ.png)
 
