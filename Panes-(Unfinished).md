@@ -2,16 +2,18 @@ Panes are the tiles on the floor of each region. Just like how there are 6 regio
 
 Panes determine what the main common and uncommon material is in the region you're in.
 
+![Panes](http://i.imgur.com/MovdWHz.png)
+
 (I don't know what to call the 6 types, so here are the images and corresponding raw materials)
 
-![](http://i.imgur.com/3AcwfNA.png)
+![](http://i.imgur.com/1iBmiRg.png) - Photonite
 
-![](http://i.imgur.com/k6net4a.png)Protogen, Metacrux (?)
+![](http://i.imgur.com/QlBnCHN.png)
 
-![](http://i.imgur.com/0e6sTqZ.png)
+![](http://i.imgur.com/CNgdoql.png) - Hypermetal
 
-![](http://i.imgur.com/40e5UEK.png)
+![](http://i.imgur.com/G5SlDZo.png) - Antitron, Omnium (?)
 
-![](http://i.imgur.com/vFLIbPw.png)
+![](http://i.imgur.com/pz0T52r.png)
 
-![](http://i.imgur.com/POV4XdC.png)
+![](http://i.imgur.com/BBQnMpC.png) - Protogen, Metacrux (?)
