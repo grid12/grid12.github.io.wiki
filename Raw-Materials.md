@@ -30,3 +30,7 @@ Cosmolyte
 Polymatter
 
 Omnium
+
+## Drop Locations
+Region tiles affect the types of ore dropped. More info to come... 
+![Tile Styles](http://i.imgur.com/MovdWHz.png)
