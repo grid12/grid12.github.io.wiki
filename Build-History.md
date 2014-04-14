@@ -1,7 +1,23 @@
-###[Build 92](http://grid12.proboards.com/thread/365/build-92)
-_April 2, 2014_
+###[Build 93](http://grid12.proboards.com/thread/367/build-93)
+_April 10, 2014_<br>
+* Add crafting ("synthesis")
+* Add 12 raw material item types
+* Add 18 component item types: 6 housings, 6 generators, 6 regulators
+* Add 43 formulas for synthesizing components and modules
+* Add star-shaped smoke bursts
 
-Greetings Brave Testers! We have just released build 92. Changes include:
+The big deal this week is of course the new synthesis system, which makes it possible to construct modules for your favorite tank class.
+
+There are 12 raw materials. 6 of them are the "common materials": protogen, antitron, hypermetal, transgas, photonite and nanocyte. These are guaranteed to drop from mineral deposits according to the pane shape of the region (there is also an approximately 50% chance of a second common drop). The other 6 materials are the "noncommon materials", and they are divided into 3 groups: uncommons (alphadyne, metacrux), rares (enertek, cosmolyte) and elites (polymatter, omnium). Each group is about half as common as the preceding group. These also drop from mineral deposits, but at a much lower rate (about a 25% chance or getting a noncommon). However, each of the noncommon materials has a pane shape associated with it, and drops at double the rate in those regions.
+
+A module is synthesized from a housing, a generator and a regulator; there are 6 of each for a total of 18 components. Each component requires one noncommon material item plus several more common materials. We've set up the module formulas so that the housing, generator and regulator require a total of one elite, one rare and one uncommon material, so that the total work required to build each module should be about the same.
+
+The synthesis UI is bare-bones for now. It doesn't show you the total requirements for a module by chasing down all the requirements for sub-components; you have to do that manually and I guess write it down and add it up yourself. The UI should also help you buy, meld and unmeld the stuff you need, automatically liquidating the leftover bits that won't fit in long-term storage.
+
+We realize that set of formulas and materials and components are complex and that it might more efficient to just farm modules from region bosses. After we get experience with the system we'll adjust the formulas. Also, we plan to add whole new classes of stuff to synthesize (fuel, weapons, ammo ..) which might make protogen and enertek worth collecting even if not for modules.
+
+###[Build 92](http://grid12.proboards.com/thread/365/build-92)
+_April 2, 2014_<br>
 
 * Randomly assign each region one of six pane shapes
 * Replace explosion texture with glowy-vector square
@@ -19,7 +35,6 @@ As for crafting, the current plan calls for mineral deposits to drop basic craft
 
 ###[Build 91] (http://grid12.proboards.com/thread/363/build-91)
 _Mar 26, 2014_ <br>
-Tim and I got back from GDC a couple of days ago. We had a great time there and came back with lots of ideas for Grid12. But even though we didn't work on the game last week, we've still got a few changes to show you in build 91:
 
 * Add unmeld
 * Make Juggernaut shoot missiles in 4-shot salvos
