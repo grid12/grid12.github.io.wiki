@@ -7,20 +7,20 @@ Panes determine what the main common and uncommon material is in the region you'
 (I don't know what to call the 6 types, so here are the images and corresponding raw materials)
 <table>
 <tr>
-<td width = "60"><img src="http://i.imgur.com/1iBmiRg.png"/></td><td><img src="http://i.imgur.com/ZAix05I.png"/></td><td> <img src="http://i.imgur.com/0kDWI0X.png"/></td>
+<td width = "60"><img src="http://i.imgur.com/1iBmiRg.png"/></td><td><img src="http://i.imgur.com/ZAix05I.png"/></td><td> <img src="http://i.imgur.com/FUHA0DA.png"/></td>
 </tr>
 <tr>
-<td><img src="http://i.imgur.com/QlBnCHN.png"/></td><td><img src="http://i.imgur.com/UTSwaTu.png"/></td><td><img src="http://i.imgur.com/ffIynP2.png"/></td>
+<td><img src="http://i.imgur.com/QlBnCHN.png"/></td><td><img src="http://i.imgur.com/UTSwaTu.png"/></td><td><img src="http://i.imgur.com/kI8guhg.png"/></td>
 </tr>
 <tr>
-<td><img src="http://i.imgur.com/CNgdoql.png"/></td><td><img src="http://i.imgur.com/wHOrmci.png"/></td><td><img src="http://i.imgur.com/jfq4Q13.png"/></td>
+<td><img src="http://i.imgur.com/CNgdoql.png"/></td><td><img src="http://i.imgur.com/wHOrmci.png"/></td><td><img src="http://i.imgur.com/gvQtKln.png"/></td>
 </tr>
 <tr>
-<td><img src="http://i.imgur.com/G5SlDZo.png"/></td><td><img src="http://i.imgur.com/kJZ7x5J.png"/></td><td><img src="http://i.imgur.com/VZvpmTT.png"/></td>
+<td><img src="http://i.imgur.com/G5SlDZo.png"/></td><td><img src="http://i.imgur.com/kJZ7x5J.png"/></td><td><img src="http://i.imgur.com/Q1dUplm.png"/></td>
 </tr>
 <tr>
-<td><img src="http://i.imgur.com/pz0T52r.png"/></td><td><img src="http://i.imgur.com/Nu8cPc3.png"/></td><td><img src="http://i.imgur.com/nMD0wHd.png"/></td>
+<td><img src="http://i.imgur.com/pz0T52r.png"/></td><td><img src="http://i.imgur.com/Nu8cPc3.png"/></td><td><img src="http://i.imgur.com/73iDtac.png"/></td>
 </tr>
 <tr>
-<td><img src="http://i.imgur.com/BBQnMpC.png"/></td><td><img src="http://i.imgur.com/Em59o93.png"/></td><td><img src="http://i.imgur.com/aawHB48.png"/></td>
+<td><img src="http://i.imgur.com/BBQnMpC.png"/></td><td><img src="http://i.imgur.com/Em59o93.png"/></td><td><img src="http://i.imgur.com/juq07w0.png"/></td>
 </tr></table>
