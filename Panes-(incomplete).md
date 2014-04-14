@@ -1,6 +1,6 @@
 Panes are the tiles on the floor of each region. Just as there are 6 region types, there are 6 tile types. The total number of unique region/pane combinations is 36. 
 
-Panes determine what the main common and uncommon material is in the region you're in.
+Panes determine what the main common and uncommon [material](https://github.com/grid12/grid12.github.io/wiki/Raw-Materials) is in the region you're in.
 
 ![Panes](http://i.imgur.com/MovdWHz.png)
 
