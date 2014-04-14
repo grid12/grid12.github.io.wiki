@@ -1,19 +1,26 @@
-Panes are the tiles on the floor of each region. Just like how there are 6 region types, there are 6 tile types. The total amount of possible region/pane combinations that are unlike each other is 36. 
+Panes are the tiles on the floor of each region. Just as there are 6 region types, there are 6 tile types. The total number of unique region/pane combinations is 36. 
 
 Panes determine what the main common and uncommon material is in the region you're in.
 
 ![Panes](http://i.imgur.com/MovdWHz.png)
 
 (I don't know what to call the 6 types, so here are the images and corresponding raw materials)
-
-![](http://i.imgur.com/1iBmiRg.png) - Photonite
-
-![](http://i.imgur.com/QlBnCHN.png)
-
-![](http://i.imgur.com/CNgdoql.png) - Hypermetal
-
-![](http://i.imgur.com/G5SlDZo.png) - Antitron, Omnium (?)
-
-![](http://i.imgur.com/pz0T52r.png)
-
-![](http://i.imgur.com/BBQnMpC.png) - Protogen, Metacrux (?)
+<table>
+<tr>
+<td width = "60"><img src="http://i.imgur.com/1iBmiRg.png"/></td><td><img src="http://i.imgur.com/ZAix05I.png"/></td><td> <img src="http://i.imgur.com/0kDWI0X.png"/></td>
+</tr>
+<tr>
+<td><img src="http://i.imgur.com/QlBnCHN.png"/></td><td><img src="http://i.imgur.com/UTSwaTu.png"/></td><td><img src="http://i.imgur.com/ffIynP2.png"/></td>
+</tr>
+<tr>
+<td><img src="http://i.imgur.com/CNgdoql.png"/></td><td><img src="http://i.imgur.com/wHOrmci.png"/></td><td><img src="http://i.imgur.com/jfq4Q13.png"/></td>
+</tr>
+<tr>
+<td><img src="http://i.imgur.com/G5SlDZo.png"/></td><td><img src="http://i.imgur.com/kJZ7x5J.png"/></td><td><img src="http://i.imgur.com/VZvpmTT.png"/></td>
+</tr>
+<tr>
+<td><img src="http://i.imgur.com/pz0T52r.png"/></td><td><img src="http://i.imgur.com/Nu8cPc3.png"/></td><td><img src="http://i.imgur.com/nMD0wHd.png"/></td>
+</tr>
+<tr>
+<td><img src="http://i.imgur.com/BBQnMpC.png"/></td><td><img src="http://i.imgur.com/Em59o93.png"/></td><td><img src="http://i.imgur.com/aawHB48.png"/></td>
+</tr></table>
