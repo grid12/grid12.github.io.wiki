@@ -1,11 +1,11 @@
 ###[Build 113](http://grid12.proboards.com/thread/416/build-113)
 _September 24, 2014_<br>
 
-*Removed unused housing, generator, and regulator items.
-*Display installed shields on the stats screen, for yourself and other players.
-*Fixed Tank item name display.
-*Allow you to choose which tank you install a shield on when you use it. (The tank must be unlocked)
-*Add a 2nd slot to install shields into, the inner slot.
+* Removed unused housing, generator, and regulator items.
+* Display installed shields on the stats screen, for yourself and other players.
+* Fixed Tank item name display.
+* Allow you to choose which tank you install a shield on when you use it. (The tank must be unlocked)
+* Add a 2nd slot to install shields into, the inner slot.
 
 There was also a lot of refactoring behind the scenes this week, but these are the visible changes. Rob is continuing to work on anti-cheat code, while I'm moving on to work on some new discoverable dungeons that can be found in the overworld. We also plan to add some more options for extra shields you can install, now that the system has received some live testing.
 
