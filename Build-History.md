@@ -1,3 +1,291 @@
+###[Build 113](http://grid12.proboards.com/thread/416/build-113)
+_September 24, 2014_<br>
+
+*Removed unused housing, generator, and regulator items.
+*Display installed shields on the stats screen, for yourself and other players.
+*Fixed Tank item name display.
+*Allow you to choose which tank you install a shield on when you use it. (The tank must be unlocked)
+*Add a 2nd slot to install shields into, the inner slot.
+
+There was also a lot of refactoring behind the scenes this week, but these are the visible changes. Rob is continuing to work on anti-cheat code, while I'm moving on to work on some new discoverable dungeons that can be found in the overworld. We also plan to add some more options for extra shields you can install, now that the system has received some live testing.
+
+###[Build 112](http://grid12.proboards.com/thread/415/build-112)
+_September 17, 2014_<br>
+
+* Add tooltips to items
+* Remove item info panes from inventory and crafting screens
+* Add installable shield item: Pyxis shield
+* Drop tank unlocks on some city levelups
+* Reduce convoy boss tank item drops
+* Rename "Tank Class Unlock" items to "Tank" items
+* Rename "Health Augment" to "Hull Augment"
+* Rename "Cooldown Augment" to "RoF Augment"
+
+Our first installable shield drops from subcommanders. Right now you can have only one extra shield installed at a time, and it goes on the outside of all your other shields. The Pyxis has strength of 50, but the strength gets multiplied by the item level, so you can get thick shields if you meld enough. Extra shields are per tank class, and you lose your extra shield when you die. Right now your installed extra shield isn't shown on your tank stats screen, but we plan to add that.
+
+We added some tank drops for leveling cities, to give a way for intermediate solo players to get tanks. To compensate, we reduced drop rates on convoy bosses. As for newbies, I'm hoping that a combination of super easy tutorial dungeons plus open-world player trains should help them stay alive enough. But we'll worry about that later.
+
+I continue to work on adding more anti-cheat code. If you get kicked from the server for no reason, you've probably found a bug in my anti-cheat code. I'd appreciate help finding these (such as last week's Dragon bug--thanks, Renenutet).
+
+###[Build 111](http://grid12.proboards.com/thread/413/build-111)
+_September 9, 2014_<br>
+
+* Reduce unlock levels for (almost) all tanks
+* Delete all tank unlock items
+* Delete tank unlock buy offers
+* Change all tank unlock droprates
+* Only allow augment & module installs on unlocked tanks
+
+The new tank unlock levels are:
+
+0: Silver
+1: Valkyrie, Predator, Phantom, Avenger, Trailblazer, Mustang, Spectre
+2: Fury, Wolverine, Hercules, Hornet, Hurricane, Viking
+3: Guardian, Minotaur, Paladin, Wildfire, Corsair
+4: Cutlass, Kraken, Vindicator, Scorpion
+5: Dragon, Thunderbolt
+
+The new tank unlock item drop rates are approximately .5% from medium and small forts, 1% from GCT, Drill and Delta, 50-60% from convoy bosses and 100% from subcommanders. Region bosses always drop one tank unlock and they have a 50% chance for a second; region boss redoubts drop at 10-20%. As with modules, all tank unlock items drop at level 1.
+
+We expect to make changes to both the unlock levels of the tanks and the drop rates as we get experience playing with the new system. Corsair in particular got moved up pretty high due to its boss-killing powers and history of suicide cheese, and we're not sure if it belongs there or would be fine with some buffs or what.
+
+Tim's been hard at work on installable shields; we are hoping to launch them next week.
+
+I've been working on cheat detection. I turned on some kicking of cheaters; but I'm worried that it may sometimes kick non-cheaters. If you get kicked for no reason, please let me know what you were doing at the time so that I can make adjustments. Also please note that the cheat detection system isn't finished, and cheating is still easy to do, and it's still not allowed. (I banned some cheaters this week.)
+
+###[Build 110](http://grid12.proboards.com/thread/408/build-110)
+_August 27, 2014_<br>
+
+* Make module properties selected at install time instead of randomized
+* Re-lock tank classes on death
+* Reduce required level of several classes
+
+As discussed in previous threads, we are moving to a re-lock-on-death system for tanks. Today was the first step. In about two weeks we'll revamp the unlock item drop tables so that only level 1 unlocks are dropped, and we'll further reduce the unlock item level requirement of most classes. At that time we'll also delete all the existing tank unlock items.
+
+Today we also released a change we've been wanting to make to modules for a while. Instead of random properties, all modules are the same and you'll just choose the property when you install the module. As for why, the random properties turned out not to be as fun as we wanted, and this way seemed simpler.
+
+###[Build 109](http://grid12.proboards.com/thread/405/build-109)
+_August 20, 2014_<br>
+
+* End trigger-based buffs when switching tanks
+* Support non-square tiles in squadron HQs
+* Make the white speedrun prize tile be a different shape
+* Eliminate server hiccup when leaderboard is accessed
+
+###[Build 108](http://grid12.proboards.com/thread/404/build-108)
+_August 11, 2014_<br>
+
+* Switch tiles in some dungeons to be fancier.
+* Removed some deprecated messages when players join.
+
+The new tiles are most visible in the Dimensional Octaweb, the new speedrun which rotated in this morning. It's a slightly different type of design, so please let us know how you like it. We're preparing to add more detailed tiles than the current empty squares to squadron HQs as well.
+
+###[Build 107](http://grid12.proboards.com/thread/403/build-107)
+_August 7, 2014_<br>
+
+* Add two new speedrun maps
+* Rotate speedrun maps and clear speedrun stats on Monday mornings
+* Award a white tile to the speedrun champ each week
+* Reduce cyan, red & green tile drop rates by about 50%
+* Add icon graphics to tile placement buttons
+* Show leader in /swho and /slist output
+* Add burst graphics when certain duration triggers are active (overdrives, mainly)
+* Fix tutorial hp glitch
+
+We should now have a working squadron speedrun competition. The prize is a white tile. Display them proudly! We decided to wipe all the old speedrun data, so the first white tile should go out Monday. We'd like to display historic speedrun data, but it's going to be a larger project for sometime in the future.
+
+###[Build 106](http://grid12.proboards.com/thread/398/build-106)
+_July 30, 2014_<br>
+
+* Add chat notification on entering an HQ
+* Add red, green and yellow HQ tiles, plus drops and recipes
+* Change drop rate of cyan tiles to 5%
+* Add ability to remove tiles from HQ
+* Add on-screen UI for HQ tile management
+* Nerf Mustang total DPS from 84 to 73.3
+* Add 1 second cooldown to /drive
+* Reimplement overdrives for Mustang, Spectre, Wolverine, Avenger, Fury, Wildfire, Cutlass, Thunderbolt
+
+This week Tim got some great new HQ tile features working. We now support multiple colors and there is a UI for placing and removing them. The UI still needs a little work -- the P/R buttons need icons. Red tiles from from convoy bosses (15%); greens drop from subcommanders (20%) and yellows drop from region bosses (20%). You can also craft reds and greens (but not yellows).
+
+The overdrive work was not meant to change balance, but it undoubtedly has. Please let me know if you feel that any of them are over or underpowered.
+
+###[Build 105](http://grid12.proboards.com/thread/396/build-105)
+_July 23, 2014_<br>
+
+* Add squadron HQs
+* Add ability to place tiles in HQs
+* Add HQ tile items
+* Drop tile items from certain forts
+* Add recipe to craft tile items
+
+Use "/hq" to enter your squadron's HQ; use "/hq qq" to enter the HQ of squadron QQ. In the HQ, you can use "/private 10" to kick all nonmembers out for 10 minutes, and "/public" to re-open the HQ. A member can use "/pt" (place tile) to put down a tile in front of his/her tank, provided there is a tile in squadron storage. Use "/tileqty" to see how many tiles are in storage (this only works in the HQ for now). To add tiles to storage, use tile items, which you can craft from Omnium, or which drop from Aggressors, Butchers and Fatalities. When you use a tile item, the new tile goes into your squadron's storage, which any member can then place. Level N tile items yield 2^(N-1) tiles, so there is no penalty for melding.
+
+Sorry about all the text commands; we hope to clean them up in favor of a better UI soon. We are planning to support picking up HQ tiles, as well as multiple colors and shapes for tiles. We are also going to give out special HQ tiles for winning the speedrun.
+
+###[Build 104](http://grid12.proboards.com/thread/394/build-104)
+_July 15, 2014_<br>
+
+* Add squadron speedrun
+* Change some overdrive triggers to use a new mechanism
+* Make /schat work across multiple games (tutorials, speedruns, overworld, etc)
+
+Speedrun is a squadon vs squadon competition: a dungeon which a five-player team tries to complete as quickly as possible. To start a speedrun, use "/speedrun". Up to four other squadmates may join you by typing "/speedrun" as well. The timer starts when someone drives out of the "starting plus", after which nobody else can join and no tank changes are allowed. Hitting Z or dying sends you back to the overworld; you can't come back to that same speedrun. The run is over when all of the fortresses are destroyed (not redoubts or minions). Successful runs are recorded on the leaderboard. Eventually, we hope to award prizes for speedruns. Maybe we'll switch out the map and give prizes once a week.
+
+We noticed a strange bug in the speedrun: some scorpion missiles weren't hitting the drill station just to the east of the starting plus. If you notice this behavior, let us know.
+
+Overdrives for Guardian, Paladin, Trailblazer, Phantom, Viking and Hornet were reimplemented, and will be slightly different than before. Please let me know if you spot anything egregiously out of balance.
+
+###[Build 103](http://grid12.proboards.com/thread/389/build-103)
+_July 3, 2014_<br>
+
+* Add a bunch of stuff to /testdungeon
+
+That's right, just one bullet again. Tim's been working on the dungeon editor, which allows us to draw dungeons and populate them with fortresses. Yesterday he spent an hour or two trying out some dungeon layouts and combining forts in ways you don't see in the overworld. There is no boss or big prize, but the test dungeon should at least be a little more interesting now.
+
+###[Build 102](http://grid12.proboards.com/thread/386/build-102)
+_June 24, 2014_<br>
+
+* Create new dungeon infrastructure with limited driving surface
+* Replace tutorial walls with limited tiles
+* Add "/testdungeon" command to test new dungeon stuff
+
+We are building this new stuff so that we can support squadron HQs, personal garages, dungeon crawls, "time-trial" challenges, clan-v-clan battle arenas and other fun features.
+
+###[Build 101](http://grid12.proboards.com/thread/384/build-101)
+_June 4, 2014_<br>
+
+* Let Hornet lightning hit up to 5 enemies
+* Reconfigure Mustang shields
+* Change Mustang double shotgun from 200 to 300 damage
+* Change Mustang flank lasers from 10 to 12 damage
+* Change Valkyrie lasers from 14 to 13 damage
+* Change Fury gun damage from 14 to 15
+* Change Paladin DPS from 30 to 36 per gun
+* Change Cutlass central gun damage from 60 to 70
+* Change Kraken anti-minion gun damage from 30 to 35
+* Change Kraken anti-everything gun damage from 60 to 65
+* Change Vindicator gun damage from 15 to 20
+* Change all small fortress hp to 450 (from 300-400 before)
+* Change Wolverine shield refill trigger cooldown to 15 from 20
+* Change Thunderbolt overdrive duration to 3 from 5
+* Change Mustang turret rotation speeds to 1200 from 900
+* Change Hercules turret rotation speed to 1800 from 900
+* Buff shield thickness and/or delay on Mustang, Avenger, Hurricane, Hercules, Spectre, Paladin, Vindicator, Wolverine, Cutlass
+* Change Thunderbolt shield recharge rate to 300 and 200 from 750 and 500
+* Add Fatality-class Oppression Center (medium round fort)
+* Fix bug when dragging control knob into center circle
+
+The new fortress has a fairly dangerous short range gun. Stay back for best results.
+
+###[Build 100](http://grid12.proboards.com/thread/383/build-100)
+_May 28, 2014_<br>
+
+* Add new sounds for player guns
+* Add some new sounds for Nova complexes
+* Display player info on mouseover
+* Fix issues with large chats (such as /shelp)
+* Nerf Thunderbolt sniper gun to 60 dps (from 70)
+
+The user-visible stuff is not so amazing this week, but we made some big changes under the hood. We spent a lot of time working on the anti-cheat system, which will eventually allow us to remove the invite codes and open the game up to a wider audience. I'd estimate that we are about one-third finished with it.
+
+###[Build 99](http://grid12.proboards.com/thread/382/build-99)
+_May 21, 2014_<br>
+
+* Show squadron tags on players
+* Show squadron tags and names in stats page
+* Display name and hp of moused-over enemies
+* Rewrite pane system
+* Fix bug where some armada boss kills weren't credited
+
+To see mouseover info for enemies, you'll need to enable it on the options screen. Do we want this info for players too?
+
+I spent a lot of time rewriting the floor pane system. It uses significantly less CPU and memory and as a result, pane fade is now permanently enabled. The system should be less sloppy about letting you get off of the center of your pane circle too. To make this work, I had to ditch the Starcraft-like creep pane decay, and replace it with an all-at-once system. I've noticed (but can't reliably reproduce) a bug that occasionally draws a normal (non-creep, non-town) pane in white. Let me know if you see it.
+
+###[Build 98](http://grid12.proboards.com/thread/377/build-98)
+_May 14, 2014_<br>
+
+* Squadrons
+
+That's right, just one bullet for the whole week. Squadrons are Grid12's clans and for now they are managed with chat commands. You can use "/shelp" to get a list of the commands. Each squadron has a name (alphanumeric + spaces) and a two-character tag (upper-case, alpha only). These must be unique among all squadrons. Anyone can make a squadron using "/smake". For now the creator is the sole leader and everyone else is a member. The leader can "/sinvite" others, at which point the invitee can "/sjoin" the squadron. The leader can "/skick" people out and any member can "/sleave". If the leader leaves, the squadron is disbanded.
+
+Right now the only feature is a chat channel ("/sc hi guys"). But we hope to get more stuff working over time, including a graphical interface for managing squadrons, display of squadron tags on tanks, squadron leaderboards, squadron garages, squadron crafting projects, inter-squadron competitions, etc. But later.
+
+###[Build 97](http://grid12.proboards.com/thread/376/build-97)
+_May 7, 2014_<br>
+
+* Fix ugly tank pictures in stats menu
+* Show description for items being crafted
+* Draw region icons in the shapes of the panes
+* Randomize region buffs
+* Make potion bonuses line wrap nicely
+* Remove tooltips for vehicles and buildings
+* Separate trigger duration and cooldown
+* Show duration on trigger buttons
+* Reduce cooldown bonuses on power cells
+
+The biggest gameplay change this week was a change to the way trigger cooldown works. Previously, cooldown started as soon as you pressed the button. Now it starts after the duration (if any) of the trigger is done. This makes cooldown buffs easier to work with because there is no danger of "perma trigger". It also lets us graphically indicate the duration of a buff in the trigger button itself. We subtracted the duration from the cooldown, so there should be no change in overall unbuffed trigger fire rate. Cooldown mods and power cells will be less effective, but in my opinion they were too effective before.
+
+###[Build 96](http://grid12.proboards.com/thread/375/build-96)
+_April 30, 2014_<br>
+
+* Rework the Vindicator
+* Automeld newly crafted items if automeld is on
+* Add info on material deposits to region tooltips
+* Set all powercell/module bonuses to use multipliers greater than 1
+* Fix bug that boosted trigger recharge on tank switch
+* Kill off cloak and heal-over-time effects when switching tanks
+* Add decorative shards when big enemies die (>5khp)
+* Redo coin indicator text formatting
+
+The Vindicator now uses fraction of hitpoints remaining to boost its burst. The minimum damage is 100, going to 500 when the Vindicator has zero hit points. The shield is a Herc-style one-piece, but can be recharged every 15 seconds. The HoT is now a healburst that affects nearby friends too. The lasers now do 60 dps total, up from 36. We would like feedback on the new Vind! During some of my tests, it seemed like it would be an OP scout, so I nerfed the shield refresh cooldown to 15 seconds from 10. [Edit: Also vindicators can't be healed by other players.]
+
+Other than the shards (which you should see on voys, subcommanders and region bosses), the rest of the stuff is mainly bug fixes.
+
+###[Build 95](http://grid12.proboards.com/thread/374/build-95)
+_April 23, 2014_<br>
+
+* Add power cell items and recipes
+* Reduce common material requirement to level 5 in module recipes
+* Sort crafting menu by item type
+* Add information pane to crafting menu
+* Add anti-homing-missile gun to Hurricane
+* Reduce Thunderbolt laser module bonus to 1.05
+* Slide player icons around
+
+Tim's project this week was getting power cells into the game. You use a power cell to grant yourself a 24-hour buff. Each power cell has a different set of buffs and is constructed from a different recipe. If you meld power cells, the buffs get better by 1/3 of the base bonus per level. Using a second power cell clobbers any existing power cells you already had.
+
+Power cells that reduce things (like a cooldown) currently have a hard limit of reduction by half. We hope to fix this next week. For example, we can cast a cooldown reduction as a rate-of-fire increase.
+
+Power cells are meant to give you something to do every day, as well as giving crafting more meaning and adding value for the material items. We are thinking it might be fun later to introduce new kinds of timed buffs, say one-week buffs and 2-hour buffs. These would work like power cells, but they'd have different names (Fuel packs? Energy pods?) and you could have all three types active at once.
+
+Hurricane gets to test out the anti-homing missile gun this week. It shoots the closest homing missile every 3 seconds. It won't hit straight rockets, Froot Loops or Batmen.
+
+I hope everyone can agree that the Bolt nerf was needed. We left the lightning buff at 1.09.
+
+###[Build 94](http://grid12.proboards.com/thread/370/build-94)
+_April 16, 2014_<br>
+
+* Remove crystal splinters and power crystals
+* Remove some outdated /help info
+* Remove total fortress kills leaderboard
+* Lower minimum item price to .00001 coins
+* Restrict prices to maximum 3 significant digits
+* Replace all module recipes with simpler versions
+* Remove recipes for housings, generators, regulators
+* Rename cosmolyte to masstek
+* Rename metacrux to betadyne
+* Add new icons for uncommon and elite materials
+* Sort items more logically in inventory and store screen
+
+We finally ditched crystal splinters; the crafting system will supplant them. Tim's working on some interesting new craftable consumables for next week.
+
+We haven't recorded the total fortress kills info for a few months, which is why the leaderboard wasn't updating. We decided to just throw it out.
+
+I spent a little time today cleaning up prices, limiting them to 3 significant digits. You'll no longer be able to type in prices like 1.0000001. If you want to outbid a 1.0 buy offer, you'll need to offer 1.01.
+
+We decided that the module recipes were way too complex and required too much space. The new recipes are build directly from materials (no housings or modulators) and each requires only 2 different types (one common, one noncommon). Module recipes now require 7 to 10 slots total. In an attempt to help with clarity I also renamed a couple of materials and changed some icons to reinforce the rarity relationships.
+
 ###[Build 93](http://grid12.proboards.com/thread/367/build-93)
 _April 10, 2014_<br>
 * Add crafting ("synthesis")
