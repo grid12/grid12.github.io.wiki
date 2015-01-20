@@ -1,3 +1,205 @@
+###[Build 127](http://grid12.proboards.com/thread/437/build-127)
+_January 14, 2014_<br>
+
+* Add an on-screen notification when you get nerfed by a gun hit
+* Fix buggy enemy icon drawing in red regions
+* Have lua-scripted targeting respect cloak
+* Change appearance of item text
+* Add Pathogen-class Brutality Center to red regions
+* Better position "war materiel" quests
+
+It's a hodgepodge of little things this week. Bug fixes and little tweaks. It's tweak week, here at Jetbolt! Plus Tim spent a lot of time tinkering on non-user-facing stuff.
+
+Due to how much I hate having to manually meld and apply augments all the time, we are considering making another big change to them. This time, we plan to have them auto-equip onto your current tank, the way prisms do. In fact, you could consider them to be somewhat like per-tank prisms. Each augment you collect increases your augment level of that stat (rate of fire, hull, speed, etc) by one. You get a 4% bonus to that stat at augment levels 1, 3, 7 and 15, with 15 being the max. You'll lose half your augment levels at death. This system is pretty similar to the current one with three exceptions: augments are auto-applied to the current tank (no saving them for other tanks); you can no longer buy/sell augments; and you don't have to go through the bother of manually applying augments all the time. I'm interested in any feedback you have on this plan.
+
+###[Build 126](http://grid12.proboards.com/thread/436/build-126)
+_January 8, 2014_<br>
+
+* Swap unlock levels of Mustang and Hurricane
+* Fix broken tutorial
+* Switch to new HP infrastructure
+* Add additional chances for supply caches to appear
+* Increase rewards for "war materiel"
+* Add difficulty 3 fortresses
+* Add Crippler-class Fearstation
+* Have T.60 Barriers heal the T.60
+* Add more enemies to the wormhole dungeons
+* Add /hq and /speedrun to /shelp
+* Make /swho work across games
+
+Mustang was by far the most popular level 1 tank, but rather than nerf it I decided to bump it up a level, bringing the not-very-popular Hurricane down a level. I think this balancing technique might be useful in the future as well.
+
+The game keeps track of hit points in a different way now; there should be a lot less of the full-empty-full HP bar whipsawing, and dead enemies should blow up every time rather than sometimes just shriveling away. If you notice an HP desync (such as your tank never healing all the way up), let us know.
+
+I made some balance changes based on the idea that killing random forts shouldn't be the most highly rewarded activity in the overworld; achieving on-map objectives should be. Toward that end, supply caches can now appear when the kill fraction for a region is between .25 and .5; previously supply caches didn't show up until a region was 50% clear. Additionally, the maze region's "war materiel" objective now gives at least one and possibly up to 5 modules, plus storage space. I'll taking this even farther in the future: increasing objective loot while reducing random-kill loot.
+
+Red regions seemed too easy, especially for groups, so I've started adding stronger enemies to these areas. The first is the Crippler, a square fort, but I'm planning round and triangular ones as well.
+
+The changes to the T.60 and the wormhole dungeons are responses to how easy it was to blast through these guys. Hopefully it should take a little longer now.
+
+###[Build 125](http://grid12.proboards.com/thread/431/build-125)
+_December 18, 2014_<br>
+
+* Add craftable wormhole opening items
+* Add 'Lucent Chamber' wormhole and its portal opening item
+* Make item-opened wormholes last 15 seconds
+* Make warp gate wormholes last 30 seconds
+* Add core healing script for region boss redoubts
+* Increase average fortress difficulty for yellow, orange, red regions
+* Make green tiles drop from MX:10 and Q7
+
+For 2 Omnium and 2 Polymatter you can now open a wormhole to the Lucent Chamber, which is a room crammed full of Drill Stations, Butchers and the bosses from the other wormhole dungeons. You must be outside of town and not standing on other players in order to open the Lucent Chamber.
+
+###[Build 124](http://grid12.proboards.com/thread/430/build-124)
+_December 11, 2014_<br>
+
+* Add Omega Complex
+* Reduce loot on Excluder
+* Increase loot on Isolator
+
+The Omega Complex is a new region boss for red threat level regions. Unlike most enemies, the Omega has no guns. Instead, it features bullet-hell style projectile waves, circling exploders, debuff-on-hit missiles, and bomblet dispersal when taking damage.
+
+The loot changes for the maze region are the removal of augments from the door forts and the addition of a 20% chance of a tank unlock to the wall units.
+
+Tim's project to upgrade the hitpoint system has turned out to hairier than we expected, but we should have that ready for the next push. After that our plan is to have him build a system that lets you craft wormhole-opening devices. Or warp gate activation matrices. Or spacetime tunnel actuators. Or dimensional portal instantiators. Or dungeon keys.
+
+###[Build 123](http://grid12.proboards.com/thread/429/build-123)
+_December 4, 2014_<br>
+
+* Add MX:10 Subcommander for red regions
+* Better position supply caches and subcommanders
+* Add support for variable gun recoil
+
+This week I built a new subcommander for red regions. He features some flying plane-like things that launch missiles. The planes use a new movement system which I built in Lua. Re-using this system should be pretty easy to do.
+
+The square quest regions had previously been placed at a random non-empty location. Now the system tries multiple times to place the quest, taking the spot with the most forts in it.
+
+Guns have always had 8 pixels of recoil, but this was hardly noticeable on large guns. I made it so that each gun can have its recoil specified separately. You can see the new recoil on (for instance) Drill Stations.
+
+Tim is working on a revamp of the system we use to keep track of hit points. You have probably noticed that in combat, your hitpoints can swing wildly up and down. This is due to the technology we use to track hit points. The new system should eliminate this, and we plan to roll it out in next week's push.
+
+###[Build 122](http://grid12.proboards.com/thread/426/build-122)
+_November 25, 2014_<br>
+
+* Add warp gates
+* Add Contagion-class Despoilment Annex dungeon boss
+* Add Q7 Subcommander
+
+Warp gates are like a combination of wormholes and mineral deposits. They can be scouted, then later connected to the cleared area. When connected, the warp gate opens and leads to a dungeon. The Contagion waits inside.
+
+The Q7 is a new subcommander for orange and red regions. It does a lot of self-healing, and as such will require a lot of DPS to deal with -- bring friends!
+
+###[Build 121](http://grid12.proboards.com/thread/425/build-121)
+_November 19, 2014_<br>
+
+* New orange and red threat level regions
+* Add region indicator to HUD
+* Have GCT toss bombs at up to three targets
+* Increase loot for Delta, Drill and Nova
+
+The new region types are pretty much just like the old ones, just with fewer little forts and more big ones. We upped the rewards for scouting, minerals, supply caches etc, but we haven't made new region bosses or subcommanders yet. We do hope to get to that one of these days.
+
+The loot buffs on Delta and Drill are due to those forts' recently increased difficulty. They each have a 10% chance to drop a tank (up from 1%). The Nova Power Unit now drops the same stuff that the Nova Cannons drop.
+
+I've been working hard on our content tool (the "Maker") in the background, and I'm hoping that the changes will make it easier to make new bosses. We obviously need a few for the new region types, and I've been thinking that we've gone a long time without a new convoy or patrol. So maybe I'll get some new content like that out soon.
+
+Tim's new project is to build wormholes that you discover and connect like minerals; with luck we'll push that next week.
+
+###[Build 120](http://grid12.proboards.com/thread/424/build-120)
+_November 12, 2014_<br>
+
+* Classify regions by threat level: green, yellow, orange
+* Add green regions
+* Add missile firing script to Delta redoubts
+* Refine graphics and numbers for minions of Drill, Alpha and Beta
+* Buff Silver's shield regen delay
+* Add Vela and Corvus shields
+* Double the tracking range for blue ally arrows
+
+The biggest change this week is the addition of the new green threat level regions. They should contain almost all small forts, with a few mediums. We added these because the difficulty of the "normal" regions has increased a lot over recent months with the introduction of all the flying missiles and bombs we've been putting in. It's now at the point where even veteran players can have trouble soloing, and new players are hit with a wall of frustration.
+
+The new green regions are meant to be a place for new players, or solo vets. We've reduced the rewards you get for leveling towns, connecting minerals, clearing routes, etc in these regions. So if you have a group, we are hoping that you'll find it more rewarding to fight in the yellow regions. We are currently working on new orange and red threat level regions as well. The maze regions are still around and have been classified orange.
+
+I spent a fair amount of time updating some of the oldest enemies in the game, the minions of the drill station and the alpha and beta processors. They got some combat upgrades, but they are still not very dangerous. I cleaned up the graphics as well -- they are less muddy and fuzzy and more clearly defined.
+
+The new shield items are not all-around shields like the Pyxis is. We debated whether this was a pro or a con. The con argument is: they cover less of you! The pro argument is: they can recharge in combat because they have holes in them. So we made them the same strength as the Pyxis. The two new shields drop from the Annihilation-class Warp Relay in one of the wormhole dungeons.
+
+###[Build 119](http://grid12.proboards.com/thread/423/build-119)
+_November 5, 2014_<br>
+
+* Drop storagespace and augment items at level 1 only
+* Award 4% bonus per augment level
+* Cap augments to level 4
+* Lose one level of augment at death
+* Reduce the level of storage items needed to unlock more space
+* Delete all existing storage/augment items
+* Delete all applied augments
+* Revamp droplists for leveling towns
+* Add Sinistron-class Robot Factory
+
+This week the goal was to have all item drops be level one. We've decided that we like unmeld, but we also decided that unmeld and high-level drops don't work together.
+
+Applied augments are now capped at level 4, which yields a 16% bonus for each stat. But your augments are decremented by one level at death (just for that tank, not all tanks). When maxed, the death penalty is 8x6=48 augment items, whereas a newbie with no augments loses nothing at death.
+
+Storage items have new mechanics as well. The first four long-term storage slots require level 1 storage items to unlock. The next four require level 2 items, etc. You don't lose storage on death, and we still give you the first two storage slots for free. We are thinking that as we expand the types of collectible items, people will be needing more storage. Our calculations show that it should be easier to get storage under these rules, but we could be wrong so we plan to watch the storage situation carefully.
+
+We didn't mess with droplists much. Eliminating high level drops means that big boss drops are not as generous as they had been; we felt that they were (a) too generous and (b) not generally recognized as such. That is, a level 12 item drop is about 1000 times better than a level 2 drop, but we didn't feel that people were getting 1000 times as much enjoyment from those drops.
+
+One droplist we did rework is the one for towns. Expect to see more tanks dropping from towns, and less storage. However, not every town levelup will yield an item; you may get a prism instead.
+
+Next week we plan to roll out an 'easy region': a region contain almost all small fortresses, with reduced rewards for things like town leveling, exploring and minerals. The idea is to give newbies or soloers a place to play. As we've increased the difficulty of the 'normal' region with Butcher missiles and Nova energy rings, it's become too hard to reliably find a fun place to play without a group. We hope the new region will help with that problem.
+
+###[Build 118](http://grid12.proboards.com/thread/422/build-118)
+_October 29, 2014_<br>
+
+* Add Lua scripting system
+* Add scripts for Drill Annex, Nova Power Unit, T.60
+* Add new wormhole dungeon: Warp Relay Station
+* Add Annihilation-class Warp Relay
+
+This week we added a new enemy behavior scripting system. This system should make it a lot easier for us to add interesting behaviors to enemies. We celebrated by adding some scripts for a few old enemies, and we made a new wormhole boss. The Annihilation makes exploding bombs for 10 seconds, then rests for 4 seconds, then shoots missiles for 10 seconds, then rests another 4 seconds. But when his health goes below 25% he makes both bombs and missiles. This sort of thing would have been a big pain to do before the scripting system, so we are hoping to be able to add many more complex behaviors like this.
+
+Next week we are planning to revamp the way both augments and storage space items work. Next push, WE WILL DELETE ALL AUGMENT AND STORAGE SPACE ITEMS. We will also reset everyone's augment levels to zero. The current plan is to drop both augments and storage at level 1 only. We'll give a 4% bonus for each augment level you have installed, with a level cap of 4. So, fully maxed, you'll see a 16% bonus from augments. But you'll lose an augment level on death, meaning that after a death you'll need to find 8 more augment items (for each of the 6 stats) before you can re-max. For storage, we'll require a level 1 storage item to unlock each of the first 4 slots. A level 2 storage item will be required for each of the next 4 slots, etc.
+
+###[Build 117](http://grid12.proboards.com/thread/421/build-117)
+_October 23, 2014_<br>
+
+* Expanded death screen to show what you lose when you die
+* Removed Runaways + Runaway Spawns
+
+We removed Runaways because they were so infrequently found, and when they were, they were hard to capitalize on. We think dungeon mouths replace them as something discovered that you must act on quickly. The death screen has also gained a lot of information - it now shows you items, equipment, and prisms that you lost when you died. We plan on adding more information in the future, so if you have any ideas or things you'd like to be shown, let us know!
+
+###[Build 116](http://grid12.proboards.com/thread/420/build-116)
+_October 15, 2014_<br>
+
+* Add death screen
+* Chat death notification to all players
+* Save chat across death and dungeon warp
+
+###[Build 115](http://grid12.proboards.com/thread/419/build-115)
+_October 8, 2014_<br>
+
+* Make power cells drop
+* Remove power cell recipes
+* Add wormholes
+* Add Decimator-class Annihilation Center and his Domain
+
+Belatedly realizing that people are unlikely to work hard to gather materials to construct a 24-hour buff, we removed the power cell recipes and replaced them with drops.
+
+Wormholes are a new way to get into a dungeon. While exploring, you may come across a wormhole. If you see one, you've got one minute to kill the fortress on top of it and go through by parking on the wormhole for 2 seconds. The wormhole leads to a new mini-dungeon: the Decimator Domain. Wormholes appear in non-maze regions, at the rate of approximately one per region: 1 in 900 forts sits on top of a wormhole.
+
+###[Build 114](http://grid12.proboards.com/thread/418/build-114)
+_October 1, 2014_<br>
+
+* Fix bug concerning Thunderbolts and extra shields
+* Add snap zoom
+* Remove town arrows
+* Show player arrows more often
+
+Snap zoom (space key by default) zooms out 4 zoom levels, then zooms back in when you release the key. It's meant to help laptop users get a good look around without having to mess with Q/E or trackpad zoom. If you already had space bound (to say, teleport to origin) you won't have snap zoom until you bind a key using the wrench menu.
+
+We got rid of town arrows to see if anyone would miss them. Instead we now show up to four blue arrows pointing to nearby players. The players have to be not on your screen, but within three fortresses. We can easily change the number of arrows and the range at which they work, so I'm interested in feedback on this feature. Player names are not shown. But do we really need them?
+
 ###[Build 113](http://grid12.proboards.com/thread/416/build-113)
 _September 24, 2014_<br>
 
