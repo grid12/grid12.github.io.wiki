@@ -6,7 +6,7 @@ Just like other items, tank unlocks can be melded, resulting in a higher level t
 ##Released Tanks
 [<img src=http://i.imgur.com/eqG1FPt.gif title="Lvl 0 Silver">](https://github.com/grid12/grid12.github.io/wiki/Silver)
 [<img src=http://i.imgur.com/rDcCKur.gif title="Lvl 1 Corsair">](https://github.com/grid12/grid12.github.io/wiki/Corsair)
-[<img src=http://i.imgur.com/s2GL64k.gif title="Lvl 2 Mustang">](https://github.com/grid12/grid12.github.io/wiki/Mustang)
+[<img src=http://i.imgur.com/aP42nxe.gif title="Lvl 2 Mustang">](https://github.com/grid12/grid12.github.io/wiki/Mustang)
 [<img src=http://i.imgur.com/x4u4DEU.gif title="Lvl 3 Trailblazer">](https://github.com/grid12/grid12.github.io/wiki/Trailblazer)
 [<img src=http://i.imgur.com/cNqCuWm.gif title="Lvl 4 Avenger">](https://github.com/grid12/grid12.github.io/wiki/Avenger)
 <br>
