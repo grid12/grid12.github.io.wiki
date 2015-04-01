@@ -1,5 +1,5 @@
 # Wiki
-This is front page of the community driven [Grid12 Wiki](https://github.com/grid12/grid12.github.io/wiki/Grid12-Wiki). You can browse individual pages by scrolling through the `Pages` list to the right.
+This is front page of the community driven [Grid12 Wiki](https://github.com/grid12/grid12.github.io/wiki/Grid12-Wiki). You can browse individual pages by scrolling through the pages, listed just to the right.
 You might also be interested in the [Grid12 Nexus](http://grid12.tk/irc/), an unofficial website inspired by the old RealmHub.
 
 ###Writing guidelines
