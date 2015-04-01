@@ -1,5 +1,5 @@
 # Wiki
-This is a unofficial and community driven Grid12 wiki. You can browse its pages by clicking on the `Pages` tab just above.
+This is front page of the community driven [Grid12 Wiki](https://github.com/grid12/grid12.github.io/wiki/Grid12-Wiki). You can browse individual pages by clicking on the `Pages` tab just above.
 You might also be interested in the [Grid12 Nexus](http://grid12.tk/irc/), an unofficial website inspired by the old RealmHub.
 
 ###Writing guidelines
@@ -15,4 +15,3 @@ We follow the KISS phylosophy, where KISS stands for **Keep It Simple, Stupid**:
 ###Help
 If you have **any** question, don't hesitate to shoot us a message on the `#Grid12` IRC channel at `irc.sorcery.net`. We'll reply as soon as possible.
 You can get more information about our IRC channel [on this page](http://grid12.tk/irc/).
-
