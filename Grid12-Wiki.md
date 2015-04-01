@@ -15,4 +15,5 @@ Welcome to the Grid12 Wiki!
 * [Tank Classes](https://github.com/grid12/grid12.github.io/wiki/Tank-Classes)
 * [Build History](https://github.com/grid12/grid12.github.io/wiki/Build-History)
 * [Game Data](http://grid12.com/grid12staticdata.sql)
+* [Tank-Stat Formulas](https://github.com/grid12/grid12.github.io/wiki/Stat-Formulas)
 <br>More content coming soon!
