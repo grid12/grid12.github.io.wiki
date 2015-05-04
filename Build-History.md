@@ -1,5 +1,188 @@
+###[Build 140](http://grid12.proboards.com/thread/465/build-140)
+_April 29, 2015_<br>
+
+* Add a test multi-level dungeon
+* Add key item for access dungeon
+
+Tim spent the week implementing multilevel dungeons. We didn't have time to produce an interesting dungeon, but we do have something that you can test out. You make the key from a couple of minerals. The layered dungeons have time limits; our goal with these is to eliminate the boring fight-retreat-heal loop that the non-time-limited dungeons all have. Also note: the new dungeon's level 2 has two exits, but they don't go to the same place! They go to two different copies of the same dungeon.
+
+Tim's plan is to have an actual (non-test) multilevel dungeon ready for next week's push. I will probably continue to work on the anti-cheat code, which is completely invisible to players unless it's broken. Once I finish, we'll be able to remove the invite codes and move into open alpha.
+
+
+###[Build 139](http://grid12.proboards.com/thread/463/build-139)
+_April 22, 2015_<br>
+
+* Make Motherships move around in a circle
+* Fix "no wormholes" bug
+* Prevent region bosses from spawning at region edge
+* Add Doctor Ultrageddon dialogue
+
+Tim spent the week working on the Maker; I spent the week working on anti-cheat auditing. But somehow we managed to get a few user-visible things done.
+
+The fix to wormholes is going to do the job, we hope. The problem was that (due to poor programming by me) each game effectively "chose" a number of wormholes per region. The expected value was 1, but sometimes you'd get 2 or 0. This would be the same for every region in the game! So if you got an unlucky game, no wormholes for you! In production, I think we got a few unlucky games in a row. In testing here in the office, we got lucky games and plenty of wormholes. So anyway, it's fixed now so that each region chooses the number of wormholes it gets independently. (Remember that green regions do not spawn wormholes.)
+
+Setting toe into the lore department, Doctor Ultrageddon will say something every two hours.
+
+###[Build 138](http://grid12.proboards.com/thread/461/build-138)
+_April 15, 2015_<br>
+
+* Add motherships
+* Eliminate "cut-off forts" debuff
+* Nerf yellow and orange patrol loot somewhat
+
+Motherships have a chance to appear in regions (well, not the Origin region) in the interval between 25% and 75% completion. On average, you should expect two motherships per region. If one spawns, it'll show up somewhere in the middle 2/3rds of the region, possibly hovering over unkilled forts or even cities. You have five minutes to kill it before it disappears; if you kill it, it spawns eight smaller escape pods which flee in all directions. The mothership and the escape pods all drop the same loot, so you can get 9 loot bags if you kill them all.
+
+I finally eliminated the debuff you apply to enemy forts by cutting them off from their neighbors. It was just a little too unobvious and a little too abusable.
+
+###[Build 137](http://grid12.proboards.com/thread/460/build-137)
+_April 8, 2015_<br>
+
+* Add region patrols
+* Rename the old patrols "strike forces"
+* Save trigger cooldown fractions when leaving a game
+
+The new patrols circle around endlessly in regions until killed. Like convoys, they don't appear on radar unless near a player or town. The patrols have more members (1, 3, 7, 13), and there are more patrols (1, 3, 5, 7), in tougher regions. Patrol members regenerate after a few minutes of no contact with players. You only get loot for fully eradicating a patrol, and the loot scales with region difficulty.
+
+The old patrols don't really patrol; they ambush. They are now called Strike Forces, and they work the same way they used to.
+
+Be careful when entering dungeons, as your trigger cooldowns are no longer refreshed when entering a game! Our intent with this change was to prevent the cheesy trigger refresh you could get by quickly entering the tutorial or HQ, or killing the Flash player or closing the tab. Please let us know whether we solved the problem.
+
+###[Build 136](http://grid12.proboards.com/thread/458/build-136)
+_March 25, 2015_<br>
+
+* Add Gamma Processor
+* Add Exploiter-class Doombase
+* Add Intimidator-class Doombase
+* Mostly standardize tossed-bomb graphics
+* Add 1% chance of augment on small minion loot bags
+* Add .1% chance of module on small fort loot bags
+
+This week Tim was working on the Maker, our internal content-editing tool. I tested out his changes by building three new small forts. I also added a small chance of valuable loot to our wimpiest loot bags.
+
+###[Build 135](http://grid12.proboards.com/thread/457/build-135)
+_March 18, 2015_<br>
+
+* Reduce installed items by one level on death
+* Add cooldown to installable weapon and trigger item tooltips
+* Rework the Vindicator
+* Double loot for extra large fortresses
+* Give Electrocutor its own droplist
+* Terminate previous session when same user logs in again
+* Fix Corsair Large Cannon Damage module property
+
+When you die, instead of losing your power pods, weapon, 5th trigger and shields, they'll be leveled down by one. Our hope is that this will encourage people to level them up more before installing. Weapon and trigger items now have tooltips that show the cooldown benefit you'll get from leveling them up.
+
+The Vindicator now has a four-segment shield, which recharges two segments when the shield refill trigger is popped. The blast maximizes its damage at 1/2 health. The guns swivel 360 now and the blink blast damage got a buff. Overall, the goal is to make it easier to use so that you don't skate on the absolute edge of death all the time. You should be able to do good damage and actively manage shields and health while waiting for triggers to recharge.
+
+The big big forts (Crippler, Necrosis, Pathogen) got loot upgrades. They still aren't worth the trouble to kill without a map objective, but they should be slightly less insulting. The Electrocutor (the guy at the middle of the maze region) now drops loot like a region boss core.
+
+###[Build 134](http://grid12.proboards.com/thread/455/build-134)
+_March 11, 2015_<br>
+
+* Trigger and weapon items
+
+When you reach certain levels in a tank, your weapon and trigger slots open up. You may install one of each, and you lose them when you die (but see below). Weapons are currently invisible on your tank, but they automatically aim and fire just like a normal tank gun. The 5th trigger button shows up next to the others and has a remappable hotkey (default 5).
+
+Weapons and triggers drop as items. The Decimator (in 2 dungeons both accessed via wormholes) drops weapons, while the Annihilator (accessed by crafted Lucent Chamber Gate items) drops triggers. Shield drops have been moved to the Contagion, which you access via warp gates.
+
+We currently have three weapons and three triggers. The weapons are a Hornet-like sniper rifle (but with less damage and range), a Hurricane-like heal gun, and an anti-missile gun that covers the forward half-circle only. The triggers are a Silver-like atomic blast, a mine projector (single shot and hits buildings and minions like Viking's, but triggered by proximity like Kraken's), and a Corsair-like healburst. All of the weapons and triggers have fairly low rates of fire, but you can increase this by installing higher-level items. Each item level increases the rate of fire by 20% of the base rate. The cooldowns are not shown in the tooltips yet, but we hope to get to that.
+
+Speaking of things we'd like to get to, we are considering having installable items (shields, powerpods, triggers, weapons) simply lose a level at death, rather than going poof. We thought this would give more incentive for people to meld up their items before installing. We are also wondering if modules ought to work the same way. And should there be more that one weapon slot? Should there be more extra trigger slots (maybe 4)?
+
+###[Build 133](http://grid12.proboards.com/thread/451/build-133)
+_February 25, 2015_<br>
+
+* Revamp all the stim packs, neurodrips and implants
+* Rearrange a few tank unlock levels
+* Scale exploration XP rewards with level
+
+Hey folks! We've got a smallish list this week because both Tim and I spent time working on things that won't get pushed for a week or two. Tim's doing the installable 5th trigger project, while I was working on lore. That's right, after all this time, Grid12 is finally getting a setting, story and villain.
+
+But as for features that did get completed this week, I'll start with the timed buff items. We had nine poorly-named implants with seemingly random bonuses, plus one stim pack and one neurodrip. As promised last week, we deleted all existing items of these types. They have been replaced with 3 new items of each kind. The neurodrips buff either damage, rate of fire, or range and turret speed. The implants buff either shields, hull or "speed" (which includes turret and fire rate buffs). The stim packs buff either guns, defense or triggers. You can see all the stats in the buyoffer menu. Neurodrips are still crafted (only), but they have new recipes. Implants still drop in the same variety of places, and stim packs still drop when spawning subcommanders.
+
+Hurricane is now a level 3 tank, bumping Wildfire to 4, bumping Vindicator down to 1. We'll see if anyone can make any use of the Vind down there before deciding what to do with it. I also switched Cutlass up to level 5, bringing Dragon down to level 4.
+
+I added a difficulty scale to the xp rewards for finding towns, routes, minerals, wormholes and warp gates. The reward is unchanged in yellow regions, but it's about 40% of that value in green regions, doubled in orange and tripled in red.
+
+###[Build 132](http://grid12.proboards.com/thread/448/build-132)
+_February 18, 2015_<br>
+
+* Add Power Pods
+* Rename Power Cells as "Implants"
+* Add augments and other stuff to the discovery rewards
+* Add 25% change that augments won't match region
+
+Power Pods are per-tank installable items that give a buff and last until death. They currently drop from convoy and region bosses. You'll need to unlock the power pod slots on your tank before you can use them.
+
+Power Cells are now known as Implants. NEXT WEEK ALL IMPLANTS, STIM PACKS and NEURODRIPS WILL BE DELETED. We are going to revamp the stats on all of these items. Use them this week! Or lose them.
+
+In response to player suggestions, we added more stuff to the rewards for discovering mineral deposits, convoy routes, towns, etc, with an emphasis on augments. We also relaxed the hard link between augment type and region type.
+
+Tim's going to be working on the installable 5th triggers next. I think those are going to be really cool!
+
+###[Build 131](http://grid12.proboards.com/thread/445/build-131)
+_February 11, 2015_<br>
+
+* Add 9D9 subcommander for green regions
+* Require that shield slots be unlocked (levels 20 & 50)
+* Somewhat reduce the hp bar redraw issues at tank switch
+* Fix bug which dropped protomods
+* Fix bug which was taking too many augment levels at death
+
+A pretty self-explanatory week! Tim's working on a new installable loot item for next week, which we are tentatively calling "Booster Units". You'll click these into slots on your tank (once you've unlocked them), and they'll give you bonuses. You lose them at death, like shields.
+
+###[Build 130](http://grid12.proboards.com/thread/443/build-130)
+_February 4, 2015_<br>
+
+* Add Stim Packs and Neurodrips
+* Rename some power cells
+* Show correct powercell bonuses for item level > 1
+* Buff Corsair's DPS & rear shield
+* Add new laser sounds for player guns
+* Increase spawn rate of war materiel quests
+* Rework the guts of changing tank class
+
+This week we added two more powercell-like buff items. Stim Packs last for one hour, while Neurodrips last for a week. Otherwise they function just like Power Cells do. Currently there are just one of each; the Atomic Surge Stim Pack drops when you spawn subcommanders in yellow (10%), orange (20%) and red (50%) regions, while you must construct the Cyboxalane Neurodrip from minerals.
+
+I renamed the powercells that had been named after minerals, but I'm not super happy with the results and so I'll likely make another run at them in the future.
+
+I mention that we did some internal work on changing tanks only because there is currently an annoying visual artifact with the health bars when you switch. We plan to address this in the next build.
+
+Plans for next week include gating the shield slots: you'll need to achieve certain levels before they unlock. This will be similar to how module slots work. I'm also hoping to get a new green-region subcommander built. Farther in the future, we plan to introduce more per-tank installable equipment.
+
+###[Build 129](http://grid12.proboards.com/thread/441/build-129)
+_January 28, 2015_<br>
+
+* Buff loot drops from quests
+* Nerf loot drops from random forts
+* Add signal beacon quests
+* Buff Avenger
+
+The biggest change this week has to do with loot. We are de-emphasizing the loot you get from killing random forts. Instead, we want you to get the majority of your loot from on-map quest objectives, such as building up towns, clearing out convoy routes, getting the supply caches, etc. Convoys, subcommanders, wormholes and region bosses will continue to be an important source of loot.
+
+It's important that quest loot scale with region difficulty, and we've attempted to make that happen in this week's update. But we probably didn't get it all right, so we plan to make adjustments next week. Let us know which quests you think need more loot. For example, "leveling a town in an orange region doesn't give enough reward, so I don't bother to do it". (On the other hand, maybe the loot is fine but you just need a bigger group? That's what makes this tricky.)
+
+Five of the new signal beacon quests are created in a region once the first few forts in the region are dispatched. Connect them to origin to get a loot prize.
+
+Avenger seemed underpowered to me, so I buffed its main turret turn rate and the recharge rate of its first 2 triggers. I also edited its graphics a bit. Let me know what you think the crappiest tank in the game is; maybe it'll get some love next week.
+
+###[Build 128](http://grid12.proboards.com/thread/438/build-128)
+_January 21, 2015_<br>
+
+* Redo the way augments work
+* Fix shield damage timer reset bug
+* Add Necrosis-class Terrorbase
+* Add range buff to Hurricane's first trigger
+* Show compass pointers to nearby convoys and patrols only
+
+The biggest change this week is the revamp of augments. They are no longer items, but will instead auto-equip to whatever tank you are driving. You can have up to 15 augments of each type on each tank, and you lose level / 2 + 1 augments when you die. At 1 augment, you get a 4% bonus. At 3 augs you get 8%; 7 give 12% and 15 give 16%. This formula requires exactly the same number of augment drops as the previous item-based system. The downside is that you can't farm augs for one tank while using another, while the upside is that you don't have to manually fiddle with a bunch of inventory-hogging augment items.
+
+We fixed a serious bug with shields, where a hit to one counted as a hit to all for purposes of regen timers. Thanks to those who pointed it out.
+
+The Necrosis is a difficulty 3 triangular fort which you should only see in red regions. Hurricane's target limit trigger now also buffs the range of the gun. Compass pointers to big enemies now only show up when the enemy in question is less than a region's width away.
+
 ###[Build 127](http://grid12.proboards.com/thread/437/build-127)
-_January 14, 2014_<br>
+_January 14, 2015_<br>
 
 * Add an on-screen notification when you get nerfed by a gun hit
 * Fix buggy enemy icon drawing in red regions
@@ -13,7 +196,7 @@ It's a hodgepodge of little things this week. Bug fixes and little tweaks. It's 
 Due to how much I hate having to manually meld and apply augments all the time, we are considering making another big change to them. This time, we plan to have them auto-equip onto your current tank, the way prisms do. In fact, you could consider them to be somewhat like per-tank prisms. Each augment you collect increases your augment level of that stat (rate of fire, hull, speed, etc) by one. You get a 4% bonus to that stat at augment levels 1, 3, 7 and 15, with 15 being the max. You'll lose half your augment levels at death. This system is pretty similar to the current one with three exceptions: augments are auto-applied to the current tank (no saving them for other tanks); you can no longer buy/sell augments; and you don't have to go through the bother of manually applying augments all the time. I'm interested in any feedback you have on this plan.
 
 ###[Build 126](http://grid12.proboards.com/thread/436/build-126)
-_January 8, 2014_<br>
+_January 8, 2015_<br>
 
 * Swap unlock levels of Mustang and Hurricane
 * Fix broken tutorial
