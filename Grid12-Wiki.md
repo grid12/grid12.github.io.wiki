@@ -17,4 +17,5 @@ Welcome to the Grid12 Wiki!
 * [Game Data](http://grid12.com/grid12staticdata.sql)
 * [Tank-Stat Formulas](https://github.com/grid12/grid12.github.io/wiki/Stat-Formulas)
 * [Loot Awards -temp-](https://github.com/grid12/grid12.github.io/wiki/Awards)
+* [Item Scaling -temp-](https://github.com/grid12/grid12.github.io/wiki/Item-Level-Scaling--temp-)
 <br>More content coming soon!
