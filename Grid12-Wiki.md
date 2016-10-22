@@ -1,4 +1,4 @@
-Welcome to the Grid12 Wiki!
+Welcome to the Grid12 Wiki! **This game is no longer being developed.** Thank you for helping test the game.
 
 ## Grid12 for Dummies
 
