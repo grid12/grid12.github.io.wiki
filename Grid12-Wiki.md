@@ -18,4 +18,3 @@ Welcome to the Grid12 Wiki! **This game is no longer being developed.** Thank yo
 * [Tank-Stat Formulas](https://github.com/grid12/grid12.github.io/wiki/Stat-Formulas)
 * [Loot Awards -temp-](https://github.com/grid12/grid12.github.io/wiki/Awards)
 * [Item Scaling -temp-](https://github.com/grid12/grid12.github.io/wiki/Item-Level-Scaling--temp-)
-<br>More content coming soon!
